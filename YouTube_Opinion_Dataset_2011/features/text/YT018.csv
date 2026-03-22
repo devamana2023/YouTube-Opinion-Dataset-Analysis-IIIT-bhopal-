@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,7.17,Negative,It is far too unnecessarily complicated for what it is supposed to do simply,14,0,0,0,4.5,76
+2,7.17,14.18,Negative,I had such high hopes but this product has let me down completely,13,0,0,0,4.08,65
+3,14.18,20.32,Negative,The instructions are confusing and the entire setup was a total nightmare,12,0,0,0,5.17,73
+4,20.32,26.02,Positive,It is very average and fits comfortably right in the middle of the market,14,0,0,0,4.29,73
+5,26.02,33.22,Positive,My friends have all already asked me where they can also buy one,13,0,0,0,4.0,64
+6,33.22,40.1,Positive,It is a reasonably safe choice if you want something predictable and reliable,13,0,0,0,5.0,77
+7,40.1,45.87,Neutral,I would say it is a reasonable enough option for the more budget conscious,14,0,0,0,4.36,74
+8,45.87,53.05,Negative,Parts of it arrived badly damaged and the packaging offered zero protection,12,0,0,0,5.33,75
+9,53.05,59.54,Negative,Assembly is practically impossible and the printed instructions are all wrong,11,0,0,0,6.09,77
+10,59.54,63.87,Negative,Assembly is practically impossible and the printed instructions are all wrong,11,0,0,0,6.09,77
+11,63.87,67.87,Negative,Parts of it arrived badly damaged and the packaging offered zero protection,12,0,0,0,5.33,75
+12,67.87,73.36,Negative,The instructions are confusing and the entire setup was a total nightmare,12,0,0,0,5.17,73
+13,73.36,79.87,Negative,The quality is absolutely terrible and it broke after just a few uses,13,0,2,0,4.38,69

@@ -1,0 +1,57 @@
+Video ID  : YT047
+Speaker   : S47  |  Gender: Male  |  Age: 14
+Topic     : Product Review  |  Keyword: review
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 5.80s
+  "Both practical and stylish which is such a rare and wonderful combination"
+  A1:+1 | A2:+2 | A3:+1  →  avg=+1.33  label=Positive
+
+[Utt 02]  5.80s – 11.05s
+  "The smell is divine and it uplifts my mood beautifully every morning"
+  A1:+2 | A2:+2 | A3:+1  →  avg=+1.67  label=Positive
+
+[Utt 03]  11.05s – 15.58s
+  "It covers all the basics but lacks the extra features of competitors in range"
+  A1:+1 | A2:+0 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 04]  15.58s – 20.06s
+  "It is very average and fits comfortably right in the middle of the market"
+  A1:+0 | A2:+0 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 05]  20.06s – 25.68s
+  "Parts of it arrived badly damaged and the packaging offered zero protection"
+  A1:-1 | A2:-3 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 06]  25.68s – 30.43s
+  "It arrived on time and in reasonably good condition which is a solid start"
+  A1:+1 | A2:+0 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 07]  30.43s – 34.58s
+  "The smell is divine and it uplifts my mood beautifully every morning"
+  A1:+2 | A2:+1 | A3:+1  →  avg=+1.33  label=Positive
+
+[Utt 08]  34.58s – 39.16s
+  "I would say it is a reasonable enough option for the more budget conscious"
+  A1:+1 | A2:+0 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 09]  39.16s – 44.01s
+  "The results speak for themselves and I could not be more pleased"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 10]  44.01s – 48.59s
+  "The quality is outstanding and the value for money is excellent"
+  A1:+2 | A2:+3 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 11]  48.59s – 52.73s
+  "It is far too unnecessarily complicated for what it is supposed to do simply"
+  A1:-3 | A2:-3 | A3:-1  →  avg=-2.33  label=Negative
+
+[Utt 12]  52.73s – 60.11s
+  "I feel incredibly happy knowing I made the right choice buying this"
+  A1:+1 | A2:+2 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 13]  60.11s – 64.74s
+  "Overall it is a perfectly decent product but it has real room for improvement"
+  A1:+0 | A2:-1 | A3:+1  →  avg=+0.00  label=Neutral

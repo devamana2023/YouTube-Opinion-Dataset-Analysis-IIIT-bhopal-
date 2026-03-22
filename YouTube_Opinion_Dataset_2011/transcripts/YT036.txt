@@ -1,0 +1,57 @@
+Video ID  : YT036
+Speaker   : S36  |  Gender: Male  |  Age: 47
+Topic     : Product Review  |  Keyword: review
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 5.99s
+  "The convenience here is completely unmatched and saves so much time"
+  A1:+3 | A2:+3 | A3:+2  →  avg=+2.67  label=Positive
+
+[Utt 02]  5.99s – 10.62s
+  "The quality is quite acceptable given the price range it currently sits in"
+  A1:+0 | A2:+0 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 03]  10.62s – 17.62s
+  "Some features work well while others leave quite a bit to be desired overall"
+  A1:-1 | A2:+0 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 04]  17.62s – 24.28s
+  "Using this has made my entire daily routine so much more enjoyable"
+  A1:+3 | A2:+1 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 05]  24.28s – 31.12s
+  "I am absolutely delighted with how well this works for me daily"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 06]  31.12s – 35.32s
+  "The quality is outstanding and the value for money is excellent"
+  A1:+3 | A2:+1 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 07]  35.32s – 40.09s
+  "It covers all the basics but lacks the extra features of competitors in range"
+  A1:-1 | A2:-1 | A3:+0  →  avg=-0.67  label=Negative
+
+[Utt 08]  40.09s – 45.61s
+  "I would give this zero stars if only the rating system allowed me to do so"
+  A1:-3 | A2:-1 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 09]  45.61s – 50.84s
+  "It does not work as advertised at all and I feel completely deceived"
+  A1:-3 | A2:-3 | A3:-3  →  avg=-3.00  label=Negative
+
+[Utt 10]  50.84s – 57.08s
+  "It is okay but nothing particularly special or memorable about it at all"
+  A1:-1 | A2:+0 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 11]  57.08s – 64.37s
+  "It arrived on time and in reasonably good condition which is a solid start"
+  A1:+1 | A2:+1 | A3:+0  →  avg=+0.67  label=Positive
+
+[Utt 12]  64.37s – 70.81s
+  "It is comfortable functional and absolutely beautiful all at once"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 13]  70.81s – 76.74s
+  "The app integration is wonderfully smooth and very intuitive to use"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive

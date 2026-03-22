@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,4.02,Negative,The price point is about right for what you actually receive in the package,14,0,0,0,4.43,75
+2,4.02,9.12,Negative,It is functional and reliable enough but it completely lacks that wow factor,13,0,0,0,4.92,76
+3,9.12,13.94,Positive,I am truly grateful for how much joy this simple product has brought,13,0,0,0,4.31,68
+4,13.94,18.87,Negative,Whether it is right for you will really depend on your own specific needs,14,0,0,0,4.29,73
+5,18.87,23.32,Negative,It is okay but nothing particularly special or memorable about it at all,13,0,0,0,4.62,72
+6,23.32,27.47,Positive,I feel so much more confident and happy since I started using this,13,1,0,0,4.15,66
+7,27.47,32.52,Positive,I would likely carefully consider other available options before buying again,11,0,0,0,6.09,77
+8,32.52,39.78,Negative,This product does get the basic job done which is the minimum I had expected,15,0,0,0,4.13,76
+9,39.78,45.07,Neutral,It covers all the basics but lacks the extra features of competitors in range,14,0,0,0,4.57,77
+10,45.07,51.4,Positive,The price point is about right for what you actually receive in the package,14,0,0,0,4.43,75
+11,51.4,57.46,Positive,I would say it is a reasonable enough option for the more budget conscious,14,0,0,0,4.36,74
+12,57.46,62.35,Positive,This is genuinely one of the best purchases I have ever made overall,13,1,0,0,4.31,68
+13,62.35,66.77,Positive,Everything about this product is well designed and incredibly thoughtful,10,0,0,0,6.3,72

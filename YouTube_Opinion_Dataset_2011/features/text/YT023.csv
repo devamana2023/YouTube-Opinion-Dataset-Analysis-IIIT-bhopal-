@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,5.03,Negative,The charging process takes forever and then provides almost no battery life,12,0,0,1,5.33,75
+2,5.03,11.41,Negative,I would say it is a reasonable enough option for the more budget conscious,14,0,0,0,4.36,74
+3,11.41,15.66,Negative,I had such high hopes but this product has let me down completely,13,0,0,0,4.08,65
+4,15.66,19.76,Neutral,Some features work well while others leave quite a bit to be desired overall,14,0,0,0,4.5,76
+5,19.76,26.57,Positive,I shared this with my family and everyone absolutely loves it,11,0,0,0,4.64,61
+6,26.57,33.02,Negative,Absolutely every single part of this entire experience has been a frustration,12,0,0,0,5.5,77
+7,33.02,39.37,Positive,The app integration is wonderfully smooth and very intuitive to use,11,0,0,0,5.18,67
+8,39.37,46.69,Negative,The motor made a horrible grinding noise and then stopped working entirely,12,0,1,0,5.25,74
+9,46.69,53.06,Negative,It does not work as advertised at all and I feel completely deceived,13,0,0,1,4.31,68
+10,53.06,60.32,Negative,It left terrible stains on my clothes that I simply cannot remove at all,14,0,1,1,4.21,72
+11,60.32,65.49,Neutral,Whether it is right for you will really depend on your own specific needs,14,0,0,0,4.29,73
+12,65.49,71.92,Positive,It is comfortable functional and absolutely beautiful all at once,10,1,0,0,5.6,65
+13,71.92,76.51,Positive,The texture is absolutely perfect and it applies so smoothly and evenly,12,1,0,0,5.0,71

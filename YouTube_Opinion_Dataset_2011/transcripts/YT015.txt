@@ -1,0 +1,57 @@
+Video ID  : YT015
+Speaker   : S15  |  Gender: Female  |  Age: 31
+Topic     : Opinion  |  Keyword: I like
+Video Sentiment: Positive
+=================================================================
+
+[Utt 01]  0.00s – 4.61s
+  "The app integration is wonderfully smooth and very intuitive to use"
+  A1:+2 | A2:+3 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 02]  4.61s – 11.12s
+  "I simply cannot stop telling everyone about this truly amazing find"
+  A1:+1 | A2:+3 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 03]  11.12s – 18.13s
+  "I was recommended this by a close friend and they were absolutely right"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 04]  18.13s – 24.99s
+  "I am blown away by how exceptionally good this product actually is"
+  A1:+3 | A2:+1 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 05]  24.99s – 31.12s
+  "The company took many weeks to respond and then offered absolutely no solution"
+  A1:-3 | A2:-1 | A3:-1  →  avg=-1.67  label=Negative
+
+[Utt 06]  31.12s – 35.28s
+  "I am absolutely delighted with how well this works for me daily"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 07]  35.28s – 41.34s
+  "The packaging was lovely and it arrived quickly with absolutely no issues"
+  A1:+2 | A2:+2 | A3:+1  →  avg=+1.67  label=Positive
+
+[Utt 08]  41.34s – 48.72s
+  "The results have been incredible and I am genuinely very satisfied"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 09]  48.72s – 53.67s
+  "The warranty and after-service support have both been absolutely superb"
+  A1:+1 | A2:+2 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 10]  53.67s – 59.46s
+  "I am beyond happy with this purchase and would buy it again immediately"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 11]  59.46s – 65.48s
+  "My friends have all already asked me where they can also buy one"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 12]  65.48s – 69.82s
+  "The product works as described but I had honestly expected a fair bit more"
+  A1:-1 | A2:-1 | A3:+0  →  avg=-0.67  label=Negative
+
+[Utt 13]  69.82s – 75.00s
+  "I am genuinely impressed by the fine attention to detail throughout"
+  A1:+2 | A2:+2 | A3:+1  →  avg=+1.67  label=Positive

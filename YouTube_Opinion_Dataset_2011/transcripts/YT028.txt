@@ -1,0 +1,57 @@
+Video ID  : YT028
+Speaker   : S28  |  Gender: Male  |  Age: 40
+Topic     : Opinion  |  Keyword: I hate
+Video Sentiment: Negative
+=================================================================
+
+[Utt 01]  0.00s – 4.44s
+  "I shared this with my family and everyone absolutely loves it"
+  A1:+3 | A2:+1 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 02]  4.44s – 10.93s
+  "I would give this zero stars if only the rating system allowed me to do so"
+  A1:-2 | A2:-2 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 03]  10.93s – 15.33s
+  "I cannot believe they are charging that high price for this poor quality"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 04]  15.33s – 20.79s
+  "The smell is divine and it uplifts my mood beautifully every morning"
+  A1:+2 | A2:+3 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 05]  20.79s – 25.12s
+  "I cannot believe they are charging that high price for this poor quality"
+  A1:-1 | A2:-2 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 06]  25.12s – 30.19s
+  "My experience has been nothing short of fantastic and I am thrilled"
+  A1:+1 | A2:+2 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 07]  30.19s – 36.60s
+  "It left terrible stains on my clothes that I simply cannot remove at all"
+  A1:-3 | A2:-2 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 08]  36.60s – 42.70s
+  "The performance is perfectly steady but not remarkable in any real way at all"
+  A1:-1 | A2:+1 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 09]  42.70s – 47.18s
+  "It is comfortable functional and absolutely beautiful all at once"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 10]  47.18s – 51.55s
+  "Cleaning this product is a complete and absolute nightmare every single time"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 11]  51.55s – 56.29s
+  "The app integration is wonderfully smooth and very intuitive to use"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 12]  56.29s – 60.79s
+  "Do not make the same mistake I made and waste your hard earned money on this"
+  A1:-2 | A2:-1 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 13]  60.79s – 67.03s
+  "The instruction manual could be considerably clearer but I managed fine"
+  A1:+0 | A2:+0 | A3:-1  →  avg=-0.33  label=Negative

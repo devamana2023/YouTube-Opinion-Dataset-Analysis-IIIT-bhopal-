@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,5.42,Negative,My overall experience with this product has been nothing short of a disaster,13,0,0,0,4.92,76
+2,5.42,11.28,Negative,The advertised features are simply not present in the version that was shipped,13,0,0,1,5.08,78
+3,11.28,15.29,Negative,My skin reacted very badly to this product and I had to stop immediately,14,0,0,0,4.21,72
+4,15.29,21.88,Negative,It is very average and fits comfortably right in the middle of the market,14,0,0,0,4.29,73
+5,21.88,29.15,Positive,Overall it is a perfectly decent product but it has real room for improvement,14,0,0,0,4.57,77
+6,29.15,36.28,Negative,The noise level from this product is unbearably loud and disturbs everyone,12,0,0,0,5.25,74
+7,36.28,43.21,Positive,I have used similar products many times before and this one is comparable,13,0,0,0,4.69,73
+8,43.21,47.45,Neutral,The performance here is quite consistent but not at all exciting in any way,14,0,0,1,4.43,75
+9,47.45,54.92,Negative,The battery dies so incredibly fast that it is practically completely unusable,12,0,0,0,5.58,78
+10,54.92,61.36,Positive,My friends have all already asked me where they can also buy one,13,0,0,0,4.0,64
+11,61.36,67.69,Negative,It does not work as advertised at all and I feel completely deceived,13,0,0,1,4.31,68
+12,67.69,74.22,Positive,I shared this with my family and everyone absolutely loves it,11,0,0,0,4.64,61
+13,74.22,80.71,Negative,The advertised features are simply not present in the version that was shipped,13,0,0,1,5.08,78

@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,6.72,Positive,I have used similar products many times before and this one is comparable,13,0,0,0,4.69,73
+2,6.72,11.2,Negative,The app is absolutely full of bugs and crashes every single time I open it,15,0,0,0,4.0,74
+3,11.2,16.94,Neutral,It does the job adequately but I would certainly not call it impressive,13,0,0,1,4.54,71
+4,16.94,24.15,Positive,The quality is quite acceptable given the price range it currently sits in,13,0,0,0,4.77,74
+5,24.15,31.57,Neutral,The product works as described but I had honestly expected a fair bit more,14,0,0,0,4.36,74
+6,31.57,37.55,Positive,I would likely carefully consider other available options before buying again,11,0,0,0,6.09,77
+7,37.55,42.43,Negative,Customer service was shockingly rude dismissive and completely unhelpful,9,0,0,0,7.11,72
+8,42.43,47.08,Positive,Whether it is right for you will really depend on your own specific needs,14,0,0,0,4.29,73
+9,47.08,53.08,Negative,The thread came completely undone the very first time I ever washed it,13,0,0,0,4.46,70
+10,53.08,58.12,Positive,This has genuinely improved the overall quality of my life at home,12,0,0,0,4.58,66
+11,58.12,63.34,Positive,I am neither particularly satisfied nor dissatisfied with my purchase overall,11,0,0,0,6.09,77
+12,63.34,68.38,Positive,The customer experience has been wonderfully smooth and very pleasant,10,0,0,0,6.0,69
+13,68.38,73.86,Negative,It is far too heavy and bulky to be of any practical use in daily life,16,0,0,0,3.44,70

@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,7.33,Positive,I am truly grateful for how much joy this simple product has brought,13,0,0,0,4.31,68
+2,7.33,14.14,Negative,The company has flatly refused to honor their own written guarantee,11,0,0,0,5.18,67
+3,14.14,21.33,Negative,It does not work as advertised at all and I feel completely deceived,13,0,0,1,4.31,68
+4,21.33,26.34,Negative,Customer service was shockingly rude dismissive and completely unhelpful,9,0,0,0,7.11,72
+5,26.34,32.85,Negative,I had such high hopes but this product has let me down completely,13,0,0,0,4.08,65
+6,32.85,38.59,Negative,I would likely carefully consider other available options before buying again,11,0,0,0,6.09,77
+7,38.59,44.82,Negative,The fit is entirely wrong and the sizing chart on their website is misleading,14,0,0,0,4.57,77
+8,44.82,51.13,Positive,The product works as described but I had honestly expected a fair bit more,14,0,0,0,4.36,74
+9,51.13,57.66,Negative,Customer service was shockingly rude dismissive and completely unhelpful,9,0,0,0,7.11,72
+10,57.66,64.11,Negative,The company has flatly refused to honor their own written guarantee,11,0,0,0,5.18,67
+11,64.11,70.58,Negative,Assembly is practically impossible and the printed instructions are all wrong,11,0,0,0,6.09,77
+12,70.58,76.03,Negative,The materials feel incredibly cheap and the construction is very poor,11,0,1,0,5.36,69
+13,76.03,81.03,Negative,I am deeply frustrated with how poorly this product actually performs,11,0,0,0,5.36,69

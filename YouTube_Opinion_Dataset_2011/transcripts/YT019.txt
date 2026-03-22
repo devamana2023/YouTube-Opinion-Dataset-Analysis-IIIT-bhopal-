@@ -1,0 +1,57 @@
+Video ID  : YT019
+Speaker   : S19  |  Gender: Female  |  Age: 42
+Topic     : Opinion  |  Keyword: I like
+Video Sentiment: Positive
+=================================================================
+
+[Utt 01]  0.00s – 6.65s
+  "I am blown away by how exceptionally good this product actually is"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 02]  6.65s – 12.34s
+  "The product looks absolutely nothing like any of the promotional photos"
+  A1:-3 | A2:-3 | A3:-3  →  avg=-3.00  label=Negative
+
+[Utt 03]  12.34s – 18.01s
+  "One of those genuinely rare products that truly delivers on its promise"
+  A1:+2 | A2:+1 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 04]  18.01s – 24.98s
+  "The customer experience has been wonderfully smooth and very pleasant"
+  A1:+1 | A2:+2 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 05]  24.98s – 32.25s
+  "The results have been incredible and I am genuinely very satisfied"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 06]  32.25s – 37.99s
+  "The results speak for themselves and I could not be more pleased"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 07]  37.99s – 44.33s
+  "I gave it multiple fair chances but it consistently disappoints me deeply"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 08]  44.33s – 49.18s
+  "Both practical and stylish which is such a rare and wonderful combination"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 09]  49.18s – 55.38s
+  "It does take some getting used to but works adequately fine once you do"
+  A1:+1 | A2:-1 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 10]  55.38s – 62.70s
+  "I was recommended this by a close friend and they were absolutely right"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 11]  62.70s – 69.96s
+  "I was skeptical at first but now I am a completely true believer"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 12]  69.96s – 74.35s
+  "I simply cannot stop telling everyone about this truly amazing find"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 13]  74.35s – 79.34s
+  "I would highly recommend this to everyone I know without hesitation"
+  A1:+3 | A2:+1 | A3:+2  →  avg=+2.00  label=Positive

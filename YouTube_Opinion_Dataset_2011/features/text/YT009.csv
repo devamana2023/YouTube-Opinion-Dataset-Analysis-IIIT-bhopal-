@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,6.16,Positive,The packaging was lovely and it arrived quickly with absolutely no issues,12,0,0,1,5.17,73
+2,6.16,13.51,Positive,My skin has never looked so much better since I started using this,13,0,0,1,4.15,66
+3,13.51,20.2,Negative,The performance here is quite consistent but not at all exciting in any way,14,0,0,1,4.43,75
+4,20.2,26.59,Positive,The smell is divine and it uplifts my mood beautifully every morning,12,0,0,0,4.75,68
+5,26.59,31.44,Positive,The warranty and after-service support have both been absolutely superb,10,1,0,0,6.2,71
+6,31.44,37.86,Positive,It works exactly as described and then exceeded all expectations too,11,0,0,0,5.27,68
+7,37.86,42.56,Positive,The app integration is wonderfully smooth and very intuitive to use,11,0,0,0,5.18,67
+8,42.56,49.87,Negative,It leaks badly and has already ruined several surfaces in my home completely,13,0,0,0,4.92,76
+9,49.87,55.14,Negative,The product works as described but I had honestly expected a fair bit more,14,0,0,0,4.36,74
+10,55.14,60.96,Positive,It completely solved a problem I have struggled with for many years now,13,0,0,0,4.54,71
+11,60.96,67.29,Positive,I was skeptical at first but now I am a completely true believer,13,0,0,0,4.0,64
+12,67.29,73.08,Negative,I am deeply frustrated with how poorly this product actually performs,11,0,0,0,5.36,69
+13,73.08,80.43,Positive,It completely solved a problem I have struggled with for many years now,13,0,0,0,4.54,71

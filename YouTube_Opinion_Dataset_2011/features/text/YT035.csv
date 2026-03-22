@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,6.45,Neutral,The performance here is quite consistent but not at all exciting in any way,14,0,0,1,4.43,75
+2,6.45,11.88,Negative,My skin reacted very badly to this product and I had to stop immediately,14,0,0,0,4.21,72
+3,11.88,17.71,Negative,I deeply regret buying this and wish I had read more reviews beforehand,13,0,1,0,4.54,71
+4,17.71,22.83,Positive,This has genuinely improved the overall quality of my life at home,12,0,0,0,4.58,66
+5,22.83,29.76,Negative,The performance is perfectly steady but not remarkable in any real way at all,14,0,0,1,4.57,77
+6,29.76,36.93,Negative,I paid a premium price and received what is clearly a budget quality product,14,0,0,0,4.5,76
+7,36.93,42.25,Positive,The customer experience has been wonderfully smooth and very pleasant,10,0,0,0,6.0,69
+8,42.25,46.81,Negative,It does not work as advertised at all and I feel completely deceived,13,0,0,1,4.31,68
+9,46.81,53.12,Negative,I would give this zero stars if only the rating system allowed me to do so,16,0,0,0,3.69,74
+10,53.12,59.97,Negative,It leaks badly and has already ruined several surfaces in my home completely,13,0,0,0,4.92,76
+11,59.97,65.28,Negative,The company took many weeks to respond and then offered absolutely no solution,13,0,0,1,5.08,78
+12,65.28,70.76,Negative,The product looks absolutely nothing like any of the promotional photos,11,0,0,0,5.55,71
+13,70.76,77.31,Positive,The product works as described but I had honestly expected a fair bit more,14,0,0,0,4.36,74

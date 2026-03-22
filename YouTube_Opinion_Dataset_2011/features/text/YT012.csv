@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,7.08,Positive,Both practical and stylish which is such a rare and wonderful combination,12,1,0,0,5.17,73
+2,7.08,13.24,Positive,I cannot imagine ever going back to my old product after using this,13,0,0,1,4.23,67
+3,13.24,20.73,Neutral,This product does get the basic job done which is the minimum I had expected,15,0,0,0,4.13,76
+4,20.73,25.8,Positive,It does exactly what it promises and that is wonderfully refreshing,11,0,0,0,5.18,67
+5,25.8,32.09,Positive,I would say it is a reasonable enough option for the more budget conscious,14,0,0,0,4.36,74
+6,32.09,38.08,Positive,It is comfortable functional and absolutely beautiful all at once,10,1,0,0,5.6,65
+7,38.08,43.29,Negative,This is a genuinely dangerous product and should be recalled immediately,11,0,1,0,5.64,72
+8,43.29,48.14,Negative,Whether it is right for you will really depend on your own specific needs,14,0,0,0,4.29,73
+9,48.14,54.33,Positive,The texture is absolutely perfect and it applies so smoothly and evenly,12,1,0,0,5.0,71
+10,54.33,60.98,Positive,Both practical and stylish which is such a rare and wonderful combination,12,1,0,0,5.17,73
+11,60.98,66.46,Positive,The technology inside is very clever and everything works so seamlessly,11,0,0,0,5.55,71
+12,66.46,71.03,Negative,My overall experience with this product has been nothing short of a disaster,13,0,0,0,4.92,76
+13,71.03,76.42,Negative,I am neither particularly satisfied nor dissatisfied with my purchase overall,11,0,0,0,6.09,77

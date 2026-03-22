@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,5.99,Positive,The convenience here is completely unmatched and saves so much time,11,0,0,0,5.18,67
+2,5.99,10.62,Positive,The quality is quite acceptable given the price range it currently sits in,13,0,0,0,4.77,74
+3,10.62,17.62,Neutral,Some features work well while others leave quite a bit to be desired overall,14,0,0,0,4.5,76
+4,17.62,24.28,Positive,Using this has made my entire daily routine so much more enjoyable,12,0,0,0,4.58,66
+5,24.28,31.12,Positive,I am absolutely delighted with how well this works for me daily,12,1,0,0,4.33,63
+6,31.12,35.32,Positive,The quality is outstanding and the value for money is excellent,11,2,0,0,4.82,63
+7,35.32,40.09,Negative,It covers all the basics but lacks the extra features of competitors in range,14,0,0,0,4.57,77
+8,40.09,45.61,Negative,I would give this zero stars if only the rating system allowed me to do so,16,0,0,0,3.69,74
+9,45.61,50.84,Negative,It does not work as advertised at all and I feel completely deceived,13,0,0,1,4.31,68
+10,50.84,57.08,Negative,It is okay but nothing particularly special or memorable about it at all,13,0,0,0,4.62,72
+11,57.08,64.37,Positive,It arrived on time and in reasonably good condition which is a solid start,14,1,0,0,4.36,74
+12,64.37,70.81,Positive,It is comfortable functional and absolutely beautiful all at once,10,1,0,0,5.6,65
+13,70.81,76.74,Positive,The app integration is wonderfully smooth and very intuitive to use,11,0,0,0,5.18,67

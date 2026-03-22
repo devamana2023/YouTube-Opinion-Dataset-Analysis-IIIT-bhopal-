@@ -1,0 +1,57 @@
+Video ID  : YT007
+Speaker   : S07  |  Gender: Female  |  Age: 45
+Topic     : Product Review  |  Keyword: review
+Video Sentiment: Positive
+=================================================================
+
+[Utt 01]  0.00s – 6.93s
+  "It does take some getting used to but works adequately fine once you do"
+  A1:-1 | A2:+0 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 02]  6.93s – 11.49s
+  "It completely solved a problem I have struggled with for many years now"
+  A1:+1 | A2:+1 | A3:+2  →  avg=+1.33  label=Positive
+
+[Utt 03]  11.49s – 17.50s
+  "I am genuinely impressed by the fine attention to detail throughout"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 04]  17.50s – 22.30s
+  "Using this has made my entire daily routine so much more enjoyable"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 05]  22.30s – 29.29s
+  "The packaging was lovely and it arrived quickly with absolutely no issues"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 06]  29.29s – 34.62s
+  "I shared this with my family and everyone absolutely loves it"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 07]  34.62s – 41.63s
+  "The support team was incredibly helpful responsive and professional"
+  A1:+3 | A2:+3 | A3:+3  →  avg=+3.00  label=Positive
+
+[Utt 08]  41.63s – 48.03s
+  "I am neither particularly satisfied nor dissatisfied with my purchase overall"
+  A1:+1 | A2:+1 | A3:+1  →  avg=+1.00  label=Positive
+
+[Utt 09]  48.03s – 54.36s
+  "The battery dies so incredibly fast that it is practically completely unusable"
+  A1:-3 | A2:-3 | A3:-2  →  avg=-2.67  label=Negative
+
+[Utt 10]  54.36s – 60.06s
+  "It is comfortable functional and absolutely beautiful all at once"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 11]  60.06s – 64.83s
+  "One of those genuinely rare products that truly delivers on its promise"
+  A1:+1 | A2:+1 | A3:+2  →  avg=+1.33  label=Positive
+
+[Utt 12]  64.83s – 69.96s
+  "Overall it is a perfectly decent product but it has real room for improvement"
+  A1:+1 | A2:+1 | A3:-1  →  avg=+0.33  label=Positive
+
+[Utt 13]  69.96s – 75.13s
+  "This product does get the basic job done which is the minimum I had expected"
+  A1:+0 | A2:+0 | A3:-1  →  avg=-0.33  label=Negative

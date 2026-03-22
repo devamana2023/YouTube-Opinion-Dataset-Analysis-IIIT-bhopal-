@@ -1,0 +1,57 @@
+Video ID  : YT003
+Speaker   : S03  |  Gender: Female  |  Age: 22
+Topic     : Cosmetics Review  |  Keyword: cosmetics review
+Video Sentiment: Positive
+=================================================================
+
+[Utt 01]  0.00s – 6.63s
+  "It is comfortable functional and absolutely beautiful all at once"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 02]  6.63s – 13.29s
+  "The convenience here is completely unmatched and saves so much time"
+  A1:+3 | A2:+3 | A3:+1  →  avg=+2.33  label=Positive
+
+[Utt 03]  13.29s – 20.14s
+  "The customer experience has been wonderfully smooth and very pleasant"
+  A1:+3 | A2:+3 | A3:+2  →  avg=+2.67  label=Positive
+
+[Utt 04]  20.14s – 25.10s
+  "I have been using this for weeks and love it more every single day"
+  A1:+1 | A2:+3 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 05]  25.10s – 32.08s
+  "One of those genuinely rare products that truly delivers on its promise"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 06]  32.08s – 36.67s
+  "It does take some getting used to but works adequately fine once you do"
+  A1:-1 | A2:-1 | A3:+1  →  avg=-0.33  label=Negative
+
+[Utt 07]  36.67s – 43.19s
+  "My skin reacted very badly to this product and I had to stop immediately"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 08]  43.19s – 48.34s
+  "Both practical and stylish which is such a rare and wonderful combination"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 09]  48.34s – 53.66s
+  "I cannot believe they are charging that high price for this poor quality"
+  A1:-3 | A2:-3 | A3:-2  →  avg=-2.67  label=Negative
+
+[Utt 10]  53.66s – 60.17s
+  "The results have been incredible and I am genuinely very satisfied"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 11]  60.17s – 66.82s
+  "The price point is about right for what you actually receive in the package"
+  A1:+1 | A2:+1 | A3:+0  →  avg=+0.67  label=Positive
+
+[Utt 12]  66.82s – 71.21s
+  "Absolutely every single part of this entire experience has been a frustration"
+  A1:-3 | A2:-2 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 13]  71.21s – 77.76s
+  "The build quality is very solid and it feels wonderfully premium"
+  A1:+1 | A2:+1 | A3:+2  →  avg=+1.33  label=Positive

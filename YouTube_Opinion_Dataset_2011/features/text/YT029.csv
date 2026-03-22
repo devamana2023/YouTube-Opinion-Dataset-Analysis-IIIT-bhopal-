@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,4.71,Negative,It is far too heavy and bulky to be of any practical use in daily life,16,0,0,0,3.44,70
+2,4.71,10.78,Positive,The smell is divine and it uplifts my mood beautifully every morning,12,0,0,0,4.75,68
+3,10.78,16.6,Positive,Not the best product I have ever used but certainly not the worst either,14,1,1,2,4.21,72
+4,16.6,23.18,Positive,Both practical and stylish which is such a rare and wonderful combination,12,1,0,0,5.17,73
+5,23.18,28.79,Neutral,I have used similar products many times before and this one is comparable,13,0,0,0,4.69,73
+6,28.79,34.11,Negative,It is okay but nothing particularly special or memorable about it at all,13,0,0,0,4.62,72
+7,34.11,41.12,Positive,The instruction manual could be considerably clearer but I managed fine,11,0,0,0,5.55,71
+8,41.12,45.93,Positive,This product has completely exceeded my expectations in every way,10,0,0,0,5.6,65
+9,45.93,52.54,Positive,I am genuinely impressed by the fine attention to detail throughout,11,0,0,0,5.18,67
+10,52.54,58.15,Negative,A fair enough product that does what it should without any real added extras,14,0,0,0,4.5,76
+11,58.15,62.21,Positive,It is very average and fits comfortably right in the middle of the market,14,0,0,0,4.29,73
+12,62.21,67.96,Positive,The packaging was lovely and it arrived quickly with absolutely no issues,12,0,0,1,5.17,73
+13,67.96,75.04,Positive,I feel so much more confident and happy since I started using this,13,1,0,0,4.15,66

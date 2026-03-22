@@ -1,0 +1,57 @@
+Video ID  : YT037
+Speaker   : S37  |  Gender: Female  |  Age: 55
+Topic     : Opinion  |  Keyword: opinion
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 5.80s
+  "I give this a full five stars without any hesitation whatsoever"
+  A1:+1 | A2:+3 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 02]  5.80s – 12.55s
+  "Using this has made my entire daily routine so much more enjoyable"
+  A1:+1 | A2:+2 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 03]  12.55s – 17.09s
+  "It does the job adequately but I would certainly not call it impressive"
+  A1:+1 | A2:+1 | A3:-1  →  avg=+0.33  label=Positive
+
+[Utt 04]  17.09s – 23.47s
+  "I am neither particularly satisfied nor dissatisfied with my purchase overall"
+  A1:+1 | A2:-1 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 05]  23.47s – 28.11s
+  "The product works as described but I had honestly expected a fair bit more"
+  A1:-1 | A2:+0 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 06]  28.11s – 35.01s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:+0 | A2:+1 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 07]  35.01s – 42.17s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:-1 | A2:-1 | A3:+0  →  avg=-0.67  label=Negative
+
+[Utt 08]  42.17s – 49.10s
+  "Not the best product I have ever used but certainly not the worst either"
+  A1:+1 | A2:+0 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 09]  49.10s – 55.59s
+  "The instruction manual could be considerably clearer but I managed fine"
+  A1:+1 | A2:+1 | A3:-1  →  avg=+0.33  label=Positive
+
+[Utt 10]  55.59s – 62.78s
+  "The results speak for themselves and I could not be more pleased"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 11]  62.78s – 67.75s
+  "It is functional and reliable enough but it completely lacks that wow factor"
+  A1:-1 | A2:+1 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 12]  67.75s – 74.80s
+  "It is very average and fits comfortably right in the middle of the market"
+  A1:-1 | A2:+1 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 13]  74.80s – 79.65s
+  "It does exactly what it promises and that is wonderfully refreshing"
+  A1:+3 | A2:+3 | A3:+3  →  avg=+3.00  label=Positive

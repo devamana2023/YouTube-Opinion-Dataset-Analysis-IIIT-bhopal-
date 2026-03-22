@@ -1,0 +1,57 @@
+Video ID  : YT021
+Speaker   : S21  |  Gender: Male  |  Age: 55
+Topic     : Product Review  |  Keyword: product review
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 5.42s
+  "My overall experience with this product has been nothing short of a disaster"
+  A1:-3 | A2:-1 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 02]  5.42s – 11.28s
+  "The advertised features are simply not present in the version that was shipped"
+  A1:-1 | A2:-2 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 03]  11.28s – 15.29s
+  "My skin reacted very badly to this product and I had to stop immediately"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 04]  15.29s – 21.88s
+  "It is very average and fits comfortably right in the middle of the market"
+  A1:+0 | A2:-1 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 05]  21.88s – 29.15s
+  "Overall it is a perfectly decent product but it has real room for improvement"
+  A1:+1 | A2:+1 | A3:-1  →  avg=+0.33  label=Positive
+
+[Utt 06]  29.15s – 36.28s
+  "The noise level from this product is unbearably loud and disturbs everyone"
+  A1:-1 | A2:-2 | A3:-3  →  avg=-2.00  label=Negative
+
+[Utt 07]  36.28s – 43.21s
+  "I have used similar products many times before and this one is comparable"
+  A1:+0 | A2:+1 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 08]  43.21s – 47.45s
+  "The performance here is quite consistent but not at all exciting in any way"
+  A1:-1 | A2:+0 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 09]  47.45s – 54.92s
+  "The battery dies so incredibly fast that it is practically completely unusable"
+  A1:-1 | A2:-1 | A3:-2  →  avg=-1.33  label=Negative
+
+[Utt 10]  54.92s – 61.36s
+  "My friends have all already asked me where they can also buy one"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 11]  61.36s – 67.69s
+  "It does not work as advertised at all and I feel completely deceived"
+  A1:-1 | A2:-2 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 12]  67.69s – 74.22s
+  "I shared this with my family and everyone absolutely loves it"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 13]  74.22s – 80.71s
+  "The advertised features are simply not present in the version that was shipped"
+  A1:-2 | A2:-2 | A3:-1  →  avg=-1.67  label=Negative

@@ -1,0 +1,57 @@
+Video ID  : YT033
+Speaker   : S33  |  Gender: Female  |  Age: 46
+Topic     : Opinion  |  Keyword: opinion
+Video Sentiment: Negative
+=================================================================
+
+[Utt 01]  0.00s – 6.43s
+  "The performance is perfectly steady but not remarkable in any real way at all"
+  A1:+0 | A2:+1 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 02]  6.43s – 11.09s
+  "My overall experience with this product has been nothing short of a disaster"
+  A1:-2 | A2:-3 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 03]  11.09s – 16.64s
+  "I might buy it again or I might try a different brand next time around"
+  A1:+1 | A2:+0 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 04]  16.64s – 24.07s
+  "I paid a premium price and received what is clearly a budget quality product"
+  A1:-3 | A2:-3 | A3:-3  →  avg=-3.00  label=Negative
+
+[Utt 05]  24.07s – 30.53s
+  "I feel completely let down by what initially looked like such a good product"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 06]  30.53s – 37.34s
+  "I am deeply frustrated with how poorly this product actually performs"
+  A1:-3 | A2:-1 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 07]  37.34s – 44.83s
+  "I deeply regret buying this and wish I had read more reviews beforehand"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 08]  44.83s – 51.46s
+  "The taste is absolutely awful and I could not finish even a single serving"
+  A1:-2 | A2:-3 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 09]  51.46s – 58.10s
+  "The smell is absolutely terrible and it gave me a splitting headache"
+  A1:-3 | A2:-2 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 10]  58.10s – 63.71s
+  "It stopped working entirely after just one week which is unacceptable"
+  A1:-2 | A2:-3 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 11]  63.71s – 68.45s
+  "Parts of it arrived badly damaged and the packaging offered zero protection"
+  A1:-3 | A2:-3 | A3:-3  →  avg=-3.00  label=Negative
+
+[Utt 12]  68.45s – 74.76s
+  "I have genuinely never felt so completely cheated by any product ever before"
+  A1:-3 | A2:-1 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 13]  74.76s – 82.18s
+  "The colors are nothing like what they show you in any of their pictures"
+  A1:-1 | A2:-2 | A3:-3  →  avg=-2.00  label=Negative

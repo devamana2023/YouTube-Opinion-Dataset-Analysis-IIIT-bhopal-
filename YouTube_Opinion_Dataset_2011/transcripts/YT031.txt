@@ -1,0 +1,57 @@
+Video ID  : YT031
+Speaker   : S31  |  Gender: Female  |  Age: 32
+Topic     : Cosmetics Review  |  Keyword: cosmetics review
+Video Sentiment: Positive
+=================================================================
+
+[Utt 01]  0.00s – 5.54s
+  "It does take some getting used to but works adequately fine once you do"
+  A1:+0 | A2:+0 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 02]  5.54s – 9.54s
+  "The performance is perfectly steady but not remarkable in any real way at all"
+  A1:+1 | A2:+0 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 03]  9.54s – 15.31s
+  "Absolutely every single part of this entire experience has been a frustration"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 04]  15.31s – 20.69s
+  "My experience has been nothing short of fantastic and I am thrilled"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 05]  20.69s – 27.28s
+  "The performance is perfectly steady but not remarkable in any real way at all"
+  A1:-1 | A2:-1 | A3:-1  →  avg=-1.00  label=Negative
+
+[Utt 06]  27.28s – 32.67s
+  "The performance is impressive and perfectly consistent every single time"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 07]  32.67s – 37.32s
+  "The convenience here is completely unmatched and saves so much time"
+  A1:+2 | A2:+1 | A3:+1  →  avg=+1.33  label=Positive
+
+[Utt 08]  37.32s – 41.36s
+  "Both practical and stylish which is such a rare and wonderful combination"
+  A1:+2 | A2:+2 | A3:+1  →  avg=+1.67  label=Positive
+
+[Utt 09]  41.36s – 48.15s
+  "My friends have all already asked me where they can also buy one"
+  A1:+3 | A2:+3 | A3:+2  →  avg=+2.67  label=Positive
+
+[Utt 10]  48.15s – 53.54s
+  "It does exactly what it promises and that is wonderfully refreshing"
+  A1:+1 | A2:+3 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 11]  53.54s – 57.62s
+  "The smell is divine and it uplifts my mood beautifully every morning"
+  A1:+3 | A2:+1 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 12]  57.62s – 63.04s
+  "It works exactly as described and then exceeded all expectations too"
+  A1:+2 | A2:+1 | A3:+1  →  avg=+1.33  label=Positive
+
+[Utt 13]  63.04s – 68.61s
+  "It does exactly what it promises and that is wonderfully refreshing"
+  A1:+3 | A2:+2 | A3:+1  →  avg=+2.00  label=Positive

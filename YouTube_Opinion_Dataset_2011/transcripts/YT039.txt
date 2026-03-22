@@ -1,0 +1,57 @@
+Video ID  : YT039
+Speaker   : S39  |  Gender: Female  |  Age: 15
+Topic     : Product Review  |  Keyword: product review
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 7.33s
+  "Incredibly durable and I have already put it through all its paces"
+  A1:+2 | A2:+2 | A3:+1  →  avg=+1.67  label=Positive
+
+[Utt 02]  7.33s – 13.13s
+  "The design is adequately simple and functional without being remotely creative"
+  A1:+1 | A2:+1 | A3:+0  →  avg=+0.67  label=Positive
+
+[Utt 03]  13.13s – 18.37s
+  "The colors are nothing like what they show you in any of their pictures"
+  A1:-1 | A2:-2 | A3:-3  →  avg=-2.00  label=Negative
+
+[Utt 04]  18.37s – 23.91s
+  "Using this has made my entire daily routine so much more enjoyable"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 05]  23.91s – 29.10s
+  "The performance here is quite consistent but not at all exciting in any way"
+  A1:+1 | A2:-1 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 06]  29.10s – 34.16s
+  "The advertised features are simply not present in the version that was shipped"
+  A1:-2 | A2:-2 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 07]  34.16s – 40.03s
+  "The motor made a horrible grinding noise and then stopped working entirely"
+  A1:-2 | A2:-3 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 08]  40.03s – 46.53s
+  "It leaks badly and has already ruined several surfaces in my home completely"
+  A1:-2 | A2:-1 | A3:-3  →  avg=-2.00  label=Negative
+
+[Utt 09]  46.53s – 52.24s
+  "Far beyond expectations and absolutely worth every single dollar spent"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 10]  52.24s – 59.38s
+  "The convenience here is completely unmatched and saves so much time"
+  A1:+3 | A2:+2 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 11]  59.38s – 65.79s
+  "I feel incredibly happy knowing I made the right choice buying this"
+  A1:+1 | A2:+2 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 12]  65.79s – 72.02s
+  "The customer experience has been wonderfully smooth and very pleasant"
+  A1:+1 | A2:+3 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 13]  72.02s – 77.39s
+  "It is okay but nothing particularly special or memorable about it at all"
+  A1:+0 | A2:+0 | A3:-1  →  avg=-0.33  label=Negative

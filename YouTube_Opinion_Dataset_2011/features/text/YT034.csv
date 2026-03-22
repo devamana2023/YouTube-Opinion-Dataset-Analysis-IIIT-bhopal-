@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,4.82,Positive,Not the best product I have ever used but certainly not the worst either,14,1,1,2,4.21,72
+2,4.82,11.74,Negative,I am neither particularly satisfied nor dissatisfied with my purchase overall,11,0,0,0,6.09,77
+3,11.74,16.21,Positive,I am beyond happy with this purchase and would buy it again immediately,13,1,0,0,4.54,71
+4,16.21,23.05,Negative,I feel completely let down by what initially looked like such a good product,14,1,0,0,4.5,76
+5,23.05,29.33,Negative,The design is adequately simple and functional without being remotely creative,11,0,0,0,6.18,78
+6,29.33,36.75,Negative,I paid a premium price and received what is clearly a budget quality product,14,0,0,0,4.5,76
+7,36.75,43.32,Positive,I am genuinely impressed by the fine attention to detail throughout,11,0,0,0,5.18,67
+8,43.32,48.25,Positive,The color and finish are even more beautiful in person than online,12,1,0,0,4.58,66
+9,48.25,52.76,Positive,It does take some getting used to but works adequately fine once you do,14,0,0,0,4.14,71
+10,52.76,58.12,Positive,I am beyond happy with this purchase and would buy it again immediately,13,1,0,0,4.54,71
+11,58.12,64.42,Positive,I might buy it again or I might try a different brand next time around,15,0,0,0,3.73,70
+12,64.42,69.54,Positive,My experience has been nothing short of fantastic and I am thrilled,12,1,0,0,4.67,67
+13,69.54,73.67,Positive,It completely solved a problem I have struggled with for many years now,13,0,0,0,4.54,71

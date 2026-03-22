@@ -1,0 +1,57 @@
+Video ID  : YT032
+Speaker   : S32  |  Gender: Male  |  Age: 24
+Topic     : Camera Review  |  Keyword: camera review
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 7.28s
+  "I feel incredibly happy knowing I made the right choice buying this"
+  A1:+3 | A2:+2 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 02]  7.28s – 14.10s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:+0 | A2:-1 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 03]  14.10s – 19.59s
+  "Not the best product I have ever used but certainly not the worst either"
+  A1:-1 | A2:+1 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 04]  19.59s – 26.91s
+  "It does take some getting used to but works adequately fine once you do"
+  A1:+1 | A2:+0 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 05]  26.91s – 33.45s
+  "I have quite mixed feelings and cannot definitively say whether it is good"
+  A1:+0 | A2:+1 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 06]  33.45s – 38.86s
+  "The smell is absolutely terrible and it gave me a splitting headache"
+  A1:-1 | A2:-1 | A3:-3  →  avg=-1.67  label=Negative
+
+[Utt 07]  38.86s – 44.47s
+  "I am blown away by how exceptionally good this product actually is"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 08]  44.47s – 50.98s
+  "The advertised features are simply not present in the version that was shipped"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 09]  50.98s – 57.51s
+  "This has genuinely improved the overall quality of my life at home"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 10]  57.51s – 62.30s
+  "It started malfunctioning completely after only three uses which is terrible"
+  A1:-1 | A2:-3 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 11]  62.30s – 67.82s
+  "This product has completely exceeded my expectations in every way"
+  A1:+2 | A2:+1 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 12]  67.82s – 74.25s
+  "It is far too heavy and bulky to be of any practical use in daily life"
+  A1:-2 | A2:-3 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 13]  74.25s – 81.08s
+  "The performance here is quite consistent but not at all exciting in any way"
+  A1:+0 | A2:-1 | A3:+0  →  avg=-0.33  label=Negative

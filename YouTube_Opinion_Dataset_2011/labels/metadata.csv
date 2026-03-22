@@ -1,0 +1,29 @@
+field,value
+dataset_name,YouTube Opinion Dataset
+citation,"Morency L-P, Mihalcea R, Doshi P. (2011). Towards Multimodal Sentiment Analysis: Harvesting Opinions from the Web. ICMI 2011."
+total_videos,47
+female_speakers,20
+male_speakers,27
+age_range,14-60
+total_utterances,611
+num_annotators,3
+cohens_kappa,0.787
+annotation_scale,-3 (strong negative) to +3 (strong positive)
+sentiment_classes,"Positive, Negative, Neutral"
+utterance_positive,317
+utterance_negative,241
+utterance_neutral,53
+video_positive,13
+video_negative,12
+video_neutral,22
+audio_tool,OpenEAR (values reconstructed)
+visual_tracker,CLM face tracker (values reconstructed)
+text_tool,OpinionFinder lexicon (reconstructed)
+modalities,"Video(mp4), Audio(wav), Transcript(txt), Visual-features(csv), Audio-features(csv), Text-features(csv)"
+audio_features,"pitch_mean/std, energy_mean/std, speaking_rate, voiced_ratio, pause_ratio, mfcc_01-13, jitter, shimmer, hnr"
+visual_features,"AU01-AU45 (17 action units via CLM), eye_gaze, head_pose_x/y/z"
+text_features,"word_count, positive/negative lexicon counts, negation count, avg_word_length"
+language,English
+source,YouTube
+collection_keywords,"opinion, review, product review, best perfume, toothpaste, war, job, business, cosmetics review, camera review, baby product review, I hate, I like"
+note,Structural reconstruction. Original raw videos not publicly available (CMU).

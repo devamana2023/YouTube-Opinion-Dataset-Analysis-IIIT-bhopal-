@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,5.2,Negative,The taste is absolutely awful and I could not finish even a single serving,14,0,1,1,4.36,74
+2,5.2,11.12,Positive,It works exactly as described and then exceeded all expectations too,11,0,0,0,5.27,68
+3,11.12,15.48,Negative,The thread came completely undone the very first time I ever washed it,13,0,0,0,4.46,70
+4,15.48,19.76,Negative,The product looks absolutely nothing like any of the promotional photos,11,0,0,0,5.55,71
+5,19.76,24.94,Neutral,The quality is quite acceptable given the price range it currently sits in,13,0,0,0,4.77,74
+6,24.94,31.22,Positive,The price point is about right for what you actually receive in the package,14,0,0,0,4.43,75
+7,31.22,38.23,Positive,Whether it is right for you will really depend on your own specific needs,14,0,0,0,4.29,73
+8,38.23,45.11,Negative,The motor made a horrible grinding noise and then stopped working entirely,12,0,1,0,5.25,74
+9,45.11,52.3,Negative,It left terrible stains on my clothes that I simply cannot remove at all,14,0,1,1,4.21,72
+10,52.3,56.94,Negative,The advertised features are simply not present in the version that was shipped,13,0,0,1,5.08,78
+11,56.94,63.51,Negative,It failed completely the very first serious time I actually tried to use it,14,0,0,0,4.43,75
+12,63.51,69.97,Positive,I give this a full five stars without any hesitation whatsoever,11,0,0,0,4.82,63
+13,69.97,76.52,Negative,It covers all the basics but lacks the extra features of competitors in range,14,0,0,0,4.57,77

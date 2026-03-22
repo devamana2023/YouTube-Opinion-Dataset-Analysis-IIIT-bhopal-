@@ -1,0 +1,57 @@
+Video ID  : YT010
+Speaker   : S10  |  Gender: Male  |  Age: 48
+Topic     : Opinion  |  Keyword: business
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 4.48s
+  "I shared this with my family and everyone absolutely loves it"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 02]  4.48s – 8.63s
+  "I feel completely let down by what initially looked like such a good product"
+  A1:-1 | A2:-1 | A3:-1  →  avg=-1.00  label=Negative
+
+[Utt 03]  8.63s – 13.98s
+  "Far beyond expectations and absolutely worth every single dollar spent"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 04]  13.98s – 18.33s
+  "I have been using this for weeks and love it more every single day"
+  A1:+1 | A2:+3 | A3:+1  →  avg=+1.67  label=Positive
+
+[Utt 05]  18.33s – 23.45s
+  "I deeply regret buying this and wish I had read more reviews beforehand"
+  A1:-3 | A2:-1 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 06]  23.45s – 28.49s
+  "Incredibly durable and I have already put it through all its paces"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 07]  28.49s – 33.42s
+  "I am neither particularly satisfied nor dissatisfied with my purchase overall"
+  A1:+1 | A2:-1 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 08]  33.42s – 40.00s
+  "I have absolutely no particularly strong feelings either way about this purchase"
+  A1:+1 | A2:+1 | A3:-1  →  avg=+0.33  label=Positive
+
+[Utt 09]  40.00s – 46.21s
+  "This product does get the basic job done which is the minimum I had expected"
+  A1:+1 | A2:+0 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 10]  46.21s – 53.52s
+  "This product does get the basic job done which is the minimum I had expected"
+  A1:+1 | A2:-1 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 11]  53.52s – 58.91s
+  "I might buy it again or I might try a different brand next time around"
+  A1:+1 | A2:+0 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 12]  58.91s – 65.90s
+  "I use it occasionally when needed and it serves its basic purpose adequately"
+  A1:+1 | A2:+0 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 13]  65.90s – 71.98s
+  "This product is a complete and total disappointment and waste of money"
+  A1:-2 | A2:-1 | A3:-3  →  avg=-2.00  label=Negative

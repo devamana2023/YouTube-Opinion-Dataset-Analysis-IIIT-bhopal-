@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,4.48,Positive,I shared this with my family and everyone absolutely loves it,11,0,0,0,4.64,61
+2,4.48,8.63,Negative,I feel completely let down by what initially looked like such a good product,14,1,0,0,4.5,76
+3,8.63,13.98,Positive,Far beyond expectations and absolutely worth every single dollar spent,10,0,0,0,6.1,70
+4,13.98,18.33,Positive,I have been using this for weeks and love it more every single day,14,1,0,0,3.79,66
+5,18.33,23.45,Negative,I deeply regret buying this and wish I had read more reviews beforehand,13,0,1,0,4.54,71
+6,23.45,28.49,Positive,Incredibly durable and I have already put it through all its paces,12,0,0,0,4.58,66
+7,28.49,33.42,Neutral,I am neither particularly satisfied nor dissatisfied with my purchase overall,11,0,0,0,6.09,77
+8,33.42,40.0,Positive,I have absolutely no particularly strong feelings either way about this purchase,12,0,0,1,5.75,80
+9,40.0,46.21,Neutral,This product does get the basic job done which is the minimum I had expected,15,0,0,0,4.13,76
+10,46.21,53.52,Negative,This product does get the basic job done which is the minimum I had expected,15,0,0,0,4.13,76
+11,53.52,58.91,Positive,I might buy it again or I might try a different brand next time around,15,0,0,0,3.73,70
+12,58.91,65.9,Neutral,I use it occasionally when needed and it serves its basic purpose adequately,13,0,0,0,4.92,76
+13,65.9,71.98,Negative,This product is a complete and total disappointment and waste of money,12,0,1,0,4.92,70

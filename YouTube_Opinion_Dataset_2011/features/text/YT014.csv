@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,4.18,Negative,Overall it is a perfectly decent product but it has real room for improvement,14,0,0,0,4.57,77
+2,4.18,9.17,Negative,I am neither particularly satisfied nor dissatisfied with my purchase overall,11,0,0,0,6.09,77
+3,9.17,14.66,Positive,I feel incredibly happy knowing I made the right choice buying this,12,1,0,0,4.67,67
+4,14.66,19.3,Positive,It does exactly what it promises and that is wonderfully refreshing,11,0,0,0,5.18,67
+5,19.3,23.67,Neutral,It does take some getting used to but works adequately fine once you do,14,0,0,0,4.14,71
+6,23.67,29.34,Positive,The warranty and after-service support have both been absolutely superb,10,1,0,0,6.2,71
+7,29.34,36.44,Positive,I would highly recommend this to everyone I know without hesitation,11,0,0,0,5.18,67
+8,36.44,41.84,Positive,Both practical and stylish which is such a rare and wonderful combination,12,1,0,0,5.17,73
+9,41.84,49.12,Positive,The color and finish are even more beautiful in person than online,12,1,0,0,4.58,66
+10,49.12,54.54,Neutral,Not the best product I have ever used but certainly not the worst either,14,1,1,2,4.21,72
+11,54.54,60.81,Positive,Both practical and stylish which is such a rare and wonderful combination,12,1,0,0,5.17,73
+12,60.81,66.31,Negative,It failed completely the very first serious time I actually tried to use it,14,0,0,0,4.43,75
+13,66.31,70.63,Positive,I am truly grateful for how much joy this simple product has brought,13,0,0,0,4.31,68

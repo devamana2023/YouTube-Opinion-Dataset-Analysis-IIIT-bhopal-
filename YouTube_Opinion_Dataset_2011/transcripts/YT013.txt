@@ -1,0 +1,57 @@
+Video ID  : YT013
+Speaker   : S13  |  Gender: Female  |  Age: 54
+Topic     : Opinion  |  Keyword: opinion
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 5.18s
+  "Absolutely nothing about this product lives up to its own bold marketing claims"
+  A1:-2 | A2:-2 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 02]  5.18s – 11.93s
+  "I would likely carefully consider other available options before buying again"
+  A1:+1 | A2:-1 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 03]  11.93s – 18.52s
+  "My skin reacted very badly to this product and I had to stop immediately"
+  A1:-1 | A2:-3 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 04]  18.52s – 23.15s
+  "I would say it is a reasonable enough option for the more budget conscious"
+  A1:+1 | A2:+0 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 05]  23.15s – 28.67s
+  "Some features work well while others leave quite a bit to be desired overall"
+  A1:+1 | A2:+1 | A3:+0  →  avg=+0.67  label=Positive
+
+[Utt 06]  28.67s – 33.10s
+  "The quality is quite acceptable given the price range it currently sits in"
+  A1:-1 | A2:+1 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 07]  33.10s – 38.50s
+  "I would highly recommend this to everyone I know without hesitation"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 08]  38.50s – 45.32s
+  "Absolutely nothing about this product lives up to its own bold marketing claims"
+  A1:-3 | A2:-3 | A3:-3  →  avg=-3.00  label=Negative
+
+[Utt 09]  45.32s – 52.43s
+  "I would likely carefully consider other available options before buying again"
+  A1:-1 | A2:+0 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 10]  52.43s – 58.04s
+  "I am neither particularly satisfied nor dissatisfied with my purchase overall"
+  A1:+0 | A2:-1 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 11]  58.04s – 62.50s
+  "The materials feel incredibly cheap and the construction is very poor"
+  A1:-1 | A2:-2 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 12]  62.50s – 67.44s
+  "The packaging was lovely and it arrived quickly with absolutely no issues"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 13]  67.44s – 74.43s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:+1 | A2:+0 | A3:+0  →  avg=+0.33  label=Positive

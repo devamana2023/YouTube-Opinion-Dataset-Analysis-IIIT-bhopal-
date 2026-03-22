@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,5.47,Positive,Incredibly durable and I have already put it through all its paces,12,0,0,0,4.58,66
+2,5.47,11.87,Positive,My experience has been nothing short of fantastic and I am thrilled,12,1,0,0,4.67,67
+3,11.87,17.15,Positive,The quality is outstanding and the value for money is excellent,11,2,0,0,4.82,63
+4,17.15,23.39,Positive,The technology inside is very clever and everything works so seamlessly,11,0,0,0,5.55,71
+5,23.39,29.21,Positive,Both practical and stylish which is such a rare and wonderful combination,12,1,0,0,5.17,73
+6,29.21,34.17,Negative,It is a reasonably safe choice if you want something predictable and reliable,13,0,0,0,5.0,77
+7,34.17,39.65,Positive,My skin has never looked so much better since I started using this,13,0,0,1,4.15,66
+8,39.65,44.13,Positive,The performance is impressive and perfectly consistent every single time,10,0,0,0,6.3,72
+9,44.13,49.27,Positive,I shared this with my family and everyone absolutely loves it,11,0,0,0,4.64,61
+10,49.27,54.63,Negative,I gave it multiple fair chances but it consistently disappoints me deeply,12,0,0,0,5.17,73
+11,54.63,60.2,Neutral,It is a reasonably safe choice if you want something predictable and reliable,13,0,0,0,5.0,77
+12,60.2,65.36,Negative,I have already warned all my close friends not to make the same mistake,14,0,0,1,4.14,71
+13,65.36,69.94,Positive,The results speak for themselves and I could not be more pleased,12,0,0,1,4.42,64

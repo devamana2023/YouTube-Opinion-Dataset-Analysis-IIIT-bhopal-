@@ -1,0 +1,57 @@
+Video ID  : YT044
+Speaker   : S44  |  Gender: Male  |  Age: 50
+Topic     : Opinion  |  Keyword: business
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 5.05s
+  "The color and finish are even more beautiful in person than online"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 02]  5.05s – 9.36s
+  "The motor made a horrible grinding noise and then stopped working entirely"
+  A1:-2 | A2:-2 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 03]  9.36s – 16.25s
+  "The results have been incredible and I am genuinely very satisfied"
+  A1:+3 | A2:+3 | A3:+1  →  avg=+2.33  label=Positive
+
+[Utt 04]  16.25s – 21.46s
+  "I would likely carefully consider other available options before buying again"
+  A1:-1 | A2:+0 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 05]  21.46s – 28.19s
+  "This brand has won a lifelong loyal customer with this amazing product"
+  A1:+3 | A2:+1 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 06]  28.19s – 33.58s
+  "Incredibly durable and I have already put it through all its paces"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 07]  33.58s – 37.66s
+  "The performance here is quite consistent but not at all exciting in any way"
+  A1:+0 | A2:+0 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 08]  37.66s – 43.52s
+  "I can see why some people would like this but it is really not for everyone"
+  A1:+0 | A2:+1 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 09]  43.52s – 49.96s
+  "It covers all the basics but lacks the extra features of competitors in range"
+  A1:+1 | A2:+1 | A3:+0  →  avg=+0.67  label=Positive
+
+[Utt 10]  49.96s – 55.02s
+  "I am neither particularly satisfied nor dissatisfied with my purchase overall"
+  A1:-1 | A2:+1 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 11]  55.02s – 59.29s
+  "The smell is divine and it uplifts my mood beautifully every morning"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 12]  59.29s – 65.84s
+  "It stopped working entirely after just one week which is unacceptable"
+  A1:-3 | A2:-3 | A3:-2  →  avg=-2.67  label=Negative
+
+[Utt 13]  65.84s – 72.87s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:+1 | A2:-1 | A3:+1  →  avg=+0.33  label=Positive

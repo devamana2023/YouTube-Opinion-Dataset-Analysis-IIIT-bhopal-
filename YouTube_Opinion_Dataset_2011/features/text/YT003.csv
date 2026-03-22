@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,6.63,Positive,It is comfortable functional and absolutely beautiful all at once,10,1,0,0,5.6,65
+2,6.63,13.29,Positive,The convenience here is completely unmatched and saves so much time,11,0,0,0,5.18,67
+3,13.29,20.14,Positive,The customer experience has been wonderfully smooth and very pleasant,10,0,0,0,6.0,69
+4,20.14,25.1,Positive,I have been using this for weeks and love it more every single day,14,1,0,0,3.79,66
+5,25.1,32.08,Positive,One of those genuinely rare products that truly delivers on its promise,12,0,0,0,5.0,71
+6,32.08,36.67,Negative,It does take some getting used to but works adequately fine once you do,14,0,0,0,4.14,71
+7,36.67,43.19,Negative,My skin reacted very badly to this product and I had to stop immediately,14,0,0,0,4.21,72
+8,43.19,48.34,Positive,Both practical and stylish which is such a rare and wonderful combination,12,1,0,0,5.17,73
+9,48.34,53.66,Negative,I cannot believe they are charging that high price for this poor quality,13,0,1,1,4.62,72
+10,53.66,60.17,Positive,The results have been incredible and I am genuinely very satisfied,11,0,0,0,5.09,66
+11,60.17,66.82,Positive,The price point is about right for what you actually receive in the package,14,0,0,0,4.43,75
+12,66.82,71.21,Negative,Absolutely every single part of this entire experience has been a frustration,12,0,0,0,5.5,77
+13,71.21,77.76,Positive,The build quality is very solid and it feels wonderfully premium,11,0,0,0,4.91,64

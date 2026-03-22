@@ -1,0 +1,57 @@
+Video ID  : YT025
+Speaker   : S25  |  Gender: Female  |  Age: 48
+Topic     : Product Review  |  Keyword: baby product review
+Video Sentiment: Positive
+=================================================================
+
+[Utt 01]  0.00s – 4.29s
+  "It is comfortable functional and absolutely beautiful all at once"
+  A1:+1 | A2:+3 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 02]  4.29s – 10.32s
+  "I simply cannot stop telling everyone about this truly amazing find"
+  A1:+3 | A2:+1 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 03]  10.32s – 15.28s
+  "The texture is absolutely perfect and it applies so smoothly and evenly"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 04]  15.28s – 20.34s
+  "Some features work well while others leave quite a bit to be desired overall"
+  A1:+0 | A2:-1 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 05]  20.34s – 26.33s
+  "I am beyond happy with this purchase and would buy it again immediately"
+  A1:+1 | A2:+2 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 06]  26.33s – 32.48s
+  "I gave it multiple fair chances but it consistently disappoints me deeply"
+  A1:-3 | A2:-3 | A3:-1  →  avg=-2.33  label=Negative
+
+[Utt 07]  32.48s – 39.15s
+  "Both practical and stylish which is such a rare and wonderful combination"
+  A1:+1 | A2:+3 | A3:+1  →  avg=+1.67  label=Positive
+
+[Utt 08]  39.15s – 45.01s
+  "Whether it is right for you will really depend on your own specific needs"
+  A1:+1 | A2:+0 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 09]  45.01s – 49.60s
+  "I have quite mixed feelings and cannot definitively say whether it is good"
+  A1:+0 | A2:+0 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 10]  49.60s – 55.53s
+  "It is okay but nothing particularly special or memorable about it at all"
+  A1:+1 | A2:+1 | A3:+1  →  avg=+1.00  label=Positive
+
+[Utt 11]  55.53s – 61.45s
+  "It is okay but nothing particularly special or memorable about it at all"
+  A1:+0 | A2:-1 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 12]  61.45s – 66.53s
+  "This brand has won a lifelong loyal customer with this amazing product"
+  A1:+2 | A2:+1 | A3:+1  →  avg=+1.33  label=Positive
+
+[Utt 13]  66.53s – 72.52s
+  "A fair enough product that does what it should without any real added extras"
+  A1:+0 | A2:-1 | A3:+0  →  avg=-0.33  label=Negative

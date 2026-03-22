@@ -1,0 +1,57 @@
+Video ID  : YT018
+Speaker   : S18  |  Gender: Male  |  Age: 38
+Topic     : Product Review  |  Keyword: product review
+Video Sentiment: Negative
+=================================================================
+
+[Utt 01]  0.00s – 7.17s
+  "It is far too unnecessarily complicated for what it is supposed to do simply"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 02]  7.17s – 14.18s
+  "I had such high hopes but this product has let me down completely"
+  A1:-3 | A2:-2 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 03]  14.18s – 20.32s
+  "The instructions are confusing and the entire setup was a total nightmare"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 04]  20.32s – 26.02s
+  "It is very average and fits comfortably right in the middle of the market"
+  A1:+1 | A2:+1 | A3:+0  →  avg=+0.67  label=Positive
+
+[Utt 05]  26.02s – 33.22s
+  "My friends have all already asked me where they can also buy one"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 06]  33.22s – 40.10s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:+0 | A2:+1 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 07]  40.10s – 45.87s
+  "I would say it is a reasonable enough option for the more budget conscious"
+  A1:+0 | A2:+1 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 08]  45.87s – 53.05s
+  "Parts of it arrived badly damaged and the packaging offered zero protection"
+  A1:-3 | A2:-2 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 09]  53.05s – 59.54s
+  "Assembly is practically impossible and the printed instructions are all wrong"
+  A1:-3 | A2:-3 | A3:-3  →  avg=-3.00  label=Negative
+
+[Utt 10]  59.54s – 63.87s
+  "Assembly is practically impossible and the printed instructions are all wrong"
+  A1:-1 | A2:-1 | A3:-3  →  avg=-1.67  label=Negative
+
+[Utt 11]  63.87s – 67.87s
+  "Parts of it arrived badly damaged and the packaging offered zero protection"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 12]  67.87s – 73.36s
+  "The instructions are confusing and the entire setup was a total nightmare"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 13]  73.36s – 79.87s
+  "The quality is absolutely terrible and it broke after just a few uses"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative

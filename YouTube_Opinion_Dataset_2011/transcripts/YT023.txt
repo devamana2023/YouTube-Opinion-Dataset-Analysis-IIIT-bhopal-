@@ -1,0 +1,57 @@
+Video ID  : YT023
+Speaker   : S23  |  Gender: Female  |  Age: 36
+Topic     : Cosmetics Review  |  Keyword: cosmetics review
+Video Sentiment: Negative
+=================================================================
+
+[Utt 01]  0.00s – 5.03s
+  "The charging process takes forever and then provides almost no battery life"
+  A1:-1 | A2:-1 | A3:-3  →  avg=-1.67  label=Negative
+
+[Utt 02]  5.03s – 11.41s
+  "I would say it is a reasonable enough option for the more budget conscious"
+  A1:-1 | A2:-1 | A3:+0  →  avg=-0.67  label=Negative
+
+[Utt 03]  11.41s – 15.66s
+  "I had such high hopes but this product has let me down completely"
+  A1:-3 | A2:-3 | A3:-2  →  avg=-2.67  label=Negative
+
+[Utt 04]  15.66s – 19.76s
+  "Some features work well while others leave quite a bit to be desired overall"
+  A1:+1 | A2:+0 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 05]  19.76s – 26.57s
+  "I shared this with my family and everyone absolutely loves it"
+  A1:+3 | A2:+2 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 06]  26.57s – 33.02s
+  "Absolutely every single part of this entire experience has been a frustration"
+  A1:-3 | A2:-2 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 07]  33.02s – 39.37s
+  "The app integration is wonderfully smooth and very intuitive to use"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 08]  39.37s – 46.69s
+  "The motor made a horrible grinding noise and then stopped working entirely"
+  A1:-3 | A2:-2 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 09]  46.69s – 53.06s
+  "It does not work as advertised at all and I feel completely deceived"
+  A1:-3 | A2:-2 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 10]  53.06s – 60.32s
+  "It left terrible stains on my clothes that I simply cannot remove at all"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 11]  60.32s – 65.49s
+  "Whether it is right for you will really depend on your own specific needs"
+  A1:-1 | A2:+1 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 12]  65.49s – 71.92s
+  "It is comfortable functional and absolutely beautiful all at once"
+  A1:+1 | A2:+2 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 13]  71.92s – 76.51s
+  "The texture is absolutely perfect and it applies so smoothly and evenly"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive

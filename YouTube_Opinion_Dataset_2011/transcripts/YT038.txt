@@ -1,0 +1,57 @@
+Video ID  : YT038
+Speaker   : S38  |  Gender: Male  |  Age: 43
+Topic     : Opinion  |  Keyword: opinion
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 7.31s
+  "I can see why some people would like this but it is really not for everyone"
+  A1:+0 | A2:+0 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 02]  7.31s – 12.21s
+  "It is okay but nothing particularly special or memorable about it at all"
+  A1:+0 | A2:+1 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 03]  12.21s – 17.38s
+  "The design is adequately simple and functional without being remotely creative"
+  A1:+0 | A2:+1 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 04]  17.38s – 23.30s
+  "I have used similar products many times before and this one is comparable"
+  A1:+1 | A2:+0 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 05]  23.30s – 30.42s
+  "Cleaning this product is a complete and absolute nightmare every single time"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 06]  30.42s – 34.58s
+  "The performance is perfectly steady but not remarkable in any real way at all"
+  A1:+0 | A2:+1 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 07]  34.58s – 41.95s
+  "I have absolutely no particularly strong feelings either way about this purchase"
+  A1:+0 | A2:+0 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 08]  41.95s – 47.31s
+  "The product works as described but I had honestly expected a fair bit more"
+  A1:+0 | A2:+0 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 09]  47.31s – 54.64s
+  "I give this a full five stars without any hesitation whatsoever"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 10]  54.64s – 62.06s
+  "I have been using this for weeks and love it more every single day"
+  A1:+3 | A2:+1 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 11]  62.06s – 68.46s
+  "The advertised features are simply not present in the version that was shipped"
+  A1:-1 | A2:-1 | A3:-3  →  avg=-1.67  label=Negative
+
+[Utt 12]  68.46s – 74.92s
+  "Everything about this product is well designed and incredibly thoughtful"
+  A1:+2 | A2:+1 | A3:+1  →  avg=+1.33  label=Positive
+
+[Utt 13]  74.92s – 82.29s
+  "Parts of it arrived badly damaged and the packaging offered zero protection"
+  A1:-2 | A2:-1 | A3:-1  →  avg=-1.33  label=Negative

@@ -1,0 +1,57 @@
+Video ID  : YT045
+Speaker   : S45  |  Gender: Male  |  Age: 43
+Topic     : Product Review  |  Keyword: review
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 5.33s
+  "The performance here is quite consistent but not at all exciting in any way"
+  A1:-1 | A2:+0 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 02]  5.33s – 11.37s
+  "Some features work well while others leave quite a bit to be desired overall"
+  A1:+1 | A2:-1 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 03]  11.37s – 16.89s
+  "I am absolutely delighted with how well this works for me daily"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 04]  16.89s – 23.79s
+  "It leaks badly and has already ruined several surfaces in my home completely"
+  A1:-3 | A2:-3 | A3:-2  →  avg=-2.67  label=Negative
+
+[Utt 05]  23.79s – 30.09s
+  "Assembly is practically impossible and the printed instructions are all wrong"
+  A1:-2 | A2:-2 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 06]  30.09s – 36.72s
+  "The noise level from this product is unbearably loud and disturbs everyone"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 07]  36.72s – 41.30s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:-1 | A2:+0 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 08]  41.30s – 46.40s
+  "The technology inside is very clever and everything works so seamlessly"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 09]  46.40s – 52.71s
+  "I have quite mixed feelings and cannot definitively say whether it is good"
+  A1:+0 | A2:-1 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 10]  52.71s – 59.88s
+  "It arrived well packaged and works absolutely perfectly right out of box"
+  A1:+2 | A2:+1 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 11]  59.88s – 64.05s
+  "I am neither particularly satisfied nor dissatisfied with my purchase overall"
+  A1:+0 | A2:-1 | A3:+0  →  avg=-0.33  label=Negative
+
+[Utt 12]  64.05s – 69.75s
+  "I feel incredibly happy knowing I made the right choice buying this"
+  A1:+3 | A2:+2 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 13]  69.75s – 77.04s
+  "This product does get the basic job done which is the minimum I had expected"
+  A1:+1 | A2:+1 | A3:+1  →  avg=+1.00  label=Positive

@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,5.54,Neutral,It does take some getting used to but works adequately fine once you do,14,0,0,0,4.14,71
+2,5.54,9.54,Positive,The performance is perfectly steady but not remarkable in any real way at all,14,0,0,1,4.57,77
+3,9.54,15.31,Negative,Absolutely every single part of this entire experience has been a frustration,12,0,0,0,5.5,77
+4,15.31,20.69,Positive,My experience has been nothing short of fantastic and I am thrilled,12,1,0,0,4.67,67
+5,20.69,27.28,Negative,The performance is perfectly steady but not remarkable in any real way at all,14,0,0,1,4.57,77
+6,27.28,32.67,Positive,The performance is impressive and perfectly consistent every single time,10,0,0,0,6.3,72
+7,32.67,37.32,Positive,The convenience here is completely unmatched and saves so much time,11,0,0,0,5.18,67
+8,37.32,41.36,Positive,Both practical and stylish which is such a rare and wonderful combination,12,1,0,0,5.17,73
+9,41.36,48.15,Positive,My friends have all already asked me where they can also buy one,13,0,0,0,4.0,64
+10,48.15,53.54,Positive,It does exactly what it promises and that is wonderfully refreshing,11,0,0,0,5.18,67
+11,53.54,57.62,Positive,The smell is divine and it uplifts my mood beautifully every morning,12,0,0,0,4.75,68
+12,57.62,63.04,Positive,It works exactly as described and then exceeded all expectations too,11,0,0,0,5.27,68
+13,63.04,68.61,Positive,It does exactly what it promises and that is wonderfully refreshing,11,0,0,0,5.18,67

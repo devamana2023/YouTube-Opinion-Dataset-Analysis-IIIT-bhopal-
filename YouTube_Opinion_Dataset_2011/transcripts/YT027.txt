@@ -1,0 +1,57 @@
+Video ID  : YT027
+Speaker   : S27  |  Gender: Male  |  Age: 25
+Topic     : Product Review  |  Keyword: product review
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 6.72s
+  "I have used similar products many times before and this one is comparable"
+  A1:+1 | A2:+1 | A3:+1  →  avg=+1.00  label=Positive
+
+[Utt 02]  6.72s – 11.20s
+  "The app is absolutely full of bugs and crashes every single time I open it"
+  A1:-3 | A2:-1 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 03]  11.20s – 16.94s
+  "It does the job adequately but I would certainly not call it impressive"
+  A1:+0 | A2:-1 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 04]  16.94s – 24.15s
+  "The quality is quite acceptable given the price range it currently sits in"
+  A1:+0 | A2:+1 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 05]  24.15s – 31.57s
+  "The product works as described but I had honestly expected a fair bit more"
+  A1:+1 | A2:-1 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 06]  31.57s – 37.55s
+  "I would likely carefully consider other available options before buying again"
+  A1:+1 | A2:+1 | A3:+1  →  avg=+1.00  label=Positive
+
+[Utt 07]  37.55s – 42.43s
+  "Customer service was shockingly rude dismissive and completely unhelpful"
+  A1:-2 | A2:-1 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 08]  42.43s – 47.08s
+  "Whether it is right for you will really depend on your own specific needs"
+  A1:+1 | A2:+0 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 09]  47.08s – 53.08s
+  "The thread came completely undone the very first time I ever washed it"
+  A1:-3 | A2:-2 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 10]  53.08s – 58.12s
+  "This has genuinely improved the overall quality of my life at home"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 11]  58.12s – 63.34s
+  "I am neither particularly satisfied nor dissatisfied with my purchase overall"
+  A1:+1 | A2:+1 | A3:+0  →  avg=+0.67  label=Positive
+
+[Utt 12]  63.34s – 68.38s
+  "The customer experience has been wonderfully smooth and very pleasant"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 13]  68.38s – 73.86s
+  "It is far too heavy and bulky to be of any practical use in daily life"
+  A1:-2 | A2:-3 | A3:-2  →  avg=-2.33  label=Negative

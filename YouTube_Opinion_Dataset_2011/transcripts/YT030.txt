@@ -1,0 +1,57 @@
+Video ID  : YT030
+Speaker   : S30  |  Gender: Male  |  Age: 57
+Topic     : Opinion  |  Keyword: opinion
+Video Sentiment: Negative
+=================================================================
+
+[Utt 01]  0.00s – 6.86s
+  "The thread came completely undone the very first time I ever washed it"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 02]  6.86s – 11.64s
+  "Whether it is right for you will really depend on your own specific needs"
+  A1:+1 | A2:+0 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 03]  11.64s – 15.95s
+  "It arrived well packaged and works absolutely perfectly right out of box"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 04]  15.95s – 22.57s
+  "The performance is impressive and perfectly consistent every single time"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 05]  22.57s – 28.69s
+  "My overall experience with this product has been nothing short of a disaster"
+  A1:-2 | A2:-2 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 06]  28.69s – 33.78s
+  "It arrived well packaged and works absolutely perfectly right out of box"
+  A1:+3 | A2:+3 | A3:+1  →  avg=+2.33  label=Positive
+
+[Utt 07]  33.78s – 38.93s
+  "The app is absolutely full of bugs and crashes every single time I open it"
+  A1:-1 | A2:-1 | A3:-1  →  avg=-1.00  label=Negative
+
+[Utt 08]  38.93s – 43.04s
+  "The instructions are confusing and the entire setup was a total nightmare"
+  A1:-2 | A2:-2 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 09]  43.04s – 48.92s
+  "I am returning this immediately and demanding a full refund right away"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 10]  48.92s – 53.19s
+  "Whether it is right for you will really depend on your own specific needs"
+  A1:+0 | A2:+0 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 11]  53.19s – 59.66s
+  "I contacted support multiple times repeatedly and was completely ignored"
+  A1:-2 | A2:-3 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 12]  59.66s – 63.75s
+  "Not the best product I have ever used but certainly not the worst either"
+  A1:+1 | A2:-1 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 13]  63.75s – 68.30s
+  "I have already warned all my close friends not to make the same mistake"
+  A1:-2 | A2:-1 | A3:-2  →  avg=-1.67  label=Negative

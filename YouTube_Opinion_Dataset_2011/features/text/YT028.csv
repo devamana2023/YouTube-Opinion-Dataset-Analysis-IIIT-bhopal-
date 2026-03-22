@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,4.44,Positive,I shared this with my family and everyone absolutely loves it,11,0,0,0,4.64,61
+2,4.44,10.93,Negative,I would give this zero stars if only the rating system allowed me to do so,16,0,0,0,3.69,74
+3,10.93,15.33,Negative,I cannot believe they are charging that high price for this poor quality,13,0,1,1,4.62,72
+4,15.33,20.79,Positive,The smell is divine and it uplifts my mood beautifully every morning,12,0,0,0,4.75,68
+5,20.79,25.12,Negative,I cannot believe they are charging that high price for this poor quality,13,0,1,1,4.62,72
+6,25.12,30.19,Positive,My experience has been nothing short of fantastic and I am thrilled,12,1,0,0,4.67,67
+7,30.19,36.6,Negative,It left terrible stains on my clothes that I simply cannot remove at all,14,0,1,1,4.21,72
+8,36.6,42.7,Neutral,The performance is perfectly steady but not remarkable in any real way at all,14,0,0,1,4.57,77
+9,42.7,47.18,Positive,It is comfortable functional and absolutely beautiful all at once,10,1,0,0,5.6,65
+10,47.18,51.55,Negative,Cleaning this product is a complete and absolute nightmare every single time,12,0,0,0,5.42,76
+11,51.55,56.29,Positive,The app integration is wonderfully smooth and very intuitive to use,11,0,0,0,5.18,67
+12,56.29,60.79,Negative,Do not make the same mistake I made and waste your hard earned money on this,16,0,1,1,3.81,76
+13,60.79,67.03,Negative,The instruction manual could be considerably clearer but I managed fine,11,0,0,0,5.55,71

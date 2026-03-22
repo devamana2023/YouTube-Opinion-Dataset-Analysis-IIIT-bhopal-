@@ -1,0 +1,57 @@
+Video ID  : YT014
+Speaker   : S14  |  Gender: Male  |  Age: 23
+Topic     : Camera Review  |  Keyword: camera review
+Video Sentiment: Positive
+=================================================================
+
+[Utt 01]  0.00s – 4.18s
+  "Overall it is a perfectly decent product but it has real room for improvement"
+  A1:-1 | A2:+1 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 02]  4.18s – 9.17s
+  "I am neither particularly satisfied nor dissatisfied with my purchase overall"
+  A1:-1 | A2:-1 | A3:+0  →  avg=-0.67  label=Negative
+
+[Utt 03]  9.17s – 14.66s
+  "I feel incredibly happy knowing I made the right choice buying this"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 04]  14.66s – 19.30s
+  "It does exactly what it promises and that is wonderfully refreshing"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 05]  19.30s – 23.67s
+  "It does take some getting used to but works adequately fine once you do"
+  A1:-1 | A2:+0 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 06]  23.67s – 29.34s
+  "The warranty and after-service support have both been absolutely superb"
+  A1:+3 | A2:+3 | A3:+2  →  avg=+2.67  label=Positive
+
+[Utt 07]  29.34s – 36.44s
+  "I would highly recommend this to everyone I know without hesitation"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 08]  36.44s – 41.84s
+  "Both practical and stylish which is such a rare and wonderful combination"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 09]  41.84s – 49.12s
+  "The color and finish are even more beautiful in person than online"
+  A1:+3 | A2:+3 | A3:+2  →  avg=+2.67  label=Positive
+
+[Utt 10]  49.12s – 54.54s
+  "Not the best product I have ever used but certainly not the worst either"
+  A1:+1 | A2:-1 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 11]  54.54s – 60.81s
+  "Both practical and stylish which is such a rare and wonderful combination"
+  A1:+3 | A2:+1 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 12]  60.81s – 66.31s
+  "It failed completely the very first serious time I actually tried to use it"
+  A1:-3 | A2:-2 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 13]  66.31s – 70.63s
+  "I am truly grateful for how much joy this simple product has brought"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive

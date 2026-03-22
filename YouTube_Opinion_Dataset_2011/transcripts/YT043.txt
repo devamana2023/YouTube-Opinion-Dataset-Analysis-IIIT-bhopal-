@@ -1,0 +1,57 @@
+Video ID  : YT043
+Speaker   : S43  |  Gender: Female  |  Age: 25
+Topic     : Product Review  |  Keyword: best perfume
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 5.47s
+  "Incredibly durable and I have already put it through all its paces"
+  A1:+3 | A2:+1 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 02]  5.47s – 11.87s
+  "My experience has been nothing short of fantastic and I am thrilled"
+  A1:+3 | A2:+2 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 03]  11.87s – 17.15s
+  "The quality is outstanding and the value for money is excellent"
+  A1:+3 | A2:+3 | A3:+1  →  avg=+2.33  label=Positive
+
+[Utt 04]  17.15s – 23.39s
+  "The technology inside is very clever and everything works so seamlessly"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 05]  23.39s – 29.21s
+  "Both practical and stylish which is such a rare and wonderful combination"
+  A1:+3 | A2:+3 | A3:+3  →  avg=+3.00  label=Positive
+
+[Utt 06]  29.21s – 34.17s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:+1 | A2:-1 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 07]  34.17s – 39.65s
+  "My skin has never looked so much better since I started using this"
+  A1:+3 | A2:+3 | A3:+3  →  avg=+3.00  label=Positive
+
+[Utt 08]  39.65s – 44.13s
+  "The performance is impressive and perfectly consistent every single time"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 09]  44.13s – 49.27s
+  "I shared this with my family and everyone absolutely loves it"
+  A1:+1 | A2:+3 | A3:+1  →  avg=+1.67  label=Positive
+
+[Utt 10]  49.27s – 54.63s
+  "I gave it multiple fair chances but it consistently disappoints me deeply"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 11]  54.63s – 60.20s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:-1 | A2:+0 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 12]  60.20s – 65.36s
+  "I have already warned all my close friends not to make the same mistake"
+  A1:-3 | A2:-3 | A3:-1  →  avg=-2.33  label=Negative
+
+[Utt 13]  65.36s – 69.94s
+  "The results speak for themselves and I could not be more pleased"
+  A1:+3 | A2:+1 | A3:+2  →  avg=+2.00  label=Positive

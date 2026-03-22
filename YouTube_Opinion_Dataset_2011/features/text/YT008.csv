@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,5.21,Negative,The motor made a horrible grinding noise and then stopped working entirely,12,0,1,0,5.25,74
+2,5.21,10.23,Positive,The warranty and after-service support have both been absolutely superb,10,1,0,0,6.2,71
+3,10.23,17.03,Neutral,The performance is perfectly steady but not remarkable in any real way at all,14,0,0,1,4.57,77
+4,17.03,24.42,Negative,It is a reasonably safe choice if you want something predictable and reliable,13,0,0,0,5.0,77
+5,24.42,29.05,Positive,This brand has won a lifelong loyal customer with this amazing product,12,1,0,0,4.92,70
+6,29.05,35.36,Negative,Assembly is practically impossible and the printed instructions are all wrong,11,0,0,0,6.09,77
+7,35.36,41.77,Positive,It is a reasonably safe choice if you want something predictable and reliable,13,0,0,0,5.0,77
+8,41.77,48.91,Negative,Assembly is practically impossible and the printed instructions are all wrong,11,0,0,0,6.09,77
+9,48.91,56.38,Neutral,I might buy it again or I might try a different brand next time around,15,0,0,0,3.73,70
+10,56.38,63.31,Positive,I would likely carefully consider other available options before buying again,11,0,0,0,6.09,77
+11,63.31,67.54,Negative,The battery dies so incredibly fast that it is practically completely unusable,12,0,0,0,5.58,78
+12,67.54,71.76,Negative,Absolutely every single part of this entire experience has been a frustration,12,0,0,0,5.5,77
+13,71.76,75.88,Negative,The quality is absolutely terrible and it broke after just a few uses,13,0,2,0,4.38,69

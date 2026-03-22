@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,5.61,Negative,Parts of it arrived badly damaged and the packaging offered zero protection,12,0,0,0,5.33,75
+2,5.61,11.25,Negative,I had such high hopes but this product has let me down completely,13,0,0,0,4.08,65
+3,11.25,15.4,Negative,The fit is entirely wrong and the sizing chart on their website is misleading,14,0,0,0,4.57,77
+4,15.4,21.2,Positive,Both practical and stylish which is such a rare and wonderful combination,12,1,0,0,5.17,73
+5,21.2,26.83,Negative,I deeply regret buying this and wish I had read more reviews beforehand,13,0,1,0,4.54,71
+6,26.83,33.88,Neutral,I might buy it again or I might try a different brand next time around,15,0,0,0,3.73,70
+7,33.88,39.62,Negative,I have genuinely never felt so completely cheated by any product ever before,13,0,0,1,4.92,76
+8,39.62,44.48,Positive,It covers all the basics but lacks the extra features of competitors in range,14,0,0,0,4.57,77
+9,44.48,49.56,Negative,It does the job adequately but I would certainly not call it impressive,13,0,0,1,4.54,71
+10,49.56,55.9,Positive,I have absolutely no particularly strong feelings either way about this purchase,12,0,0,1,5.75,80
+11,55.9,61.95,Positive,One of those genuinely rare products that truly delivers on its promise,12,0,0,0,5.0,71
+12,61.95,66.39,Positive,I cannot imagine ever going back to my old product after using this,13,0,0,1,4.23,67
+13,66.39,70.51,Negative,I gave it multiple fair chances but it consistently disappoints me deeply,12,0,0,0,5.17,73

@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,6.93,Negative,It does take some getting used to but works adequately fine once you do,14,0,0,0,4.14,71
+2,6.93,11.49,Positive,It completely solved a problem I have struggled with for many years now,13,0,0,0,4.54,71
+3,11.49,17.5,Positive,I am genuinely impressed by the fine attention to detail throughout,11,0,0,0,5.18,67
+4,17.5,22.3,Positive,Using this has made my entire daily routine so much more enjoyable,12,0,0,0,4.58,66
+5,22.3,29.29,Positive,The packaging was lovely and it arrived quickly with absolutely no issues,12,0,0,1,5.17,73
+6,29.29,34.62,Positive,I shared this with my family and everyone absolutely loves it,11,0,0,0,4.64,61
+7,34.62,41.63,Positive,The support team was incredibly helpful responsive and professional,9,0,0,0,6.56,67
+8,41.63,48.03,Positive,I am neither particularly satisfied nor dissatisfied with my purchase overall,11,0,0,0,6.09,77
+9,48.03,54.36,Negative,The battery dies so incredibly fast that it is practically completely unusable,12,0,0,0,5.58,78
+10,54.36,60.06,Positive,It is comfortable functional and absolutely beautiful all at once,10,1,0,0,5.6,65
+11,60.06,64.83,Positive,One of those genuinely rare products that truly delivers on its promise,12,0,0,0,5.0,71
+12,64.83,69.96,Positive,Overall it is a perfectly decent product but it has real room for improvement,14,0,0,0,4.57,77
+13,69.96,75.13,Negative,This product does get the basic job done which is the minimum I had expected,15,0,0,0,4.13,76

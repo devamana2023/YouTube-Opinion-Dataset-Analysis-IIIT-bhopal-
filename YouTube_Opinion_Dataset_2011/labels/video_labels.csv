@@ -1,0 +1,48 @@
+video_id,speaker_id,gender,age,topic_category,search_keyword,video_sentiment_label
+YT001,S01,Female,28,Product Review,product review,Positive
+YT002,S02,Male,35,Camera Review,camera review,Neutral
+YT003,S03,Female,22,Cosmetics Review,cosmetics review,Positive
+YT004,S04,Male,41,Opinion,opinion,Negative
+YT005,S05,Female,19,Product Review,product review,Positive
+YT006,S06,Male,30,Opinion,I hate,Negative
+YT007,S07,Female,45,Product Review,review,Positive
+YT008,S08,Male,26,Opinion,war,Negative
+YT009,S09,Female,33,Product Review,best perfume,Positive
+YT010,S10,Male,48,Opinion,business,Neutral
+YT011,S11,Female,37,Product Review,baby product review,Positive
+YT012,S12,Male,29,Product Review,toothpaste,Positive
+YT013,S13,Female,54,Opinion,opinion,Neutral
+YT014,S14,Male,23,Camera Review,camera review,Positive
+YT015,S15,Female,31,Opinion,I like,Positive
+YT016,S16,Male,44,Product Review,review,Negative
+YT017,S17,Female,26,Opinion,opinion,Positive
+YT018,S18,Male,38,Product Review,product review,Negative
+YT019,S19,Female,42,Opinion,I like,Positive
+YT020,S20,Male,34,Opinion,opinion,Neutral
+YT021,S21,Male,55,Product Review,product review,Neutral
+YT022,S22,Male,52,Opinion,opinion,Negative
+YT023,S23,Female,36,Cosmetics Review,cosmetics review,Negative
+YT024,S24,Male,28,Opinion,I hate,Negative
+YT025,S25,Female,48,Product Review,baby product review,Positive
+YT026,S26,Male,33,Opinion,opinion,Neutral
+YT027,S27,Male,25,Product Review,product review,Neutral
+YT028,S28,Male,40,Opinion,I hate,Negative
+YT029,S29,Female,29,Opinion,I like,Neutral
+YT030,S30,Male,57,Opinion,opinion,Negative
+YT031,S31,Female,32,Cosmetics Review,cosmetics review,Positive
+YT032,S32,Male,24,Camera Review,camera review,Neutral
+YT033,S33,Female,46,Opinion,opinion,Negative
+YT034,S34,Male,36,Product Review,product review,Neutral
+YT035,S35,Female,21,Opinion,I hate,Negative
+YT036,S36,Male,47,Product Review,review,Neutral
+YT037,S37,Female,55,Opinion,opinion,Neutral
+YT038,S38,Male,43,Opinion,opinion,Neutral
+YT039,S39,Female,15,Product Review,product review,Neutral
+YT040,S40,Male,60,Opinion,opinion,Neutral
+YT041,S41,Female,38,Product Review,product review,Neutral
+YT042,S42,Male,31,Opinion,I hate,Neutral
+YT043,S43,Female,25,Product Review,best perfume,Neutral
+YT044,S44,Male,50,Opinion,business,Neutral
+YT045,S45,Male,43,Product Review,review,Neutral
+YT046,S46,Male,27,Opinion,opinion,Neutral
+YT047,S47,Male,14,Product Review,review,Neutral

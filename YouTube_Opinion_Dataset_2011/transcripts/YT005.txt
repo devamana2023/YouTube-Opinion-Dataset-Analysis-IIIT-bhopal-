@@ -1,0 +1,57 @@
+Video ID  : YT005
+Speaker   : S05  |  Gender: Female  |  Age: 19
+Topic     : Product Review  |  Keyword: product review
+Video Sentiment: Positive
+=================================================================
+
+[Utt 01]  0.00s – 6.74s
+  "The charging process takes forever and then provides almost no battery life"
+  A1:-2 | A2:-2 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 02]  6.74s – 13.81s
+  "I shared this with my family and everyone absolutely loves it"
+  A1:+2 | A2:+2 | A3:+1  →  avg=+1.67  label=Positive
+
+[Utt 03]  13.81s – 18.83s
+  "The support team was incredibly helpful responsive and professional"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 04]  18.83s – 22.91s
+  "My experience has been nothing short of fantastic and I am thrilled"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 05]  22.91s – 29.59s
+  "The build quality is very solid and it feels wonderfully premium"
+  A1:+2 | A2:+1 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 06]  29.59s – 36.06s
+  "I simply cannot stop telling everyone about this truly amazing find"
+  A1:+3 | A2:+3 | A3:+1  →  avg=+2.33  label=Positive
+
+[Utt 07]  36.06s – 40.06s
+  "I have used similar products many times before and this one is comparable"
+  A1:+0 | A2:+1 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 08]  40.06s – 46.25s
+  "I would say it is a reasonable enough option for the more budget conscious"
+  A1:-1 | A2:-1 | A3:-1  →  avg=-1.00  label=Negative
+
+[Utt 09]  46.25s – 53.65s
+  "I am blown away by how exceptionally good this product actually is"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 10]  53.65s – 60.51s
+  "I feel amazing every single time I use this wonderful product"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 11]  60.51s – 64.83s
+  "It is okay but nothing particularly special or memorable about it at all"
+  A1:+0 | A2:-1 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 12]  64.83s – 71.98s
+  "The technology inside is very clever and everything works so seamlessly"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 13]  71.98s – 77.43s
+  "I feel incredibly happy knowing I made the right choice buying this"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive

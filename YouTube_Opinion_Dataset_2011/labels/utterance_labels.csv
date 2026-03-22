@@ -1,0 +1,612 @@
+video_id,speaker_id,utterance_id,start_time,end_time,duration_sec,transcript,annotator_1,annotator_2,annotator_3,avg_score,sentiment_label,video_level_sentiment
+YT001,S01,1,0.0,4.39,4.39,It is functional and reliable enough but it completely lacks that wow factor,0,-1,-1,-0.67,Negative,Positive
+YT001,S01,2,4.39,9.12,4.73,The packaging was lovely and it arrived quickly with absolutely no issues,1,3,2,2.0,Positive,Positive
+YT001,S01,3,9.12,14.05,4.93,The instruction manual could be considerably clearer but I managed fine,0,-1,0,-0.33,Negative,Positive
+YT001,S01,4,14.05,18.92,4.87,My experience has been nothing short of fantastic and I am thrilled,2,1,3,2.0,Positive,Positive
+YT001,S01,5,18.92,23.67,4.75,The smell is divine and it uplifts my mood beautifully every morning,1,2,3,2.0,Positive,Positive
+YT001,S01,6,23.67,27.93,4.26,It works exactly as described and then exceeded all expectations too,3,2,2,2.33,Positive,Positive
+YT001,S01,7,27.93,33.21,5.28,The quality is outstanding and the value for money is excellent,2,2,2,2.0,Positive,Positive
+YT001,S01,8,33.21,39.76,6.55,The support team was incredibly helpful responsive and professional,3,3,3,3.0,Positive,Positive
+YT001,S01,9,39.76,44.58,4.82,I am neither particularly satisfied nor dissatisfied with my purchase overall,-1,-1,-1,-1.0,Negative,Positive
+YT001,S01,10,44.58,49.76,5.18,The texture is absolutely perfect and it applies so smoothly and evenly,1,2,2,1.67,Positive,Positive
+YT001,S01,11,49.76,54.73,4.97,I cannot imagine ever going back to my old product after using this,2,1,3,2.0,Positive,Positive
+YT001,S01,12,54.73,59.1,4.37,The color and finish are even more beautiful in person than online,3,2,3,2.67,Positive,Positive
+YT001,S01,13,59.1,64.05,4.95,I am genuinely impressed by the fine attention to detail throughout,2,1,2,1.67,Positive,Positive
+YT002,S02,1,0.0,5.04,5.04,It does take some getting used to but works adequately fine once you do,0,0,1,0.33,Positive,Neutral
+YT002,S02,2,5.04,11.97,6.93,It does take some getting used to but works adequately fine once you do,1,-1,1,0.33,Positive,Neutral
+YT002,S02,3,11.97,17.9,5.93,I would highly recommend this to everyone I know without hesitation,2,1,3,2.0,Positive,Neutral
+YT002,S02,4,17.9,22.34,4.44,This brand has won a lifelong loyal customer with this amazing product,2,1,3,2.0,Positive,Neutral
+YT002,S02,5,22.34,27.95,5.61,Parts of it arrived badly damaged and the packaging offered zero protection,-3,-2,-1,-2.0,Negative,Neutral
+YT002,S02,6,27.95,33.09,5.14,It left terrible stains on my clothes that I simply cannot remove at all,-2,-2,-2,-2.0,Negative,Neutral
+YT002,S02,7,33.09,40.2,7.11,The smell is absolutely terrible and it gave me a splitting headache,-3,-3,-2,-2.67,Negative,Neutral
+YT002,S02,8,40.2,44.58,4.38,I am absolutely delighted with how well this works for me daily,2,1,2,1.67,Positive,Neutral
+YT002,S02,9,44.58,51.48,6.9,The fit is entirely wrong and the sizing chart on their website is misleading,-3,-1,-2,-2.0,Negative,Neutral
+YT002,S02,10,51.48,56.11,4.63,I feel incredibly happy knowing I made the right choice buying this,3,3,1,2.33,Positive,Neutral
+YT002,S02,11,56.11,61.64,5.53,Far beyond expectations and absolutely worth every single dollar spent,1,2,3,2.0,Positive,Neutral
+YT002,S02,12,61.64,65.88,4.24,Whether it is right for you will really depend on your own specific needs,1,0,0,0.33,Positive,Neutral
+YT002,S02,13,65.88,72.94,7.06,The performance here is quite consistent but not at all exciting in any way,-1,1,1,0.33,Positive,Neutral
+YT003,S03,1,0.0,6.63,6.63,It is comfortable functional and absolutely beautiful all at once,2,3,2,2.33,Positive,Positive
+YT003,S03,2,6.63,13.29,6.66,The convenience here is completely unmatched and saves so much time,3,3,1,2.33,Positive,Positive
+YT003,S03,3,13.29,20.14,6.85,The customer experience has been wonderfully smooth and very pleasant,3,3,2,2.67,Positive,Positive
+YT003,S03,4,20.14,25.1,4.96,I have been using this for weeks and love it more every single day,1,3,2,2.0,Positive,Positive
+YT003,S03,5,25.1,32.08,6.98,One of those genuinely rare products that truly delivers on its promise,2,2,3,2.33,Positive,Positive
+YT003,S03,6,32.08,36.67,4.59,It does take some getting used to but works adequately fine once you do,-1,-1,1,-0.33,Negative,Positive
+YT003,S03,7,36.67,43.19,6.52,My skin reacted very badly to this product and I had to stop immediately,-2,-3,-3,-2.67,Negative,Positive
+YT003,S03,8,43.19,48.34,5.15,Both practical and stylish which is such a rare and wonderful combination,2,2,3,2.33,Positive,Positive
+YT003,S03,9,48.34,53.66,5.32,I cannot believe they are charging that high price for this poor quality,-3,-3,-2,-2.67,Negative,Positive
+YT003,S03,10,53.66,60.17,6.51,The results have been incredible and I am genuinely very satisfied,2,1,3,2.0,Positive,Positive
+YT003,S03,11,60.17,66.82,6.65,The price point is about right for what you actually receive in the package,1,1,0,0.67,Positive,Positive
+YT003,S03,12,66.82,71.21,4.39,Absolutely every single part of this entire experience has been a frustration,-3,-2,-3,-2.67,Negative,Positive
+YT003,S03,13,71.21,77.76,6.55,The build quality is very solid and it feels wonderfully premium,1,1,2,1.33,Positive,Positive
+YT004,S04,1,0.0,7.4,7.4,The warranty and after-service support have both been absolutely superb,3,3,2,2.67,Positive,Negative
+YT004,S04,2,7.4,13.27,5.87,I have used products ten times cheaper that perform dramatically better,-2,-2,-2,-2.0,Negative,Negative
+YT004,S04,3,13.27,18.87,5.6,I am deeply frustrated with how poorly this product actually performs,-3,-3,-3,-3.0,Negative,Negative
+YT004,S04,4,18.87,24.53,5.66,The quality is absolutely terrible and it broke after just a few uses,-1,-2,-3,-2.0,Negative,Negative
+YT004,S04,5,24.53,29.89,5.36,It arrived on time and in reasonably good condition which is a solid start,-1,-1,-1,-1.0,Negative,Negative
+YT004,S04,6,29.89,34.37,4.48,The colors are nothing like what they show you in any of their pictures,-3,-2,-3,-2.67,Negative,Negative
+YT004,S04,7,34.37,40.7,6.33,The price point is about right for what you actually receive in the package,1,1,-1,0.33,Positive,Negative
+YT004,S04,8,40.7,46.12,5.42,The price point is about right for what you actually receive in the package,-1,1,1,0.33,Positive,Negative
+YT004,S04,9,46.12,50.77,4.65,The product looks absolutely nothing like any of the promotional photos,-3,-1,-2,-2.0,Negative,Negative
+YT004,S04,10,50.77,56.98,6.21,The instructions are confusing and the entire setup was a total nightmare,-3,-2,-2,-2.33,Negative,Negative
+YT004,S04,11,56.98,62.85,5.87,I might buy it again or I might try a different brand next time around,0,-1,0,-0.33,Negative,Negative
+YT004,S04,12,62.85,67.16,4.31,The materials feel incredibly cheap and the construction is very poor,-1,-2,-2,-1.67,Negative,Negative
+YT004,S04,13,67.16,74.61,7.45,The support team was incredibly helpful responsive and professional,2,3,3,2.67,Positive,Negative
+YT005,S05,1,0.0,6.74,6.74,The charging process takes forever and then provides almost no battery life,-2,-2,-2,-2.0,Negative,Positive
+YT005,S05,2,6.74,13.81,7.07,I shared this with my family and everyone absolutely loves it,2,2,1,1.67,Positive,Positive
+YT005,S05,3,13.81,18.83,5.02,The support team was incredibly helpful responsive and professional,3,2,2,2.33,Positive,Positive
+YT005,S05,4,18.83,22.91,4.08,My experience has been nothing short of fantastic and I am thrilled,2,3,2,2.33,Positive,Positive
+YT005,S05,5,22.91,29.59,6.68,The build quality is very solid and it feels wonderfully premium,2,1,2,1.67,Positive,Positive
+YT005,S05,6,29.59,36.06,6.47,I simply cannot stop telling everyone about this truly amazing find,3,3,1,2.33,Positive,Positive
+YT005,S05,7,36.06,40.06,4.0,I have used similar products many times before and this one is comparable,0,1,0,0.33,Positive,Positive
+YT005,S05,8,40.06,46.25,6.19,I would say it is a reasonable enough option for the more budget conscious,-1,-1,-1,-1.0,Negative,Positive
+YT005,S05,9,46.25,53.65,7.4,I am blown away by how exceptionally good this product actually is,2,1,3,2.0,Positive,Positive
+YT005,S05,10,53.65,60.51,6.86,I feel amazing every single time I use this wonderful product,2,2,3,2.33,Positive,Positive
+YT005,S05,11,60.51,64.83,4.32,It is okay but nothing particularly special or memorable about it at all,0,-1,-1,-0.67,Negative,Positive
+YT005,S05,12,64.83,71.98,7.15,The technology inside is very clever and everything works so seamlessly,3,2,2,2.33,Positive,Positive
+YT005,S05,13,71.98,77.43,5.45,I feel incredibly happy knowing I made the right choice buying this,2,2,2,2.0,Positive,Positive
+YT006,S06,1,0.0,5.2,5.2,The taste is absolutely awful and I could not finish even a single serving,-2,-2,-2,-2.0,Negative,Negative
+YT006,S06,2,5.2,11.12,5.92,It works exactly as described and then exceeded all expectations too,3,2,2,2.33,Positive,Negative
+YT006,S06,3,11.12,15.48,4.36,The thread came completely undone the very first time I ever washed it,-3,-3,-3,-3.0,Negative,Negative
+YT006,S06,4,15.48,19.76,4.28,The product looks absolutely nothing like any of the promotional photos,-3,-3,-1,-2.33,Negative,Negative
+YT006,S06,5,19.76,24.94,5.18,The quality is quite acceptable given the price range it currently sits in,0,-1,1,0.0,Neutral,Negative
+YT006,S06,6,24.94,31.22,6.28,The price point is about right for what you actually receive in the package,1,1,1,1.0,Positive,Negative
+YT006,S06,7,31.22,38.23,7.01,Whether it is right for you will really depend on your own specific needs,-1,1,1,0.33,Positive,Negative
+YT006,S06,8,38.23,45.11,6.88,The motor made a horrible grinding noise and then stopped working entirely,-1,-1,-2,-1.33,Negative,Negative
+YT006,S06,9,45.11,52.3,7.19,It left terrible stains on my clothes that I simply cannot remove at all,-3,-3,-3,-3.0,Negative,Negative
+YT006,S06,10,52.3,56.94,4.64,The advertised features are simply not present in the version that was shipped,-2,-2,-1,-1.67,Negative,Negative
+YT006,S06,11,56.94,63.51,6.57,It failed completely the very first serious time I actually tried to use it,-1,-1,-1,-1.0,Negative,Negative
+YT006,S06,12,63.51,69.97,6.46,I give this a full five stars without any hesitation whatsoever,2,2,3,2.33,Positive,Negative
+YT006,S06,13,69.97,76.52,6.55,It covers all the basics but lacks the extra features of competitors in range,0,-1,-1,-0.67,Negative,Negative
+YT007,S07,1,0.0,6.93,6.93,It does take some getting used to but works adequately fine once you do,-1,0,-1,-0.67,Negative,Positive
+YT007,S07,2,6.93,11.49,4.56,It completely solved a problem I have struggled with for many years now,1,1,2,1.33,Positive,Positive
+YT007,S07,3,11.49,17.5,6.01,I am genuinely impressed by the fine attention to detail throughout,2,3,3,2.67,Positive,Positive
+YT007,S07,4,17.5,22.3,4.8,Using this has made my entire daily routine so much more enjoyable,3,2,2,2.33,Positive,Positive
+YT007,S07,5,22.3,29.29,6.99,The packaging was lovely and it arrived quickly with absolutely no issues,3,2,3,2.67,Positive,Positive
+YT007,S07,6,29.29,34.62,5.33,I shared this with my family and everyone absolutely loves it,3,2,2,2.33,Positive,Positive
+YT007,S07,7,34.62,41.63,7.01,The support team was incredibly helpful responsive and professional,3,3,3,3.0,Positive,Positive
+YT007,S07,8,41.63,48.03,6.4,I am neither particularly satisfied nor dissatisfied with my purchase overall,1,1,1,1.0,Positive,Positive
+YT007,S07,9,48.03,54.36,6.33,The battery dies so incredibly fast that it is practically completely unusable,-3,-3,-2,-2.67,Negative,Positive
+YT007,S07,10,54.36,60.06,5.7,It is comfortable functional and absolutely beautiful all at once,3,2,3,2.67,Positive,Positive
+YT007,S07,11,60.06,64.83,4.77,One of those genuinely rare products that truly delivers on its promise,1,1,2,1.33,Positive,Positive
+YT007,S07,12,64.83,69.96,5.13,Overall it is a perfectly decent product but it has real room for improvement,1,1,-1,0.33,Positive,Positive
+YT007,S07,13,69.96,75.13,5.17,This product does get the basic job done which is the minimum I had expected,0,0,-1,-0.33,Negative,Positive
+YT008,S08,1,0.0,5.21,5.21,The motor made a horrible grinding noise and then stopped working entirely,-1,-2,-2,-1.67,Negative,Negative
+YT008,S08,2,5.21,10.23,5.02,The warranty and after-service support have both been absolutely superb,3,2,3,2.67,Positive,Negative
+YT008,S08,3,10.23,17.03,6.8,The performance is perfectly steady but not remarkable in any real way at all,-1,0,1,0.0,Neutral,Negative
+YT008,S08,4,17.03,24.42,7.39,It is a reasonably safe choice if you want something predictable and reliable,0,0,-1,-0.33,Negative,Negative
+YT008,S08,5,24.42,29.05,4.63,This brand has won a lifelong loyal customer with this amazing product,3,2,3,2.67,Positive,Negative
+YT008,S08,6,29.05,35.36,6.31,Assembly is practically impossible and the printed instructions are all wrong,-3,-3,-1,-2.33,Negative,Negative
+YT008,S08,7,35.36,41.77,6.41,It is a reasonably safe choice if you want something predictable and reliable,1,0,0,0.33,Positive,Negative
+YT008,S08,8,41.77,48.91,7.14,Assembly is practically impossible and the printed instructions are all wrong,-3,-1,-3,-2.33,Negative,Negative
+YT008,S08,9,48.91,56.38,7.47,I might buy it again or I might try a different brand next time around,1,-1,0,0.0,Neutral,Negative
+YT008,S08,10,56.38,63.31,6.93,I would likely carefully consider other available options before buying again,0,1,0,0.33,Positive,Negative
+YT008,S08,11,63.31,67.54,4.23,The battery dies so incredibly fast that it is practically completely unusable,-3,-3,-3,-3.0,Negative,Negative
+YT008,S08,12,67.54,71.76,4.22,Absolutely every single part of this entire experience has been a frustration,-1,-1,-3,-1.67,Negative,Negative
+YT008,S08,13,71.76,75.88,4.12,The quality is absolutely terrible and it broke after just a few uses,-3,-3,-2,-2.67,Negative,Negative
+YT009,S09,1,0.0,6.16,6.16,The packaging was lovely and it arrived quickly with absolutely no issues,2,1,1,1.33,Positive,Positive
+YT009,S09,2,6.16,13.51,7.35,My skin has never looked so much better since I started using this,3,2,2,2.33,Positive,Positive
+YT009,S09,3,13.51,20.2,6.69,The performance here is quite consistent but not at all exciting in any way,0,-1,-1,-0.67,Negative,Positive
+YT009,S09,4,20.2,26.59,6.39,The smell is divine and it uplifts my mood beautifully every morning,1,1,2,1.33,Positive,Positive
+YT009,S09,5,26.59,31.44,4.85,The warranty and after-service support have both been absolutely superb,2,1,2,1.67,Positive,Positive
+YT009,S09,6,31.44,37.86,6.42,It works exactly as described and then exceeded all expectations too,2,2,3,2.33,Positive,Positive
+YT009,S09,7,37.86,42.56,4.7,The app integration is wonderfully smooth and very intuitive to use,2,2,1,1.67,Positive,Positive
+YT009,S09,8,42.56,49.87,7.31,It leaks badly and has already ruined several surfaces in my home completely,-1,-3,-1,-1.67,Negative,Positive
+YT009,S09,9,49.87,55.14,5.27,The product works as described but I had honestly expected a fair bit more,-1,0,0,-0.33,Negative,Positive
+YT009,S09,10,55.14,60.96,5.82,It completely solved a problem I have struggled with for many years now,1,2,3,2.0,Positive,Positive
+YT009,S09,11,60.96,67.29,6.33,I was skeptical at first but now I am a completely true believer,2,2,3,2.33,Positive,Positive
+YT009,S09,12,67.29,73.08,5.79,I am deeply frustrated with how poorly this product actually performs,-2,-3,-2,-2.33,Negative,Positive
+YT009,S09,13,73.08,80.43,7.35,It completely solved a problem I have struggled with for many years now,3,1,2,2.0,Positive,Positive
+YT010,S10,1,0.0,4.48,4.48,I shared this with my family and everyone absolutely loves it,2,3,3,2.67,Positive,Neutral
+YT010,S10,2,4.48,8.63,4.15,I feel completely let down by what initially looked like such a good product,-1,-1,-1,-1.0,Negative,Neutral
+YT010,S10,3,8.63,13.98,5.35,Far beyond expectations and absolutely worth every single dollar spent,3,2,3,2.67,Positive,Neutral
+YT010,S10,4,13.98,18.33,4.35,I have been using this for weeks and love it more every single day,1,3,1,1.67,Positive,Neutral
+YT010,S10,5,18.33,23.45,5.12,I deeply regret buying this and wish I had read more reviews beforehand,-3,-1,-2,-2.0,Negative,Neutral
+YT010,S10,6,23.45,28.49,5.04,Incredibly durable and I have already put it through all its paces,3,2,3,2.67,Positive,Neutral
+YT010,S10,7,28.49,33.42,4.93,I am neither particularly satisfied nor dissatisfied with my purchase overall,1,-1,0,0.0,Neutral,Neutral
+YT010,S10,8,33.42,40.0,6.58,I have absolutely no particularly strong feelings either way about this purchase,1,1,-1,0.33,Positive,Neutral
+YT010,S10,9,40.0,46.21,6.21,This product does get the basic job done which is the minimum I had expected,1,0,-1,0.0,Neutral,Neutral
+YT010,S10,10,46.21,53.52,7.31,This product does get the basic job done which is the minimum I had expected,1,-1,-1,-0.33,Negative,Neutral
+YT010,S10,11,53.52,58.91,5.39,I might buy it again or I might try a different brand next time around,1,0,1,0.67,Positive,Neutral
+YT010,S10,12,58.91,65.9,6.99,I use it occasionally when needed and it serves its basic purpose adequately,1,0,-1,0.0,Neutral,Neutral
+YT010,S10,13,65.9,71.98,6.08,This product is a complete and total disappointment and waste of money,-2,-1,-3,-2.0,Negative,Neutral
+YT011,S11,1,0.0,6.37,6.37,The warranty and after-service support have both been absolutely superb,2,3,3,2.67,Positive,Positive
+YT011,S11,2,6.37,10.42,4.05,The warranty and after-service support have both been absolutely superb,3,3,3,3.0,Positive,Positive
+YT011,S11,3,10.42,14.55,4.13,The smell is divine and it uplifts my mood beautifully every morning,3,3,3,3.0,Positive,Positive
+YT011,S11,4,14.55,19.61,5.06,It works exactly as described and then exceeded all expectations too,3,1,1,1.67,Positive,Positive
+YT011,S11,5,19.61,25.15,5.54,I cannot imagine ever going back to my old product after using this,1,2,3,2.0,Positive,Positive
+YT011,S11,6,25.15,31.6,6.45,It is comfortable functional and absolutely beautiful all at once,2,3,3,2.67,Positive,Positive
+YT011,S11,7,31.6,37.93,6.33,One of those genuinely rare products that truly delivers on its promise,3,2,3,2.67,Positive,Positive
+YT011,S11,8,37.93,42.99,5.06,I am truly grateful for how much joy this simple product has brought,1,2,2,1.67,Positive,Positive
+YT011,S11,9,42.99,48.82,5.83,My overall experience with this product has been nothing short of a disaster,-3,-3,-1,-2.33,Negative,Positive
+YT011,S11,10,48.82,53.93,5.11,The battery life is very impressive and lasts much longer than advertised,3,1,3,2.33,Positive,Positive
+YT011,S11,11,53.93,60.07,6.14,The support team was incredibly helpful responsive and professional,2,2,3,2.33,Positive,Positive
+YT011,S11,12,60.07,65.05,4.98,One of those genuinely rare products that truly delivers on its promise,3,2,1,2.0,Positive,Positive
+YT011,S11,13,65.05,71.88,6.83,It is far too unnecessarily complicated for what it is supposed to do simply,-2,-3,-1,-2.0,Negative,Positive
+YT012,S12,1,0.0,7.08,7.08,Both practical and stylish which is such a rare and wonderful combination,1,2,1,1.33,Positive,Positive
+YT012,S12,2,7.08,13.24,6.16,I cannot imagine ever going back to my old product after using this,2,2,1,1.67,Positive,Positive
+YT012,S12,3,13.24,20.73,7.49,This product does get the basic job done which is the minimum I had expected,0,1,-1,0.0,Neutral,Positive
+YT012,S12,4,20.73,25.8,5.07,It does exactly what it promises and that is wonderfully refreshing,3,2,2,2.33,Positive,Positive
+YT012,S12,5,25.8,32.09,6.29,I would say it is a reasonable enough option for the more budget conscious,1,1,-1,0.33,Positive,Positive
+YT012,S12,6,32.09,38.08,5.99,It is comfortable functional and absolutely beautiful all at once,2,1,2,1.67,Positive,Positive
+YT012,S12,7,38.08,43.29,5.21,This is a genuinely dangerous product and should be recalled immediately,-2,-3,-3,-2.67,Negative,Positive
+YT012,S12,8,43.29,48.14,4.85,Whether it is right for you will really depend on your own specific needs,-1,0,0,-0.33,Negative,Positive
+YT012,S12,9,48.14,54.33,6.19,The texture is absolutely perfect and it applies so smoothly and evenly,3,3,1,2.33,Positive,Positive
+YT012,S12,10,54.33,60.98,6.65,Both practical and stylish which is such a rare and wonderful combination,1,1,2,1.33,Positive,Positive
+YT012,S12,11,60.98,66.46,5.48,The technology inside is very clever and everything works so seamlessly,2,2,2,2.0,Positive,Positive
+YT012,S12,12,66.46,71.03,4.57,My overall experience with this product has been nothing short of a disaster,-3,-2,-2,-2.33,Negative,Positive
+YT012,S12,13,71.03,76.42,5.39,I am neither particularly satisfied nor dissatisfied with my purchase overall,-1,-1,0,-0.67,Negative,Positive
+YT013,S13,1,0.0,5.18,5.18,Absolutely nothing about this product lives up to its own bold marketing claims,-2,-2,-2,-2.0,Negative,Neutral
+YT013,S13,2,5.18,11.93,6.75,I would likely carefully consider other available options before buying again,1,-1,-1,-0.33,Negative,Neutral
+YT013,S13,3,11.93,18.52,6.59,My skin reacted very badly to this product and I had to stop immediately,-1,-3,-2,-2.0,Negative,Neutral
+YT013,S13,4,18.52,23.15,4.63,I would say it is a reasonable enough option for the more budget conscious,1,0,0,0.33,Positive,Neutral
+YT013,S13,5,23.15,28.67,5.52,Some features work well while others leave quite a bit to be desired overall,1,1,0,0.67,Positive,Neutral
+YT013,S13,6,28.67,33.1,4.43,The quality is quite acceptable given the price range it currently sits in,-1,1,-1,-0.33,Negative,Neutral
+YT013,S13,7,33.1,38.5,5.4,I would highly recommend this to everyone I know without hesitation,2,3,2,2.33,Positive,Neutral
+YT013,S13,8,38.5,45.32,6.82,Absolutely nothing about this product lives up to its own bold marketing claims,-3,-3,-3,-3.0,Negative,Neutral
+YT013,S13,9,45.32,52.43,7.11,I would likely carefully consider other available options before buying again,-1,0,-1,-0.67,Negative,Neutral
+YT013,S13,10,52.43,58.04,5.61,I am neither particularly satisfied nor dissatisfied with my purchase overall,0,-1,-1,-0.67,Negative,Neutral
+YT013,S13,11,58.04,62.5,4.46,The materials feel incredibly cheap and the construction is very poor,-1,-2,-2,-1.67,Negative,Neutral
+YT013,S13,12,62.5,67.44,4.94,The packaging was lovely and it arrived quickly with absolutely no issues,2,3,2,2.33,Positive,Neutral
+YT013,S13,13,67.44,74.43,6.99,It is a reasonably safe choice if you want something predictable and reliable,1,0,0,0.33,Positive,Neutral
+YT014,S14,1,0.0,4.18,4.18,Overall it is a perfectly decent product but it has real room for improvement,-1,1,-1,-0.33,Negative,Positive
+YT014,S14,2,4.18,9.17,4.99,I am neither particularly satisfied nor dissatisfied with my purchase overall,-1,-1,0,-0.67,Negative,Positive
+YT014,S14,3,9.17,14.66,5.49,I feel incredibly happy knowing I made the right choice buying this,2,2,2,2.0,Positive,Positive
+YT014,S14,4,14.66,19.3,4.64,It does exactly what it promises and that is wonderfully refreshing,2,2,3,2.33,Positive,Positive
+YT014,S14,5,19.3,23.67,4.37,It does take some getting used to but works adequately fine once you do,-1,0,1,0.0,Neutral,Positive
+YT014,S14,6,23.67,29.34,5.67,The warranty and after-service support have both been absolutely superb,3,3,2,2.67,Positive,Positive
+YT014,S14,7,29.34,36.44,7.1,I would highly recommend this to everyone I know without hesitation,2,2,2,2.0,Positive,Positive
+YT014,S14,8,36.44,41.84,5.4,Both practical and stylish which is such a rare and wonderful combination,2,3,2,2.33,Positive,Positive
+YT014,S14,9,41.84,49.12,7.28,The color and finish are even more beautiful in person than online,3,3,2,2.67,Positive,Positive
+YT014,S14,10,49.12,54.54,5.42,Not the best product I have ever used but certainly not the worst either,1,-1,0,0.0,Neutral,Positive
+YT014,S14,11,54.54,60.81,6.27,Both practical and stylish which is such a rare and wonderful combination,3,1,3,2.33,Positive,Positive
+YT014,S14,12,60.81,66.31,5.5,It failed completely the very first serious time I actually tried to use it,-3,-2,-3,-2.67,Negative,Positive
+YT014,S14,13,66.31,70.63,4.32,I am truly grateful for how much joy this simple product has brought,2,2,3,2.33,Positive,Positive
+YT015,S15,1,0.0,4.61,4.61,The app integration is wonderfully smooth and very intuitive to use,2,3,1,2.0,Positive,Positive
+YT015,S15,2,4.61,11.12,6.51,I simply cannot stop telling everyone about this truly amazing find,1,3,3,2.33,Positive,Positive
+YT015,S15,3,11.12,18.13,7.01,I was recommended this by a close friend and they were absolutely right,3,2,2,2.33,Positive,Positive
+YT015,S15,4,18.13,24.99,6.86,I am blown away by how exceptionally good this product actually is,3,1,2,2.0,Positive,Positive
+YT015,S15,5,24.99,31.12,6.13,The company took many weeks to respond and then offered absolutely no solution,-3,-1,-1,-1.67,Negative,Positive
+YT015,S15,6,31.12,35.28,4.16,I am absolutely delighted with how well this works for me daily,3,2,2,2.33,Positive,Positive
+YT015,S15,7,35.28,41.34,6.06,The packaging was lovely and it arrived quickly with absolutely no issues,2,2,1,1.67,Positive,Positive
+YT015,S15,8,41.34,48.72,7.38,The results have been incredible and I am genuinely very satisfied,2,2,3,2.33,Positive,Positive
+YT015,S15,9,48.72,53.67,4.95,The warranty and after-service support have both been absolutely superb,1,2,3,2.0,Positive,Positive
+YT015,S15,10,53.67,59.46,5.79,I am beyond happy with this purchase and would buy it again immediately,3,2,3,2.67,Positive,Positive
+YT015,S15,11,59.46,65.48,6.02,My friends have all already asked me where they can also buy one,3,2,2,2.33,Positive,Positive
+YT015,S15,12,65.48,69.82,4.34,The product works as described but I had honestly expected a fair bit more,-1,-1,0,-0.67,Negative,Positive
+YT015,S15,13,69.82,75.0,5.18,I am genuinely impressed by the fine attention to detail throughout,2,2,1,1.67,Positive,Positive
+YT016,S16,1,0.0,5.23,5.23,It is far too heavy and bulky to be of any practical use in daily life,-3,-1,-2,-2.0,Negative,Negative
+YT016,S16,2,5.23,10.3,5.07,Absolutely every single part of this entire experience has been a frustration,-2,-1,-2,-1.67,Negative,Negative
+YT016,S16,3,10.3,15.92,5.62,It leaks badly and has already ruined several surfaces in my home completely,-3,-3,-2,-2.67,Negative,Negative
+YT016,S16,4,15.92,20.56,4.64,My friends have all already asked me where they can also buy one,3,3,2,2.67,Positive,Negative
+YT016,S16,5,20.56,27.23,6.67,The motor made a horrible grinding noise and then stopped working entirely,-1,-1,-2,-1.33,Negative,Negative
+YT016,S16,6,27.23,33.44,6.21,Do not make the same mistake I made and waste your hard earned money on this,-2,-2,-3,-2.33,Negative,Negative
+YT016,S16,7,33.44,38.42,4.98,Do not make the same mistake I made and waste your hard earned money on this,-1,-2,-2,-1.67,Negative,Negative
+YT016,S16,8,38.42,43.45,5.03,I had such high hopes but this product has let me down completely,-1,-3,-3,-2.33,Negative,Negative
+YT016,S16,9,43.45,48.91,5.46,I am genuinely impressed by the fine attention to detail throughout,3,3,3,3.0,Positive,Negative
+YT016,S16,10,48.91,55.77,6.86,I feel completely let down by what initially looked like such a good product,-3,-3,-2,-2.67,Negative,Negative
+YT016,S16,11,55.77,62.79,7.02,Customer service was shockingly rude dismissive and completely unhelpful,-1,-3,-3,-2.33,Negative,Negative
+YT016,S16,12,62.79,68.95,6.16,It started malfunctioning completely after only three uses which is terrible,-3,-3,-2,-2.67,Negative,Negative
+YT016,S16,13,68.95,73.45,4.5,The company took many weeks to respond and then offered absolutely no solution,-2,-3,-2,-2.33,Negative,Negative
+YT017,S17,1,0.0,6.01,6.01,This brand has won a lifelong loyal customer with this amazing product,3,2,3,2.67,Positive,Positive
+YT017,S17,2,6.01,11.35,5.34,The customer experience has been wonderfully smooth and very pleasant,1,2,3,2.0,Positive,Positive
+YT017,S17,3,11.35,15.94,4.59,It does take some getting used to but works adequately fine once you do,1,0,1,0.67,Positive,Positive
+YT017,S17,4,15.94,21.04,5.1,I am returning this immediately and demanding a full refund right away,-2,-2,-2,-2.0,Negative,Positive
+YT017,S17,5,21.04,26.11,5.07,Far beyond expectations and absolutely worth every single dollar spent,3,2,1,2.0,Positive,Positive
+YT017,S17,6,26.11,32.51,6.4,The results speak for themselves and I could not be more pleased,2,1,3,2.0,Positive,Positive
+YT017,S17,7,32.51,38.9,6.39,The results have been incredible and I am genuinely very satisfied,3,1,2,2.0,Positive,Positive
+YT017,S17,8,38.9,44.8,5.9,The customer experience has been wonderfully smooth and very pleasant,2,2,3,2.33,Positive,Positive
+YT017,S17,9,44.8,51.23,6.43,I have been using this for weeks and love it more every single day,2,3,3,2.67,Positive,Positive
+YT017,S17,10,51.23,58.68,7.45,It arrived on time and in reasonably good condition which is a solid start,0,0,0,0.0,Neutral,Positive
+YT017,S17,11,58.68,64.54,5.86,This has genuinely improved the overall quality of my life at home,3,2,1,2.0,Positive,Positive
+YT017,S17,12,64.54,68.56,4.02,The quality is outstanding and the value for money is excellent,3,3,3,3.0,Positive,Positive
+YT017,S17,13,68.56,74.39,5.83,I am absolutely delighted with how well this works for me daily,2,2,3,2.33,Positive,Positive
+YT018,S18,1,0.0,7.17,7.17,It is far too unnecessarily complicated for what it is supposed to do simply,-3,-2,-2,-2.33,Negative,Negative
+YT018,S18,2,7.17,14.18,7.01,I had such high hopes but this product has let me down completely,-3,-2,-3,-2.67,Negative,Negative
+YT018,S18,3,14.18,20.32,6.14,The instructions are confusing and the entire setup was a total nightmare,-2,-3,-3,-2.67,Negative,Negative
+YT018,S18,4,20.32,26.02,5.7,It is very average and fits comfortably right in the middle of the market,1,1,0,0.67,Positive,Negative
+YT018,S18,5,26.02,33.22,7.2,My friends have all already asked me where they can also buy one,2,1,3,2.0,Positive,Negative
+YT018,S18,6,33.22,40.1,6.88,It is a reasonably safe choice if you want something predictable and reliable,0,1,1,0.67,Positive,Negative
+YT018,S18,7,40.1,45.87,5.77,I would say it is a reasonable enough option for the more budget conscious,0,1,-1,0.0,Neutral,Negative
+YT018,S18,8,45.87,53.05,7.18,Parts of it arrived badly damaged and the packaging offered zero protection,-3,-2,-1,-2.0,Negative,Negative
+YT018,S18,9,53.05,59.54,6.49,Assembly is practically impossible and the printed instructions are all wrong,-3,-3,-3,-3.0,Negative,Negative
+YT018,S18,10,59.54,63.87,4.33,Assembly is practically impossible and the printed instructions are all wrong,-1,-1,-3,-1.67,Negative,Negative
+YT018,S18,11,63.87,67.87,4.0,Parts of it arrived badly damaged and the packaging offered zero protection,-3,-2,-2,-2.33,Negative,Negative
+YT018,S18,12,67.87,73.36,5.49,The instructions are confusing and the entire setup was a total nightmare,-3,-2,-2,-2.33,Negative,Negative
+YT018,S18,13,73.36,79.87,6.51,The quality is absolutely terrible and it broke after just a few uses,-2,-3,-3,-2.67,Negative,Negative
+YT019,S19,1,0.0,6.65,6.65,I am blown away by how exceptionally good this product actually is,2,3,2,2.33,Positive,Positive
+YT019,S19,2,6.65,12.34,5.69,The product looks absolutely nothing like any of the promotional photos,-3,-3,-3,-3.0,Negative,Positive
+YT019,S19,3,12.34,18.01,5.67,One of those genuinely rare products that truly delivers on its promise,2,1,2,1.67,Positive,Positive
+YT019,S19,4,18.01,24.98,6.97,The customer experience has been wonderfully smooth and very pleasant,1,2,2,1.67,Positive,Positive
+YT019,S19,5,24.98,32.25,7.27,The results have been incredible and I am genuinely very satisfied,2,2,3,2.33,Positive,Positive
+YT019,S19,6,32.25,37.99,5.74,The results speak for themselves and I could not be more pleased,2,1,3,2.0,Positive,Positive
+YT019,S19,7,37.99,44.33,6.34,I gave it multiple fair chances but it consistently disappoints me deeply,-3,-2,-2,-2.33,Negative,Positive
+YT019,S19,8,44.33,49.18,4.85,Both practical and stylish which is such a rare and wonderful combination,2,3,2,2.33,Positive,Positive
+YT019,S19,9,49.18,55.38,6.2,It does take some getting used to but works adequately fine once you do,1,-1,-1,-0.33,Negative,Positive
+YT019,S19,10,55.38,62.7,7.32,I was recommended this by a close friend and they were absolutely right,3,2,3,2.67,Positive,Positive
+YT019,S19,11,62.7,69.96,7.26,I was skeptical at first but now I am a completely true believer,2,2,2,2.0,Positive,Positive
+YT019,S19,12,69.96,74.35,4.39,I simply cannot stop telling everyone about this truly amazing find,2,2,2,2.0,Positive,Positive
+YT019,S19,13,74.35,79.34,4.99,I would highly recommend this to everyone I know without hesitation,3,1,2,2.0,Positive,Positive
+YT020,S20,1,0.0,4.02,4.02,The price point is about right for what you actually receive in the package,-1,0,-1,-0.67,Negative,Neutral
+YT020,S20,2,4.02,9.12,5.1,It is functional and reliable enough but it completely lacks that wow factor,-1,-1,1,-0.33,Negative,Neutral
+YT020,S20,3,9.12,13.94,4.82,I am truly grateful for how much joy this simple product has brought,2,3,3,2.67,Positive,Neutral
+YT020,S20,4,13.94,18.87,4.93,Whether it is right for you will really depend on your own specific needs,0,-1,0,-0.33,Negative,Neutral
+YT020,S20,5,18.87,23.32,4.45,It is okay but nothing particularly special or memorable about it at all,-1,-1,0,-0.67,Negative,Neutral
+YT020,S20,6,23.32,27.47,4.15,I feel so much more confident and happy since I started using this,2,2,2,2.0,Positive,Neutral
+YT020,S20,7,27.47,32.52,5.05,I would likely carefully consider other available options before buying again,1,-1,1,0.33,Positive,Neutral
+YT020,S20,8,32.52,39.78,7.26,This product does get the basic job done which is the minimum I had expected,-1,-1,1,-0.33,Negative,Neutral
+YT020,S20,9,39.78,45.07,5.29,It covers all the basics but lacks the extra features of competitors in range,0,1,-1,0.0,Neutral,Neutral
+YT020,S20,10,45.07,51.4,6.33,The price point is about right for what you actually receive in the package,1,-1,1,0.33,Positive,Neutral
+YT020,S20,11,51.4,57.46,6.06,I would say it is a reasonable enough option for the more budget conscious,1,1,1,1.0,Positive,Neutral
+YT020,S20,12,57.46,62.35,4.89,This is genuinely one of the best purchases I have ever made overall,3,3,2,2.67,Positive,Neutral
+YT020,S20,13,62.35,66.77,4.42,Everything about this product is well designed and incredibly thoughtful,1,3,2,2.0,Positive,Neutral
+YT021,S21,1,0.0,5.42,5.42,My overall experience with this product has been nothing short of a disaster,-3,-1,-2,-2.0,Negative,Neutral
+YT021,S21,2,5.42,11.28,5.86,The advertised features are simply not present in the version that was shipped,-1,-2,-2,-1.67,Negative,Neutral
+YT021,S21,3,11.28,15.29,4.01,My skin reacted very badly to this product and I had to stop immediately,-2,-3,-3,-2.67,Negative,Neutral
+YT021,S21,4,15.29,21.88,6.59,It is very average and fits comfortably right in the middle of the market,0,-1,-1,-0.67,Negative,Neutral
+YT021,S21,5,21.88,29.15,7.27,Overall it is a perfectly decent product but it has real room for improvement,1,1,-1,0.33,Positive,Neutral
+YT021,S21,6,29.15,36.28,7.13,The noise level from this product is unbearably loud and disturbs everyone,-1,-2,-3,-2.0,Negative,Neutral
+YT021,S21,7,36.28,43.21,6.93,I have used similar products many times before and this one is comparable,0,1,0,0.33,Positive,Neutral
+YT021,S21,8,43.21,47.45,4.24,The performance here is quite consistent but not at all exciting in any way,-1,0,1,0.0,Neutral,Neutral
+YT021,S21,9,47.45,54.92,7.47,The battery dies so incredibly fast that it is practically completely unusable,-1,-1,-2,-1.33,Negative,Neutral
+YT021,S21,10,54.92,61.36,6.44,My friends have all already asked me where they can also buy one,2,3,3,2.67,Positive,Neutral
+YT021,S21,11,61.36,67.69,6.33,It does not work as advertised at all and I feel completely deceived,-1,-2,-2,-1.67,Negative,Neutral
+YT021,S21,12,67.69,74.22,6.53,I shared this with my family and everyone absolutely loves it,2,2,3,2.33,Positive,Neutral
+YT021,S21,13,74.22,80.71,6.49,The advertised features are simply not present in the version that was shipped,-2,-2,-1,-1.67,Negative,Neutral
+YT022,S22,1,0.0,5.51,5.51,My experience has been nothing short of fantastic and I am thrilled,2,3,3,2.67,Positive,Negative
+YT022,S22,2,5.51,12.89,7.38,I had such high hopes but this product has let me down completely,-3,-2,-1,-2.0,Negative,Negative
+YT022,S22,3,12.89,17.02,4.13,I am blown away by how exceptionally good this product actually is,1,3,2,2.0,Positive,Negative
+YT022,S22,4,17.02,22.29,5.27,The results have been incredible and I am genuinely very satisfied,2,2,2,2.0,Positive,Negative
+YT022,S22,5,22.29,28.07,5.78,It left terrible stains on my clothes that I simply cannot remove at all,-1,-3,-2,-2.0,Negative,Negative
+YT022,S22,6,28.07,34.82,6.75,The app is absolutely full of bugs and crashes every single time I open it,-2,-3,-3,-2.67,Negative,Negative
+YT022,S22,7,34.82,41.34,6.52,The company took many weeks to respond and then offered absolutely no solution,-2,-1,-2,-1.67,Negative,Negative
+YT022,S22,8,41.34,45.4,4.06,Customer service was shockingly rude dismissive and completely unhelpful,-1,-3,-2,-2.0,Negative,Negative
+YT022,S22,9,45.4,51.84,6.44,I deeply regret buying this and wish I had read more reviews beforehand,-1,-3,-1,-1.67,Negative,Negative
+YT022,S22,10,51.84,57.7,5.86,It leaks badly and has already ruined several surfaces in my home completely,-2,-3,-3,-2.67,Negative,Negative
+YT022,S22,11,57.7,63.51,5.81,Both practical and stylish which is such a rare and wonderful combination,3,1,3,2.33,Positive,Negative
+YT022,S22,12,63.51,69.69,6.18,The quality is absolutely terrible and it broke after just a few uses,-2,-3,-3,-2.67,Negative,Negative
+YT022,S22,13,69.69,76.89,7.2,It is far too unnecessarily complicated for what it is supposed to do simply,-1,-2,-2,-1.67,Negative,Negative
+YT023,S23,1,0.0,5.03,5.03,The charging process takes forever and then provides almost no battery life,-1,-1,-3,-1.67,Negative,Negative
+YT023,S23,2,5.03,11.41,6.38,I would say it is a reasonable enough option for the more budget conscious,-1,-1,0,-0.67,Negative,Negative
+YT023,S23,3,11.41,15.66,4.25,I had such high hopes but this product has let me down completely,-3,-3,-2,-2.67,Negative,Negative
+YT023,S23,4,15.66,19.76,4.1,Some features work well while others leave quite a bit to be desired overall,1,0,-1,0.0,Neutral,Negative
+YT023,S23,5,19.76,26.57,6.81,I shared this with my family and everyone absolutely loves it,3,2,1,2.0,Positive,Negative
+YT023,S23,6,26.57,33.02,6.45,Absolutely every single part of this entire experience has been a frustration,-3,-2,-3,-2.67,Negative,Negative
+YT023,S23,7,33.02,39.37,6.35,The app integration is wonderfully smooth and very intuitive to use,2,2,3,2.33,Positive,Negative
+YT023,S23,8,39.37,46.69,7.32,The motor made a horrible grinding noise and then stopped working entirely,-3,-2,-1,-2.0,Negative,Negative
+YT023,S23,9,46.69,53.06,6.37,It does not work as advertised at all and I feel completely deceived,-3,-2,-1,-2.0,Negative,Negative
+YT023,S23,10,53.06,60.32,7.26,It left terrible stains on my clothes that I simply cannot remove at all,-2,-3,-3,-2.67,Negative,Negative
+YT023,S23,11,60.32,65.49,5.17,Whether it is right for you will really depend on your own specific needs,-1,1,0,0.0,Neutral,Negative
+YT023,S23,12,65.49,71.92,6.43,It is comfortable functional and absolutely beautiful all at once,1,2,2,1.67,Positive,Negative
+YT023,S23,13,71.92,76.51,4.59,The texture is absolutely perfect and it applies so smoothly and evenly,2,2,2,2.0,Positive,Negative
+YT024,S24,1,0.0,7.33,7.33,I am truly grateful for how much joy this simple product has brought,3,2,3,2.67,Positive,Negative
+YT024,S24,2,7.33,14.14,6.81,The company has flatly refused to honor their own written guarantee,-1,-1,-2,-1.33,Negative,Negative
+YT024,S24,3,14.14,21.33,7.19,It does not work as advertised at all and I feel completely deceived,-3,-2,-1,-2.0,Negative,Negative
+YT024,S24,4,21.33,26.34,5.01,Customer service was shockingly rude dismissive and completely unhelpful,-3,-2,-2,-2.33,Negative,Negative
+YT024,S24,5,26.34,32.85,6.51,I had such high hopes but this product has let me down completely,-3,-2,-1,-2.0,Negative,Negative
+YT024,S24,6,32.85,38.59,5.74,I would likely carefully consider other available options before buying again,1,-1,-1,-0.33,Negative,Negative
+YT024,S24,7,38.59,44.82,6.23,The fit is entirely wrong and the sizing chart on their website is misleading,-1,-1,-2,-1.33,Negative,Negative
+YT024,S24,8,44.82,51.13,6.31,The product works as described but I had honestly expected a fair bit more,-1,1,1,0.33,Positive,Negative
+YT024,S24,9,51.13,57.66,6.53,Customer service was shockingly rude dismissive and completely unhelpful,-1,-2,-3,-2.0,Negative,Negative
+YT024,S24,10,57.66,64.11,6.45,The company has flatly refused to honor their own written guarantee,-1,-2,-1,-1.33,Negative,Negative
+YT024,S24,11,64.11,70.58,6.47,Assembly is practically impossible and the printed instructions are all wrong,-1,-2,-3,-2.0,Negative,Negative
+YT024,S24,12,70.58,76.03,5.45,The materials feel incredibly cheap and the construction is very poor,-2,-2,-3,-2.33,Negative,Negative
+YT024,S24,13,76.03,81.03,5.0,I am deeply frustrated with how poorly this product actually performs,-3,-3,-3,-3.0,Negative,Negative
+YT025,S25,1,0.0,4.29,4.29,It is comfortable functional and absolutely beautiful all at once,1,3,3,2.33,Positive,Positive
+YT025,S25,2,4.29,10.32,6.03,I simply cannot stop telling everyone about this truly amazing find,3,1,2,2.0,Positive,Positive
+YT025,S25,3,10.32,15.28,4.96,The texture is absolutely perfect and it applies so smoothly and evenly,2,1,3,2.0,Positive,Positive
+YT025,S25,4,15.28,20.34,5.06,Some features work well while others leave quite a bit to be desired overall,0,-1,1,0.0,Neutral,Positive
+YT025,S25,5,20.34,26.33,5.99,I am beyond happy with this purchase and would buy it again immediately,1,2,2,1.67,Positive,Positive
+YT025,S25,6,26.33,32.48,6.15,I gave it multiple fair chances but it consistently disappoints me deeply,-3,-3,-1,-2.33,Negative,Positive
+YT025,S25,7,32.48,39.15,6.67,Both practical and stylish which is such a rare and wonderful combination,1,3,1,1.67,Positive,Positive
+YT025,S25,8,39.15,45.01,5.86,Whether it is right for you will really depend on your own specific needs,1,0,1,0.67,Positive,Positive
+YT025,S25,9,45.01,49.6,4.59,I have quite mixed feelings and cannot definitively say whether it is good,0,0,1,0.33,Positive,Positive
+YT025,S25,10,49.6,55.53,5.93,It is okay but nothing particularly special or memorable about it at all,1,1,1,1.0,Positive,Positive
+YT025,S25,11,55.53,61.45,5.92,It is okay but nothing particularly special or memorable about it at all,0,-1,1,0.0,Neutral,Positive
+YT025,S25,12,61.45,66.53,5.08,This brand has won a lifelong loyal customer with this amazing product,2,1,1,1.33,Positive,Positive
+YT025,S25,13,66.53,72.52,5.99,A fair enough product that does what it should without any real added extras,0,-1,0,-0.33,Negative,Positive
+YT026,S26,1,0.0,5.02,5.02,I have quite mixed feelings and cannot definitively say whether it is good,1,1,-1,0.33,Positive,Neutral
+YT026,S26,2,5.02,10.63,5.61,It works exactly as described and then exceeded all expectations too,2,2,3,2.33,Positive,Neutral
+YT026,S26,3,10.63,14.74,4.11,My experience has been nothing short of fantastic and I am thrilled,3,3,2,2.67,Positive,Neutral
+YT026,S26,4,14.74,21.29,6.55,Whether it is right for you will really depend on your own specific needs,0,1,-1,0.0,Neutral,Neutral
+YT026,S26,5,21.29,27.85,6.56,I contacted support multiple times repeatedly and was completely ignored,-3,-1,-2,-2.0,Negative,Neutral
+YT026,S26,6,27.85,34.97,7.12,The performance here is quite consistent but not at all exciting in any way,-1,0,0,-0.33,Negative,Neutral
+YT026,S26,7,34.97,39.48,4.51,The app is absolutely full of bugs and crashes every single time I open it,-3,-1,-1,-1.67,Negative,Neutral
+YT026,S26,8,39.48,45.8,6.32,Incredibly durable and I have already put it through all its paces,2,2,2,2.0,Positive,Neutral
+YT026,S26,9,45.8,51.4,5.6,I was skeptical at first but now I am a completely true believer,3,2,1,2.0,Positive,Neutral
+YT026,S26,10,51.4,58.23,6.83,A fair enough product that does what it should without any real added extras,-1,-1,1,-0.33,Negative,Neutral
+YT026,S26,11,58.23,63.0,4.77,The performance is impressive and perfectly consistent every single time,2,3,3,2.67,Positive,Neutral
+YT026,S26,12,63.0,68.35,5.35,The price point is about right for what you actually receive in the package,-1,1,-1,-0.33,Negative,Neutral
+YT026,S26,13,68.35,75.57,7.22,It arrived well packaged and works absolutely perfectly right out of box,2,3,2,2.33,Positive,Neutral
+YT027,S27,1,0.0,6.72,6.72,I have used similar products many times before and this one is comparable,1,1,1,1.0,Positive,Neutral
+YT027,S27,2,6.72,11.2,4.48,The app is absolutely full of bugs and crashes every single time I open it,-3,-1,-2,-2.0,Negative,Neutral
+YT027,S27,3,11.2,16.94,5.74,It does the job adequately but I would certainly not call it impressive,0,-1,1,0.0,Neutral,Neutral
+YT027,S27,4,16.94,24.15,7.21,The quality is quite acceptable given the price range it currently sits in,0,1,1,0.67,Positive,Neutral
+YT027,S27,5,24.15,31.57,7.42,The product works as described but I had honestly expected a fair bit more,1,-1,0,0.0,Neutral,Neutral
+YT027,S27,6,31.57,37.55,5.98,I would likely carefully consider other available options before buying again,1,1,1,1.0,Positive,Neutral
+YT027,S27,7,37.55,42.43,4.88,Customer service was shockingly rude dismissive and completely unhelpful,-2,-1,-2,-1.67,Negative,Neutral
+YT027,S27,8,42.43,47.08,4.65,Whether it is right for you will really depend on your own specific needs,1,0,1,0.67,Positive,Neutral
+YT027,S27,9,47.08,53.08,6.0,The thread came completely undone the very first time I ever washed it,-3,-2,-1,-2.0,Negative,Neutral
+YT027,S27,10,53.08,58.12,5.04,This has genuinely improved the overall quality of my life at home,2,2,2,2.0,Positive,Neutral
+YT027,S27,11,58.12,63.34,5.22,I am neither particularly satisfied nor dissatisfied with my purchase overall,1,1,0,0.67,Positive,Neutral
+YT027,S27,12,63.34,68.38,5.04,The customer experience has been wonderfully smooth and very pleasant,2,3,2,2.33,Positive,Neutral
+YT027,S27,13,68.38,73.86,5.48,It is far too heavy and bulky to be of any practical use in daily life,-2,-3,-2,-2.33,Negative,Neutral
+YT028,S28,1,0.0,4.44,4.44,I shared this with my family and everyone absolutely loves it,3,1,3,2.33,Positive,Negative
+YT028,S28,2,4.44,10.93,6.49,I would give this zero stars if only the rating system allowed me to do so,-2,-2,-3,-2.33,Negative,Negative
+YT028,S28,3,10.93,15.33,4.4,I cannot believe they are charging that high price for this poor quality,-3,-2,-2,-2.33,Negative,Negative
+YT028,S28,4,15.33,20.79,5.46,The smell is divine and it uplifts my mood beautifully every morning,2,3,1,2.0,Positive,Negative
+YT028,S28,5,20.79,25.12,4.33,I cannot believe they are charging that high price for this poor quality,-1,-2,-2,-1.67,Negative,Negative
+YT028,S28,6,25.12,30.19,5.07,My experience has been nothing short of fantastic and I am thrilled,1,2,2,1.67,Positive,Negative
+YT028,S28,7,30.19,36.6,6.41,It left terrible stains on my clothes that I simply cannot remove at all,-3,-2,-3,-2.67,Negative,Negative
+YT028,S28,8,36.6,42.7,6.1,The performance is perfectly steady but not remarkable in any real way at all,-1,1,0,0.0,Neutral,Negative
+YT028,S28,9,42.7,47.18,4.48,It is comfortable functional and absolutely beautiful all at once,2,2,3,2.33,Positive,Negative
+YT028,S28,10,47.18,51.55,4.37,Cleaning this product is a complete and absolute nightmare every single time,-2,-3,-3,-2.67,Negative,Negative
+YT028,S28,11,51.55,56.29,4.74,The app integration is wonderfully smooth and very intuitive to use,2,3,3,2.67,Positive,Negative
+YT028,S28,12,56.29,60.79,4.5,Do not make the same mistake I made and waste your hard earned money on this,-2,-1,-2,-1.67,Negative,Negative
+YT028,S28,13,60.79,67.03,6.24,The instruction manual could be considerably clearer but I managed fine,0,0,-1,-0.33,Negative,Negative
+YT029,S29,1,0.0,4.71,4.71,It is far too heavy and bulky to be of any practical use in daily life,-2,-3,-3,-2.67,Negative,Neutral
+YT029,S29,2,4.71,10.78,6.07,The smell is divine and it uplifts my mood beautifully every morning,3,1,2,2.0,Positive,Neutral
+YT029,S29,3,10.78,16.6,5.82,Not the best product I have ever used but certainly not the worst either,1,-1,1,0.33,Positive,Neutral
+YT029,S29,4,16.6,23.18,6.58,Both practical and stylish which is such a rare and wonderful combination,3,2,1,2.0,Positive,Neutral
+YT029,S29,5,23.18,28.79,5.61,I have used similar products many times before and this one is comparable,-1,0,1,0.0,Neutral,Neutral
+YT029,S29,6,28.79,34.11,5.32,It is okay but nothing particularly special or memorable about it at all,0,-1,0,-0.33,Negative,Neutral
+YT029,S29,7,34.11,41.12,7.01,The instruction manual could be considerably clearer but I managed fine,1,-1,1,0.33,Positive,Neutral
+YT029,S29,8,41.12,45.93,4.81,This product has completely exceeded my expectations in every way,3,1,3,2.33,Positive,Neutral
+YT029,S29,9,45.93,52.54,6.61,I am genuinely impressed by the fine attention to detail throughout,3,3,2,2.67,Positive,Neutral
+YT029,S29,10,52.54,58.15,5.61,A fair enough product that does what it should without any real added extras,0,-1,-1,-0.67,Negative,Neutral
+YT029,S29,11,58.15,62.21,4.06,It is very average and fits comfortably right in the middle of the market,0,1,0,0.33,Positive,Neutral
+YT029,S29,12,62.21,67.96,5.75,The packaging was lovely and it arrived quickly with absolutely no issues,2,3,2,2.33,Positive,Neutral
+YT029,S29,13,67.96,75.04,7.08,I feel so much more confident and happy since I started using this,2,1,1,1.33,Positive,Neutral
+YT030,S30,1,0.0,6.86,6.86,The thread came completely undone the very first time I ever washed it,-3,-2,-2,-2.33,Negative,Negative
+YT030,S30,2,6.86,11.64,4.78,Whether it is right for you will really depend on your own specific needs,1,0,-1,0.0,Neutral,Negative
+YT030,S30,3,11.64,15.95,4.31,It arrived well packaged and works absolutely perfectly right out of box,2,2,2,2.0,Positive,Negative
+YT030,S30,4,15.95,22.57,6.62,The performance is impressive and perfectly consistent every single time,3,2,3,2.67,Positive,Negative
+YT030,S30,5,22.57,28.69,6.12,My overall experience with this product has been nothing short of a disaster,-2,-2,-2,-2.0,Negative,Negative
+YT030,S30,6,28.69,33.78,5.09,It arrived well packaged and works absolutely perfectly right out of box,3,3,1,2.33,Positive,Negative
+YT030,S30,7,33.78,38.93,5.15,The app is absolutely full of bugs and crashes every single time I open it,-1,-1,-1,-1.0,Negative,Negative
+YT030,S30,8,38.93,43.04,4.11,The instructions are confusing and the entire setup was a total nightmare,-2,-2,-2,-2.0,Negative,Negative
+YT030,S30,9,43.04,48.92,5.88,I am returning this immediately and demanding a full refund right away,-3,-2,-2,-2.33,Negative,Negative
+YT030,S30,10,48.92,53.19,4.27,Whether it is right for you will really depend on your own specific needs,0,0,-1,-0.33,Negative,Negative
+YT030,S30,11,53.19,59.66,6.47,I contacted support multiple times repeatedly and was completely ignored,-2,-3,-1,-2.0,Negative,Negative
+YT030,S30,12,59.66,63.75,4.09,Not the best product I have ever used but certainly not the worst either,1,-1,0,0.0,Neutral,Negative
+YT030,S30,13,63.75,68.3,4.55,I have already warned all my close friends not to make the same mistake,-2,-1,-2,-1.67,Negative,Negative
+YT031,S31,1,0.0,5.54,5.54,It does take some getting used to but works adequately fine once you do,0,0,0,0.0,Neutral,Positive
+YT031,S31,2,5.54,9.54,4.0,The performance is perfectly steady but not remarkable in any real way at all,1,0,0,0.33,Positive,Positive
+YT031,S31,3,9.54,15.31,5.77,Absolutely every single part of this entire experience has been a frustration,-3,-2,-2,-2.33,Negative,Positive
+YT031,S31,4,15.31,20.69,5.38,My experience has been nothing short of fantastic and I am thrilled,2,1,3,2.0,Positive,Positive
+YT031,S31,5,20.69,27.28,6.59,The performance is perfectly steady but not remarkable in any real way at all,-1,-1,-1,-1.0,Negative,Positive
+YT031,S31,6,27.28,32.67,5.39,The performance is impressive and perfectly consistent every single time,3,2,2,2.33,Positive,Positive
+YT031,S31,7,32.67,37.32,4.65,The convenience here is completely unmatched and saves so much time,2,1,1,1.33,Positive,Positive
+YT031,S31,8,37.32,41.36,4.04,Both practical and stylish which is such a rare and wonderful combination,2,2,1,1.67,Positive,Positive
+YT031,S31,9,41.36,48.15,6.79,My friends have all already asked me where they can also buy one,3,3,2,2.67,Positive,Positive
+YT031,S31,10,48.15,53.54,5.39,It does exactly what it promises and that is wonderfully refreshing,1,3,3,2.33,Positive,Positive
+YT031,S31,11,53.54,57.62,4.08,The smell is divine and it uplifts my mood beautifully every morning,3,1,3,2.33,Positive,Positive
+YT031,S31,12,57.62,63.04,5.42,It works exactly as described and then exceeded all expectations too,2,1,1,1.33,Positive,Positive
+YT031,S31,13,63.04,68.61,5.57,It does exactly what it promises and that is wonderfully refreshing,3,2,1,2.0,Positive,Positive
+YT032,S32,1,0.0,7.28,7.28,I feel incredibly happy knowing I made the right choice buying this,3,2,1,2.0,Positive,Neutral
+YT032,S32,2,7.28,14.1,6.82,It is a reasonably safe choice if you want something predictable and reliable,0,-1,1,0.0,Neutral,Neutral
+YT032,S32,3,14.1,19.59,5.49,Not the best product I have ever used but certainly not the worst either,-1,1,1,0.33,Positive,Neutral
+YT032,S32,4,19.59,26.91,7.32,It does take some getting used to but works adequately fine once you do,1,0,-1,0.0,Neutral,Neutral
+YT032,S32,5,26.91,33.45,6.54,I have quite mixed feelings and cannot definitively say whether it is good,0,1,1,0.67,Positive,Neutral
+YT032,S32,6,33.45,38.86,5.41,The smell is absolutely terrible and it gave me a splitting headache,-1,-1,-3,-1.67,Negative,Neutral
+YT032,S32,7,38.86,44.47,5.61,I am blown away by how exceptionally good this product actually is,2,2,2,2.0,Positive,Neutral
+YT032,S32,8,44.47,50.98,6.51,The advertised features are simply not present in the version that was shipped,-3,-2,-2,-2.33,Negative,Neutral
+YT032,S32,9,50.98,57.51,6.53,This has genuinely improved the overall quality of my life at home,3,2,2,2.33,Positive,Neutral
+YT032,S32,10,57.51,62.3,4.79,It started malfunctioning completely after only three uses which is terrible,-1,-3,-3,-2.33,Negative,Neutral
+YT032,S32,11,62.3,67.82,5.52,This product has completely exceeded my expectations in every way,2,1,2,1.67,Positive,Neutral
+YT032,S32,12,67.82,74.25,6.43,It is far too heavy and bulky to be of any practical use in daily life,-2,-3,-1,-2.0,Negative,Neutral
+YT032,S32,13,74.25,81.08,6.83,The performance here is quite consistent but not at all exciting in any way,0,-1,0,-0.33,Negative,Neutral
+YT033,S33,1,0.0,6.43,6.43,The performance is perfectly steady but not remarkable in any real way at all,0,1,-1,0.0,Neutral,Negative
+YT033,S33,2,6.43,11.09,4.66,My overall experience with this product has been nothing short of a disaster,-2,-3,-2,-2.33,Negative,Negative
+YT033,S33,3,11.09,16.64,5.55,I might buy it again or I might try a different brand next time around,1,0,-1,0.0,Neutral,Negative
+YT033,S33,4,16.64,24.07,7.43,I paid a premium price and received what is clearly a budget quality product,-3,-3,-3,-3.0,Negative,Negative
+YT033,S33,5,24.07,30.53,6.46,I feel completely let down by what initially looked like such a good product,-3,-2,-2,-2.33,Negative,Negative
+YT033,S33,6,30.53,37.34,6.81,I am deeply frustrated with how poorly this product actually performs,-3,-1,-3,-2.33,Negative,Negative
+YT033,S33,7,37.34,44.83,7.49,I deeply regret buying this and wish I had read more reviews beforehand,-3,-2,-2,-2.33,Negative,Negative
+YT033,S33,8,44.83,51.46,6.63,The taste is absolutely awful and I could not finish even a single serving,-2,-3,-1,-2.0,Negative,Negative
+YT033,S33,9,51.46,58.1,6.64,The smell is absolutely terrible and it gave me a splitting headache,-3,-2,-3,-2.67,Negative,Negative
+YT033,S33,10,58.1,63.71,5.61,It stopped working entirely after just one week which is unacceptable,-2,-3,-1,-2.0,Negative,Negative
+YT033,S33,11,63.71,68.45,4.74,Parts of it arrived badly damaged and the packaging offered zero protection,-3,-3,-3,-3.0,Negative,Negative
+YT033,S33,12,68.45,74.76,6.31,I have genuinely never felt so completely cheated by any product ever before,-3,-1,-2,-2.0,Negative,Negative
+YT033,S33,13,74.76,82.18,7.42,The colors are nothing like what they show you in any of their pictures,-1,-2,-3,-2.0,Negative,Negative
+YT034,S34,1,0.0,4.82,4.82,Not the best product I have ever used but certainly not the worst either,0,1,1,0.67,Positive,Neutral
+YT034,S34,2,4.82,11.74,6.92,I am neither particularly satisfied nor dissatisfied with my purchase overall,-1,-1,0,-0.67,Negative,Neutral
+YT034,S34,3,11.74,16.21,4.47,I am beyond happy with this purchase and would buy it again immediately,2,2,3,2.33,Positive,Neutral
+YT034,S34,4,16.21,23.05,6.84,I feel completely let down by what initially looked like such a good product,-3,-1,-1,-1.67,Negative,Neutral
+YT034,S34,5,23.05,29.33,6.28,The design is adequately simple and functional without being remotely creative,-1,1,-1,-0.33,Negative,Neutral
+YT034,S34,6,29.33,36.75,7.42,I paid a premium price and received what is clearly a budget quality product,-2,-1,-2,-1.67,Negative,Neutral
+YT034,S34,7,36.75,43.32,6.57,I am genuinely impressed by the fine attention to detail throughout,2,3,2,2.33,Positive,Neutral
+YT034,S34,8,43.32,48.25,4.93,The color and finish are even more beautiful in person than online,2,2,3,2.33,Positive,Neutral
+YT034,S34,9,48.25,52.76,4.51,It does take some getting used to but works adequately fine once you do,0,1,1,0.67,Positive,Neutral
+YT034,S34,10,52.76,58.12,5.36,I am beyond happy with this purchase and would buy it again immediately,2,2,3,2.33,Positive,Neutral
+YT034,S34,11,58.12,64.42,6.3,I might buy it again or I might try a different brand next time around,1,0,1,0.67,Positive,Neutral
+YT034,S34,12,64.42,69.54,5.12,My experience has been nothing short of fantastic and I am thrilled,3,1,3,2.33,Positive,Neutral
+YT034,S34,13,69.54,73.67,4.13,It completely solved a problem I have struggled with for many years now,3,2,3,2.67,Positive,Neutral
+YT035,S35,1,0.0,6.45,6.45,The performance here is quite consistent but not at all exciting in any way,0,0,0,0.0,Neutral,Negative
+YT035,S35,2,6.45,11.88,5.43,My skin reacted very badly to this product and I had to stop immediately,-3,-1,-1,-1.67,Negative,Negative
+YT035,S35,3,11.88,17.71,5.83,I deeply regret buying this and wish I had read more reviews beforehand,-2,-3,-1,-2.0,Negative,Negative
+YT035,S35,4,17.71,22.83,5.12,This has genuinely improved the overall quality of my life at home,3,2,2,2.33,Positive,Negative
+YT035,S35,5,22.83,29.76,6.93,The performance is perfectly steady but not remarkable in any real way at all,-1,0,-1,-0.67,Negative,Negative
+YT035,S35,6,29.76,36.93,7.17,I paid a premium price and received what is clearly a budget quality product,-3,-3,-1,-2.33,Negative,Negative
+YT035,S35,7,36.93,42.25,5.32,The customer experience has been wonderfully smooth and very pleasant,2,3,2,2.33,Positive,Negative
+YT035,S35,8,42.25,46.81,4.56,It does not work as advertised at all and I feel completely deceived,-2,-3,-3,-2.67,Negative,Negative
+YT035,S35,9,46.81,53.12,6.31,I would give this zero stars if only the rating system allowed me to do so,-3,-3,-3,-3.0,Negative,Negative
+YT035,S35,10,53.12,59.97,6.85,It leaks badly and has already ruined several surfaces in my home completely,-2,-2,-1,-1.67,Negative,Negative
+YT035,S35,11,59.97,65.28,5.31,The company took many weeks to respond and then offered absolutely no solution,-2,-1,-3,-2.0,Negative,Negative
+YT035,S35,12,65.28,70.76,5.48,The product looks absolutely nothing like any of the promotional photos,-3,-3,-1,-2.33,Negative,Negative
+YT035,S35,13,70.76,77.31,6.55,The product works as described but I had honestly expected a fair bit more,0,0,1,0.33,Positive,Negative
+YT036,S36,1,0.0,5.99,5.99,The convenience here is completely unmatched and saves so much time,3,3,2,2.67,Positive,Neutral
+YT036,S36,2,5.99,10.62,4.63,The quality is quite acceptable given the price range it currently sits in,0,0,1,0.33,Positive,Neutral
+YT036,S36,3,10.62,17.62,7.0,Some features work well while others leave quite a bit to be desired overall,-1,0,1,0.0,Neutral,Neutral
+YT036,S36,4,17.62,24.28,6.66,Using this has made my entire daily routine so much more enjoyable,3,1,3,2.33,Positive,Neutral
+YT036,S36,5,24.28,31.12,6.84,I am absolutely delighted with how well this works for me daily,2,1,3,2.0,Positive,Neutral
+YT036,S36,6,31.12,35.32,4.2,The quality is outstanding and the value for money is excellent,3,1,3,2.33,Positive,Neutral
+YT036,S36,7,35.32,40.09,4.77,It covers all the basics but lacks the extra features of competitors in range,-1,-1,0,-0.67,Negative,Neutral
+YT036,S36,8,40.09,45.61,5.52,I would give this zero stars if only the rating system allowed me to do so,-3,-1,-3,-2.33,Negative,Neutral
+YT036,S36,9,45.61,50.84,5.23,It does not work as advertised at all and I feel completely deceived,-3,-3,-3,-3.0,Negative,Neutral
+YT036,S36,10,50.84,57.08,6.24,It is okay but nothing particularly special or memorable about it at all,-1,0,-1,-0.67,Negative,Neutral
+YT036,S36,11,57.08,64.37,7.29,It arrived on time and in reasonably good condition which is a solid start,1,1,0,0.67,Positive,Neutral
+YT036,S36,12,64.37,70.81,6.44,It is comfortable functional and absolutely beautiful all at once,2,3,2,2.33,Positive,Neutral
+YT036,S36,13,70.81,76.74,5.93,The app integration is wonderfully smooth and very intuitive to use,3,2,2,2.33,Positive,Neutral
+YT037,S37,1,0.0,5.8,5.8,I give this a full five stars without any hesitation whatsoever,1,3,3,2.33,Positive,Neutral
+YT037,S37,2,5.8,12.55,6.75,Using this has made my entire daily routine so much more enjoyable,1,2,2,1.67,Positive,Neutral
+YT037,S37,3,12.55,17.09,4.54,It does the job adequately but I would certainly not call it impressive,1,1,-1,0.33,Positive,Neutral
+YT037,S37,4,17.09,23.47,6.38,I am neither particularly satisfied nor dissatisfied with my purchase overall,1,-1,1,0.33,Positive,Neutral
+YT037,S37,5,23.47,28.11,4.64,The product works as described but I had honestly expected a fair bit more,-1,0,-1,-0.67,Negative,Neutral
+YT037,S37,6,28.11,35.01,6.9,It is a reasonably safe choice if you want something predictable and reliable,0,1,-1,0.0,Neutral,Neutral
+YT037,S37,7,35.01,42.17,7.16,It is a reasonably safe choice if you want something predictable and reliable,-1,-1,0,-0.67,Negative,Neutral
+YT037,S37,8,42.17,49.1,6.93,Not the best product I have ever used but certainly not the worst either,1,0,1,0.67,Positive,Neutral
+YT037,S37,9,49.1,55.59,6.49,The instruction manual could be considerably clearer but I managed fine,1,1,-1,0.33,Positive,Neutral
+YT037,S37,10,55.59,62.78,7.19,The results speak for themselves and I could not be more pleased,2,1,3,2.0,Positive,Neutral
+YT037,S37,11,62.78,67.75,4.97,It is functional and reliable enough but it completely lacks that wow factor,-1,1,1,0.33,Positive,Neutral
+YT037,S37,12,67.75,74.8,7.05,It is very average and fits comfortably right in the middle of the market,-1,1,1,0.33,Positive,Neutral
+YT037,S37,13,74.8,79.65,4.85,It does exactly what it promises and that is wonderfully refreshing,3,3,3,3.0,Positive,Neutral
+YT038,S38,1,0.0,7.31,7.31,I can see why some people would like this but it is really not for everyone,0,0,-1,-0.33,Negative,Neutral
+YT038,S38,2,7.31,12.21,4.9,It is okay but nothing particularly special or memorable about it at all,0,1,-1,0.0,Neutral,Neutral
+YT038,S38,3,12.21,17.38,5.17,The design is adequately simple and functional without being remotely creative,0,1,1,0.67,Positive,Neutral
+YT038,S38,4,17.38,23.3,5.92,I have used similar products many times before and this one is comparable,1,0,-1,0.0,Neutral,Neutral
+YT038,S38,5,23.3,30.42,7.12,Cleaning this product is a complete and absolute nightmare every single time,-2,-3,-3,-2.67,Negative,Neutral
+YT038,S38,6,30.42,34.58,4.16,The performance is perfectly steady but not remarkable in any real way at all,0,1,-1,0.0,Neutral,Neutral
+YT038,S38,7,34.58,41.95,7.37,I have absolutely no particularly strong feelings either way about this purchase,0,0,0,0.0,Neutral,Neutral
+YT038,S38,8,41.95,47.31,5.36,The product works as described but I had honestly expected a fair bit more,0,0,0,0.0,Neutral,Neutral
+YT038,S38,9,47.31,54.64,7.33,I give this a full five stars without any hesitation whatsoever,3,2,2,2.33,Positive,Neutral
+YT038,S38,10,54.64,62.06,7.42,I have been using this for weeks and love it more every single day,3,1,2,2.0,Positive,Neutral
+YT038,S38,11,62.06,68.46,6.4,The advertised features are simply not present in the version that was shipped,-1,-1,-3,-1.67,Negative,Neutral
+YT038,S38,12,68.46,74.92,6.46,Everything about this product is well designed and incredibly thoughtful,2,1,1,1.33,Positive,Neutral
+YT038,S38,13,74.92,82.29,7.37,Parts of it arrived badly damaged and the packaging offered zero protection,-2,-1,-1,-1.33,Negative,Neutral
+YT039,S39,1,0.0,7.33,7.33,Incredibly durable and I have already put it through all its paces,2,2,1,1.67,Positive,Neutral
+YT039,S39,2,7.33,13.13,5.8,The design is adequately simple and functional without being remotely creative,1,1,0,0.67,Positive,Neutral
+YT039,S39,3,13.13,18.37,5.24,The colors are nothing like what they show you in any of their pictures,-1,-2,-3,-2.0,Negative,Neutral
+YT039,S39,4,18.37,23.91,5.54,Using this has made my entire daily routine so much more enjoyable,2,3,3,2.67,Positive,Neutral
+YT039,S39,5,23.91,29.1,5.19,The performance here is quite consistent but not at all exciting in any way,1,-1,-1,-0.33,Negative,Neutral
+YT039,S39,6,29.1,34.16,5.06,The advertised features are simply not present in the version that was shipped,-2,-2,-2,-2.0,Negative,Neutral
+YT039,S39,7,34.16,40.03,5.87,The motor made a horrible grinding noise and then stopped working entirely,-2,-3,-2,-2.33,Negative,Neutral
+YT039,S39,8,40.03,46.53,6.5,It leaks badly and has already ruined several surfaces in my home completely,-2,-1,-3,-2.0,Negative,Neutral
+YT039,S39,9,46.53,52.24,5.71,Far beyond expectations and absolutely worth every single dollar spent,2,2,3,2.33,Positive,Neutral
+YT039,S39,10,52.24,59.38,7.14,The convenience here is completely unmatched and saves so much time,3,2,1,2.0,Positive,Neutral
+YT039,S39,11,59.38,65.79,6.41,I feel incredibly happy knowing I made the right choice buying this,1,2,3,2.0,Positive,Neutral
+YT039,S39,12,65.79,72.02,6.23,The customer experience has been wonderfully smooth and very pleasant,1,3,2,2.0,Positive,Neutral
+YT039,S39,13,72.02,77.39,5.37,It is okay but nothing particularly special or memorable about it at all,0,0,-1,-0.33,Negative,Neutral
+YT040,S40,1,0.0,4.53,4.53,The texture is absolutely perfect and it applies so smoothly and evenly,2,2,1,1.67,Positive,Neutral
+YT040,S40,2,4.53,11.33,6.8,Whether it is right for you will really depend on your own specific needs,1,1,1,1.0,Positive,Neutral
+YT040,S40,3,11.33,18.41,7.08,The app is absolutely full of bugs and crashes every single time I open it,-2,-2,-3,-2.33,Negative,Neutral
+YT040,S40,4,18.41,22.65,4.24,I have absolutely no particularly strong feelings either way about this purchase,-1,-1,0,-0.67,Negative,Neutral
+YT040,S40,5,22.65,29.75,7.1,I can see why some people would like this but it is really not for everyone,0,0,1,0.33,Positive,Neutral
+YT040,S40,6,29.75,35.59,5.84,I would say it is a reasonable enough option for the more budget conscious,-1,1,0,0.0,Neutral,Neutral
+YT040,S40,7,35.59,39.65,4.06,It does the job adequately but I would certainly not call it impressive,0,-1,0,-0.33,Negative,Neutral
+YT040,S40,8,39.65,43.81,4.16,The battery life is very impressive and lasts much longer than advertised,2,3,2,2.33,Positive,Neutral
+YT040,S40,9,43.81,51.01,7.2,It is functional and reliable enough but it completely lacks that wow factor,0,-1,1,0.0,Neutral,Neutral
+YT040,S40,10,51.01,57.74,6.73,I would likely carefully consider other available options before buying again,-1,-1,0,-0.67,Negative,Neutral
+YT040,S40,11,57.74,63.41,5.67,It is a reasonably safe choice if you want something predictable and reliable,-1,0,-1,-0.67,Negative,Neutral
+YT040,S40,12,63.41,68.53,5.12,The battery dies so incredibly fast that it is practically completely unusable,-3,-2,-2,-2.33,Negative,Neutral
+YT040,S40,13,68.53,73.06,4.53,The warranty and after-service support have both been absolutely superb,2,2,3,2.33,Positive,Neutral
+YT041,S41,1,0.0,6.3,6.3,This product does get the basic job done which is the minimum I had expected,1,0,-1,0.0,Neutral,Neutral
+YT041,S41,2,6.3,12.87,6.57,I have quite mixed feelings and cannot definitively say whether it is good,1,1,0,0.67,Positive,Neutral
+YT041,S41,3,12.87,18.55,5.68,It leaks badly and has already ruined several surfaces in my home completely,-1,-3,-3,-2.33,Negative,Neutral
+YT041,S41,4,18.55,23.03,4.48,The color and finish are even more beautiful in person than online,2,2,2,2.0,Positive,Neutral
+YT041,S41,5,23.03,27.58,4.55,It is far too heavy and bulky to be of any practical use in daily life,-2,-3,-2,-2.33,Negative,Neutral
+YT041,S41,6,27.58,31.63,4.05,Everything about this product is well designed and incredibly thoughtful,2,3,2,2.33,Positive,Neutral
+YT041,S41,7,31.63,36.55,4.92,The packaging was lovely and it arrived quickly with absolutely no issues,1,2,1,1.33,Positive,Neutral
+YT041,S41,8,36.55,42.75,6.2,A fair enough product that does what it should without any real added extras,1,0,-1,0.0,Neutral,Neutral
+YT041,S41,9,42.75,47.63,4.88,I have quite mixed feelings and cannot definitively say whether it is good,0,-1,1,0.0,Neutral,Neutral
+YT041,S41,10,47.63,55.08,7.45,I would say it is a reasonable enough option for the more budget conscious,1,-1,-1,-0.33,Negative,Neutral
+YT041,S41,11,55.08,62.21,7.13,The convenience here is completely unmatched and saves so much time,3,3,3,3.0,Positive,Neutral
+YT041,S41,12,62.21,67.57,5.36,I have been using this for weeks and love it more every single day,1,1,1,1.0,Positive,Neutral
+YT041,S41,13,67.57,74.96,7.39,The charging process takes forever and then provides almost no battery life,-3,-1,-3,-2.33,Negative,Neutral
+YT042,S42,1,0.0,5.61,5.61,Parts of it arrived badly damaged and the packaging offered zero protection,-3,-3,-3,-3.0,Negative,Neutral
+YT042,S42,2,5.61,11.25,5.64,I had such high hopes but this product has let me down completely,-3,-2,-3,-2.67,Negative,Neutral
+YT042,S42,3,11.25,15.4,4.15,The fit is entirely wrong and the sizing chart on their website is misleading,-2,-1,-3,-2.0,Negative,Neutral
+YT042,S42,4,15.4,21.2,5.8,Both practical and stylish which is such a rare and wonderful combination,2,3,2,2.33,Positive,Neutral
+YT042,S42,5,21.2,26.83,5.63,I deeply regret buying this and wish I had read more reviews beforehand,-3,-2,-2,-2.33,Negative,Neutral
+YT042,S42,6,26.83,33.88,7.05,I might buy it again or I might try a different brand next time around,1,0,-1,0.0,Neutral,Neutral
+YT042,S42,7,33.88,39.62,5.74,I have genuinely never felt so completely cheated by any product ever before,-1,-1,-2,-1.33,Negative,Neutral
+YT042,S42,8,39.62,44.48,4.86,It covers all the basics but lacks the extra features of competitors in range,1,1,1,1.0,Positive,Neutral
+YT042,S42,9,44.48,49.56,5.08,It does the job adequately but I would certainly not call it impressive,-1,0,0,-0.33,Negative,Neutral
+YT042,S42,10,49.56,55.9,6.34,I have absolutely no particularly strong feelings either way about this purchase,1,0,0,0.33,Positive,Neutral
+YT042,S42,11,55.9,61.95,6.05,One of those genuinely rare products that truly delivers on its promise,2,2,2,2.0,Positive,Neutral
+YT042,S42,12,61.95,66.39,4.44,I cannot imagine ever going back to my old product after using this,2,2,3,2.33,Positive,Neutral
+YT042,S42,13,66.39,70.51,4.12,I gave it multiple fair chances but it consistently disappoints me deeply,-3,-3,-2,-2.67,Negative,Neutral
+YT043,S43,1,0.0,5.47,5.47,Incredibly durable and I have already put it through all its paces,3,1,2,2.0,Positive,Neutral
+YT043,S43,2,5.47,11.87,6.4,My experience has been nothing short of fantastic and I am thrilled,3,2,1,2.0,Positive,Neutral
+YT043,S43,3,11.87,17.15,5.28,The quality is outstanding and the value for money is excellent,3,3,1,2.33,Positive,Neutral
+YT043,S43,4,17.15,23.39,6.24,The technology inside is very clever and everything works so seamlessly,3,2,3,2.67,Positive,Neutral
+YT043,S43,5,23.39,29.21,5.82,Both practical and stylish which is such a rare and wonderful combination,3,3,3,3.0,Positive,Neutral
+YT043,S43,6,29.21,34.17,4.96,It is a reasonably safe choice if you want something predictable and reliable,1,-1,-1,-0.33,Negative,Neutral
+YT043,S43,7,34.17,39.65,5.48,My skin has never looked so much better since I started using this,3,3,3,3.0,Positive,Neutral
+YT043,S43,8,39.65,44.13,4.48,The performance is impressive and perfectly consistent every single time,2,1,3,2.0,Positive,Neutral
+YT043,S43,9,44.13,49.27,5.14,I shared this with my family and everyone absolutely loves it,1,3,1,1.67,Positive,Neutral
+YT043,S43,10,49.27,54.63,5.36,I gave it multiple fair chances but it consistently disappoints me deeply,-3,-2,-2,-2.33,Negative,Neutral
+YT043,S43,11,54.63,60.2,5.57,It is a reasonably safe choice if you want something predictable and reliable,-1,0,1,0.0,Neutral,Neutral
+YT043,S43,12,60.2,65.36,5.16,I have already warned all my close friends not to make the same mistake,-3,-3,-1,-2.33,Negative,Neutral
+YT043,S43,13,65.36,69.94,4.58,The results speak for themselves and I could not be more pleased,3,1,2,2.0,Positive,Neutral
+YT044,S44,1,0.0,5.05,5.05,The color and finish are even more beautiful in person than online,3,2,2,2.33,Positive,Neutral
+YT044,S44,2,5.05,9.36,4.31,The motor made a horrible grinding noise and then stopped working entirely,-2,-2,-2,-2.0,Negative,Neutral
+YT044,S44,3,9.36,16.25,6.89,The results have been incredible and I am genuinely very satisfied,3,3,1,2.33,Positive,Neutral
+YT044,S44,4,16.25,21.46,5.21,I would likely carefully consider other available options before buying again,-1,0,1,0.0,Neutral,Neutral
+YT044,S44,5,21.46,28.19,6.73,This brand has won a lifelong loyal customer with this amazing product,3,1,2,2.0,Positive,Neutral
+YT044,S44,6,28.19,33.58,5.39,Incredibly durable and I have already put it through all its paces,2,2,2,2.0,Positive,Neutral
+YT044,S44,7,33.58,37.66,4.08,The performance here is quite consistent but not at all exciting in any way,0,0,1,0.33,Positive,Neutral
+YT044,S44,8,37.66,43.52,5.86,I can see why some people would like this but it is really not for everyone,0,1,-1,0.0,Neutral,Neutral
+YT044,S44,9,43.52,49.96,6.44,It covers all the basics but lacks the extra features of competitors in range,1,1,0,0.67,Positive,Neutral
+YT044,S44,10,49.96,55.02,5.06,I am neither particularly satisfied nor dissatisfied with my purchase overall,-1,1,0,0.0,Neutral,Neutral
+YT044,S44,11,55.02,59.29,4.27,The smell is divine and it uplifts my mood beautifully every morning,2,2,3,2.33,Positive,Neutral
+YT044,S44,12,59.29,65.84,6.55,It stopped working entirely after just one week which is unacceptable,-3,-3,-2,-2.67,Negative,Neutral
+YT044,S44,13,65.84,72.87,7.03,It is a reasonably safe choice if you want something predictable and reliable,1,-1,1,0.33,Positive,Neutral
+YT045,S45,1,0.0,5.33,5.33,The performance here is quite consistent but not at all exciting in any way,-1,0,1,0.0,Neutral,Neutral
+YT045,S45,2,5.33,11.37,6.04,Some features work well while others leave quite a bit to be desired overall,1,-1,0,0.0,Neutral,Neutral
+YT045,S45,3,11.37,16.89,5.52,I am absolutely delighted with how well this works for me daily,2,2,2,2.0,Positive,Neutral
+YT045,S45,4,16.89,23.79,6.9,It leaks badly and has already ruined several surfaces in my home completely,-3,-3,-2,-2.67,Negative,Neutral
+YT045,S45,5,23.79,30.09,6.3,Assembly is practically impossible and the printed instructions are all wrong,-2,-2,-2,-2.0,Negative,Neutral
+YT045,S45,6,30.09,36.72,6.63,The noise level from this product is unbearably loud and disturbs everyone,-2,-3,-3,-2.67,Negative,Neutral
+YT045,S45,7,36.72,41.3,4.58,It is a reasonably safe choice if you want something predictable and reliable,-1,0,-1,-0.67,Negative,Neutral
+YT045,S45,8,41.3,46.4,5.1,The technology inside is very clever and everything works so seamlessly,2,2,2,2.0,Positive,Neutral
+YT045,S45,9,46.4,52.71,6.31,I have quite mixed feelings and cannot definitively say whether it is good,0,-1,1,0.0,Neutral,Neutral
+YT045,S45,10,52.71,59.88,7.17,It arrived well packaged and works absolutely perfectly right out of box,2,1,2,1.67,Positive,Neutral
+YT045,S45,11,59.88,64.05,4.17,I am neither particularly satisfied nor dissatisfied with my purchase overall,0,-1,0,-0.33,Negative,Neutral
+YT045,S45,12,64.05,69.75,5.7,I feel incredibly happy knowing I made the right choice buying this,3,2,1,2.0,Positive,Neutral
+YT045,S45,13,69.75,77.04,7.29,This product does get the basic job done which is the minimum I had expected,1,1,1,1.0,Positive,Neutral
+YT046,S46,1,0.0,4.8,4.8,I use it occasionally when needed and it serves its basic purpose adequately,-1,-1,-1,-1.0,Negative,Neutral
+YT046,S46,2,4.8,9.37,4.57,It left terrible stains on my clothes that I simply cannot remove at all,-2,-3,-3,-2.67,Negative,Neutral
+YT046,S46,3,9.37,14.42,5.05,I would likely carefully consider other available options before buying again,1,1,0,0.67,Positive,Neutral
+YT046,S46,4,14.42,19.0,4.58,The design is adequately simple and functional without being remotely creative,1,0,-1,0.0,Neutral,Neutral
+YT046,S46,5,19.0,25.56,6.56,It is far too unnecessarily complicated for what it is supposed to do simply,-3,-2,-3,-2.67,Negative,Neutral
+YT046,S46,6,25.56,32.94,7.38,The product works as described but I had honestly expected a fair bit more,0,1,0,0.33,Positive,Neutral
+YT046,S46,7,32.94,39.93,6.99,I might buy it again or I might try a different brand next time around,1,0,0,0.33,Positive,Neutral
+YT046,S46,8,39.93,46.95,7.02,I give this a full five stars without any hesitation whatsoever,3,1,3,2.33,Positive,Neutral
+YT046,S46,9,46.95,51.35,4.4,This has genuinely improved the overall quality of my life at home,2,3,1,2.0,Positive,Neutral
+YT046,S46,10,51.35,57.94,6.59,I have used similar products many times before and this one is comparable,1,0,1,0.67,Positive,Neutral
+YT046,S46,11,57.94,65.16,7.22,I have absolutely no particularly strong feelings either way about this purchase,-1,0,-1,-0.67,Negative,Neutral
+YT046,S46,12,65.16,70.87,5.71,The product works as described but I had honestly expected a fair bit more,0,1,-1,0.0,Neutral,Neutral
+YT046,S46,13,70.87,76.86,5.99,The performance is impressive and perfectly consistent every single time,2,3,3,2.67,Positive,Neutral
+YT047,S47,1,0.0,5.8,5.8,Both practical and stylish which is such a rare and wonderful combination,1,2,1,1.33,Positive,Neutral
+YT047,S47,2,5.8,11.05,5.25,The smell is divine and it uplifts my mood beautifully every morning,2,2,1,1.67,Positive,Neutral
+YT047,S47,3,11.05,15.58,4.53,It covers all the basics but lacks the extra features of competitors in range,1,0,1,0.67,Positive,Neutral
+YT047,S47,4,15.58,20.06,4.48,It is very average and fits comfortably right in the middle of the market,0,0,1,0.33,Positive,Neutral
+YT047,S47,5,20.06,25.68,5.62,Parts of it arrived badly damaged and the packaging offered zero protection,-1,-3,-3,-2.33,Negative,Neutral
+YT047,S47,6,25.68,30.43,4.75,It arrived on time and in reasonably good condition which is a solid start,1,0,1,0.67,Positive,Neutral
+YT047,S47,7,30.43,34.58,4.15,The smell is divine and it uplifts my mood beautifully every morning,2,1,1,1.33,Positive,Neutral
+YT047,S47,8,34.58,39.16,4.58,I would say it is a reasonable enough option for the more budget conscious,1,0,0,0.33,Positive,Neutral
+YT047,S47,9,39.16,44.01,4.85,The results speak for themselves and I could not be more pleased,2,2,3,2.33,Positive,Neutral
+YT047,S47,10,44.01,48.59,4.58,The quality is outstanding and the value for money is excellent,2,3,1,2.0,Positive,Neutral
+YT047,S47,11,48.59,52.73,4.14,It is far too unnecessarily complicated for what it is supposed to do simply,-3,-3,-1,-2.33,Negative,Neutral
+YT047,S47,12,52.73,60.11,7.38,I feel incredibly happy knowing I made the right choice buying this,1,2,2,1.67,Positive,Neutral
+YT047,S47,13,60.11,64.74,4.63,Overall it is a perfectly decent product but it has real room for improvement,0,-1,1,0.0,Neutral,Neutral

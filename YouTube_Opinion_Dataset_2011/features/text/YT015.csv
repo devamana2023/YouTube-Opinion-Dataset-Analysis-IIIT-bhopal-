@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,4.61,Positive,The app integration is wonderfully smooth and very intuitive to use,11,0,0,0,5.18,67
+2,4.61,11.12,Positive,I simply cannot stop telling everyone about this truly amazing find,11,1,0,1,5.18,67
+3,11.12,18.13,Positive,I was recommended this by a close friend and they were absolutely right,13,0,0,0,4.54,71
+4,18.13,24.99,Positive,I am blown away by how exceptionally good this product actually is,12,1,0,0,4.58,66
+5,24.99,31.12,Negative,The company took many weeks to respond and then offered absolutely no solution,13,0,0,1,5.08,78
+6,31.12,35.28,Positive,I am absolutely delighted with how well this works for me daily,12,1,0,0,4.33,63
+7,35.28,41.34,Positive,The packaging was lovely and it arrived quickly with absolutely no issues,12,0,0,1,5.17,73
+8,41.34,48.72,Positive,The results have been incredible and I am genuinely very satisfied,11,0,0,0,5.09,66
+9,48.72,53.67,Positive,The warranty and after-service support have both been absolutely superb,10,1,0,0,6.2,71
+10,53.67,59.46,Positive,I am beyond happy with this purchase and would buy it again immediately,13,1,0,0,4.54,71
+11,59.46,65.48,Positive,My friends have all already asked me where they can also buy one,13,0,0,0,4.0,64
+12,65.48,69.82,Negative,The product works as described but I had honestly expected a fair bit more,14,0,0,0,4.36,74
+13,69.82,75.0,Positive,I am genuinely impressed by the fine attention to detail throughout,11,0,0,0,5.18,67

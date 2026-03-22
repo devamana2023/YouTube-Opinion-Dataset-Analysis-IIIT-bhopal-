@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,7.33,Positive,Incredibly durable and I have already put it through all its paces,12,0,0,0,4.58,66
+2,7.33,13.13,Positive,The design is adequately simple and functional without being remotely creative,11,0,0,0,6.18,78
+3,13.13,18.37,Negative,The colors are nothing like what they show you in any of their pictures,14,0,0,0,4.14,71
+4,18.37,23.91,Positive,Using this has made my entire daily routine so much more enjoyable,12,0,0,0,4.58,66
+5,23.91,29.1,Negative,The performance here is quite consistent but not at all exciting in any way,14,0,0,1,4.43,75
+6,29.1,34.16,Negative,The advertised features are simply not present in the version that was shipped,13,0,0,1,5.08,78
+7,34.16,40.03,Negative,The motor made a horrible grinding noise and then stopped working entirely,12,0,1,0,5.25,74
+8,40.03,46.53,Negative,It leaks badly and has already ruined several surfaces in my home completely,13,0,0,0,4.92,76
+9,46.53,52.24,Positive,Far beyond expectations and absolutely worth every single dollar spent,10,0,0,0,6.1,70
+10,52.24,59.38,Positive,The convenience here is completely unmatched and saves so much time,11,0,0,0,5.18,67
+11,59.38,65.79,Positive,I feel incredibly happy knowing I made the right choice buying this,12,1,0,0,4.67,67
+12,65.79,72.02,Positive,The customer experience has been wonderfully smooth and very pleasant,10,0,0,0,6.0,69
+13,72.02,77.39,Negative,It is okay but nothing particularly special or memorable about it at all,13,0,0,0,4.62,72

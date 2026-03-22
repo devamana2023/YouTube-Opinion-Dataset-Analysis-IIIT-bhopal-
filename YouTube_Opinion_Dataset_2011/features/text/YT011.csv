@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,6.37,Positive,The warranty and after-service support have both been absolutely superb,10,1,0,0,6.2,71
+2,6.37,10.42,Positive,The warranty and after-service support have both been absolutely superb,10,1,0,0,6.2,71
+3,10.42,14.55,Positive,The smell is divine and it uplifts my mood beautifully every morning,12,0,0,0,4.75,68
+4,14.55,19.61,Positive,It works exactly as described and then exceeded all expectations too,11,0,0,0,5.27,68
+5,19.61,25.15,Positive,I cannot imagine ever going back to my old product after using this,13,0,0,1,4.23,67
+6,25.15,31.6,Positive,It is comfortable functional and absolutely beautiful all at once,10,1,0,0,5.6,65
+7,31.6,37.93,Positive,One of those genuinely rare products that truly delivers on its promise,12,0,0,0,5.0,71
+8,37.93,42.99,Positive,I am truly grateful for how much joy this simple product has brought,13,0,0,0,4.31,68
+9,42.99,48.82,Negative,My overall experience with this product has been nothing short of a disaster,13,0,0,0,4.92,76
+10,48.82,53.93,Positive,The battery life is very impressive and lasts much longer than advertised,12,0,0,0,5.17,73
+11,53.93,60.07,Positive,The support team was incredibly helpful responsive and professional,9,0,0,0,6.56,67
+12,60.07,65.05,Positive,One of those genuinely rare products that truly delivers on its promise,12,0,0,0,5.0,71
+13,65.05,71.88,Negative,It is far too unnecessarily complicated for what it is supposed to do simply,14,0,0,0,4.5,76

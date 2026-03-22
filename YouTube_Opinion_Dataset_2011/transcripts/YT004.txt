@@ -1,0 +1,57 @@
+Video ID  : YT004
+Speaker   : S04  |  Gender: Male  |  Age: 41
+Topic     : Opinion  |  Keyword: opinion
+Video Sentiment: Negative
+=================================================================
+
+[Utt 01]  0.00s – 7.40s
+  "The warranty and after-service support have both been absolutely superb"
+  A1:+3 | A2:+3 | A3:+2  →  avg=+2.67  label=Positive
+
+[Utt 02]  7.40s – 13.27s
+  "I have used products ten times cheaper that perform dramatically better"
+  A1:-2 | A2:-2 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 03]  13.27s – 18.87s
+  "I am deeply frustrated with how poorly this product actually performs"
+  A1:-3 | A2:-3 | A3:-3  →  avg=-3.00  label=Negative
+
+[Utt 04]  18.87s – 24.53s
+  "The quality is absolutely terrible and it broke after just a few uses"
+  A1:-1 | A2:-2 | A3:-3  →  avg=-2.00  label=Negative
+
+[Utt 05]  24.53s – 29.89s
+  "It arrived on time and in reasonably good condition which is a solid start"
+  A1:-1 | A2:-1 | A3:-1  →  avg=-1.00  label=Negative
+
+[Utt 06]  29.89s – 34.37s
+  "The colors are nothing like what they show you in any of their pictures"
+  A1:-3 | A2:-2 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 07]  34.37s – 40.70s
+  "The price point is about right for what you actually receive in the package"
+  A1:+1 | A2:+1 | A3:-1  →  avg=+0.33  label=Positive
+
+[Utt 08]  40.70s – 46.12s
+  "The price point is about right for what you actually receive in the package"
+  A1:-1 | A2:+1 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 09]  46.12s – 50.77s
+  "The product looks absolutely nothing like any of the promotional photos"
+  A1:-3 | A2:-1 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 10]  50.77s – 56.98s
+  "The instructions are confusing and the entire setup was a total nightmare"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 11]  56.98s – 62.85s
+  "I might buy it again or I might try a different brand next time around"
+  A1:+0 | A2:-1 | A3:+0  →  avg=-0.33  label=Negative
+
+[Utt 12]  62.85s – 67.16s
+  "The materials feel incredibly cheap and the construction is very poor"
+  A1:-1 | A2:-2 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 13]  67.16s – 74.61s
+  "The support team was incredibly helpful responsive and professional"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive

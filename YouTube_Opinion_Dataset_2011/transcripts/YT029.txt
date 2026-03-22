@@ -1,0 +1,57 @@
+Video ID  : YT029
+Speaker   : S29  |  Gender: Female  |  Age: 29
+Topic     : Opinion  |  Keyword: I like
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 4.71s
+  "It is far too heavy and bulky to be of any practical use in daily life"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 02]  4.71s – 10.78s
+  "The smell is divine and it uplifts my mood beautifully every morning"
+  A1:+3 | A2:+1 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 03]  10.78s – 16.60s
+  "Not the best product I have ever used but certainly not the worst either"
+  A1:+1 | A2:-1 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 04]  16.60s – 23.18s
+  "Both practical and stylish which is such a rare and wonderful combination"
+  A1:+3 | A2:+2 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 05]  23.18s – 28.79s
+  "I have used similar products many times before and this one is comparable"
+  A1:-1 | A2:+0 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 06]  28.79s – 34.11s
+  "It is okay but nothing particularly special or memorable about it at all"
+  A1:+0 | A2:-1 | A3:+0  →  avg=-0.33  label=Negative
+
+[Utt 07]  34.11s – 41.12s
+  "The instruction manual could be considerably clearer but I managed fine"
+  A1:+1 | A2:-1 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 08]  41.12s – 45.93s
+  "This product has completely exceeded my expectations in every way"
+  A1:+3 | A2:+1 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 09]  45.93s – 52.54s
+  "I am genuinely impressed by the fine attention to detail throughout"
+  A1:+3 | A2:+3 | A3:+2  →  avg=+2.67  label=Positive
+
+[Utt 10]  52.54s – 58.15s
+  "A fair enough product that does what it should without any real added extras"
+  A1:+0 | A2:-1 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 11]  58.15s – 62.21s
+  "It is very average and fits comfortably right in the middle of the market"
+  A1:+0 | A2:+1 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 12]  62.21s – 67.96s
+  "The packaging was lovely and it arrived quickly with absolutely no issues"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 13]  67.96s – 75.04s
+  "I feel so much more confident and happy since I started using this"
+  A1:+2 | A2:+1 | A3:+1  →  avg=+1.33  label=Positive

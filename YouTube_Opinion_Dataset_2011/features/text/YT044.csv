@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,5.05,Positive,The color and finish are even more beautiful in person than online,12,1,0,0,4.58,66
+2,5.05,9.36,Negative,The motor made a horrible grinding noise and then stopped working entirely,12,0,1,0,5.25,74
+3,9.36,16.25,Positive,The results have been incredible and I am genuinely very satisfied,11,0,0,0,5.09,66
+4,16.25,21.46,Neutral,I would likely carefully consider other available options before buying again,11,0,0,0,6.09,77
+5,21.46,28.19,Positive,This brand has won a lifelong loyal customer with this amazing product,12,1,0,0,4.92,70
+6,28.19,33.58,Positive,Incredibly durable and I have already put it through all its paces,12,0,0,0,4.58,66
+7,33.58,37.66,Positive,The performance here is quite consistent but not at all exciting in any way,14,0,0,1,4.43,75
+8,37.66,43.52,Neutral,I can see why some people would like this but it is really not for everyone,16,0,0,1,3.75,75
+9,43.52,49.96,Positive,It covers all the basics but lacks the extra features of competitors in range,14,0,0,0,4.57,77
+10,49.96,55.02,Neutral,I am neither particularly satisfied nor dissatisfied with my purchase overall,11,0,0,0,6.09,77
+11,55.02,59.29,Positive,The smell is divine and it uplifts my mood beautifully every morning,12,0,0,0,4.75,68
+12,59.29,65.84,Negative,It stopped working entirely after just one week which is unacceptable,11,0,0,0,5.36,69
+13,65.84,72.87,Positive,It is a reasonably safe choice if you want something predictable and reliable,13,0,0,0,5.0,77

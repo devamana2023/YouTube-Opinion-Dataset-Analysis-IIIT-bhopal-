@@ -1,0 +1,57 @@
+Video ID  : YT024
+Speaker   : S24  |  Gender: Male  |  Age: 28
+Topic     : Opinion  |  Keyword: I hate
+Video Sentiment: Negative
+=================================================================
+
+[Utt 01]  0.00s – 7.33s
+  "I am truly grateful for how much joy this simple product has brought"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 02]  7.33s – 14.14s
+  "The company has flatly refused to honor their own written guarantee"
+  A1:-1 | A2:-1 | A3:-2  →  avg=-1.33  label=Negative
+
+[Utt 03]  14.14s – 21.33s
+  "It does not work as advertised at all and I feel completely deceived"
+  A1:-3 | A2:-2 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 04]  21.33s – 26.34s
+  "Customer service was shockingly rude dismissive and completely unhelpful"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 05]  26.34s – 32.85s
+  "I had such high hopes but this product has let me down completely"
+  A1:-3 | A2:-2 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 06]  32.85s – 38.59s
+  "I would likely carefully consider other available options before buying again"
+  A1:+1 | A2:-1 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 07]  38.59s – 44.82s
+  "The fit is entirely wrong and the sizing chart on their website is misleading"
+  A1:-1 | A2:-1 | A3:-2  →  avg=-1.33  label=Negative
+
+[Utt 08]  44.82s – 51.13s
+  "The product works as described but I had honestly expected a fair bit more"
+  A1:-1 | A2:+1 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 09]  51.13s – 57.66s
+  "Customer service was shockingly rude dismissive and completely unhelpful"
+  A1:-1 | A2:-2 | A3:-3  →  avg=-2.00  label=Negative
+
+[Utt 10]  57.66s – 64.11s
+  "The company has flatly refused to honor their own written guarantee"
+  A1:-1 | A2:-2 | A3:-1  →  avg=-1.33  label=Negative
+
+[Utt 11]  64.11s – 70.58s
+  "Assembly is practically impossible and the printed instructions are all wrong"
+  A1:-1 | A2:-2 | A3:-3  →  avg=-2.00  label=Negative
+
+[Utt 12]  70.58s – 76.03s
+  "The materials feel incredibly cheap and the construction is very poor"
+  A1:-2 | A2:-2 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 13]  76.03s – 81.03s
+  "I am deeply frustrated with how poorly this product actually performs"
+  A1:-3 | A2:-3 | A3:-3  →  avg=-3.00  label=Negative

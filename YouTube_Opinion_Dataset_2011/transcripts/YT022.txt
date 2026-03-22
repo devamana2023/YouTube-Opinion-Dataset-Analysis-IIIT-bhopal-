@@ -1,0 +1,57 @@
+Video ID  : YT022
+Speaker   : S22  |  Gender: Male  |  Age: 52
+Topic     : Opinion  |  Keyword: opinion
+Video Sentiment: Negative
+=================================================================
+
+[Utt 01]  0.00s – 5.51s
+  "My experience has been nothing short of fantastic and I am thrilled"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 02]  5.51s – 12.89s
+  "I had such high hopes but this product has let me down completely"
+  A1:-3 | A2:-2 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 03]  12.89s – 17.02s
+  "I am blown away by how exceptionally good this product actually is"
+  A1:+1 | A2:+3 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 04]  17.02s – 22.29s
+  "The results have been incredible and I am genuinely very satisfied"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 05]  22.29s – 28.07s
+  "It left terrible stains on my clothes that I simply cannot remove at all"
+  A1:-1 | A2:-3 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 06]  28.07s – 34.82s
+  "The app is absolutely full of bugs and crashes every single time I open it"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 07]  34.82s – 41.34s
+  "The company took many weeks to respond and then offered absolutely no solution"
+  A1:-2 | A2:-1 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 08]  41.34s – 45.40s
+  "Customer service was shockingly rude dismissive and completely unhelpful"
+  A1:-1 | A2:-3 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 09]  45.40s – 51.84s
+  "I deeply regret buying this and wish I had read more reviews beforehand"
+  A1:-1 | A2:-3 | A3:-1  →  avg=-1.67  label=Negative
+
+[Utt 10]  51.84s – 57.70s
+  "It leaks badly and has already ruined several surfaces in my home completely"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 11]  57.70s – 63.51s
+  "Both practical and stylish which is such a rare and wonderful combination"
+  A1:+3 | A2:+1 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 12]  63.51s – 69.69s
+  "The quality is absolutely terrible and it broke after just a few uses"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 13]  69.69s – 76.89s
+  "It is far too unnecessarily complicated for what it is supposed to do simply"
+  A1:-1 | A2:-2 | A3:-2  →  avg=-1.67  label=Negative

@@ -1,0 +1,57 @@
+Video ID  : YT026
+Speaker   : S26  |  Gender: Male  |  Age: 33
+Topic     : Opinion  |  Keyword: opinion
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 5.02s
+  "I have quite mixed feelings and cannot definitively say whether it is good"
+  A1:+1 | A2:+1 | A3:-1  →  avg=+0.33  label=Positive
+
+[Utt 02]  5.02s – 10.63s
+  "It works exactly as described and then exceeded all expectations too"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 03]  10.63s – 14.74s
+  "My experience has been nothing short of fantastic and I am thrilled"
+  A1:+3 | A2:+3 | A3:+2  →  avg=+2.67  label=Positive
+
+[Utt 04]  14.74s – 21.29s
+  "Whether it is right for you will really depend on your own specific needs"
+  A1:+0 | A2:+1 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 05]  21.29s – 27.85s
+  "I contacted support multiple times repeatedly and was completely ignored"
+  A1:-3 | A2:-1 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 06]  27.85s – 34.97s
+  "The performance here is quite consistent but not at all exciting in any way"
+  A1:-1 | A2:+0 | A3:+0  →  avg=-0.33  label=Negative
+
+[Utt 07]  34.97s – 39.48s
+  "The app is absolutely full of bugs and crashes every single time I open it"
+  A1:-3 | A2:-1 | A3:-1  →  avg=-1.67  label=Negative
+
+[Utt 08]  39.48s – 45.80s
+  "Incredibly durable and I have already put it through all its paces"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 09]  45.80s – 51.40s
+  "I was skeptical at first but now I am a completely true believer"
+  A1:+3 | A2:+2 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 10]  51.40s – 58.23s
+  "A fair enough product that does what it should without any real added extras"
+  A1:-1 | A2:-1 | A3:+1  →  avg=-0.33  label=Negative
+
+[Utt 11]  58.23s – 63.00s
+  "The performance is impressive and perfectly consistent every single time"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 12]  63.00s – 68.35s
+  "The price point is about right for what you actually receive in the package"
+  A1:-1 | A2:+1 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 13]  68.35s – 75.57s
+  "It arrived well packaged and works absolutely perfectly right out of box"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive

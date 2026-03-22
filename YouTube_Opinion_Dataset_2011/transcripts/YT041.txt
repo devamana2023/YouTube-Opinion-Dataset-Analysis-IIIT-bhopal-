@@ -1,0 +1,57 @@
+Video ID  : YT041
+Speaker   : S41  |  Gender: Female  |  Age: 38
+Topic     : Product Review  |  Keyword: product review
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 6.30s
+  "This product does get the basic job done which is the minimum I had expected"
+  A1:+1 | A2:+0 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 02]  6.30s – 12.87s
+  "I have quite mixed feelings and cannot definitively say whether it is good"
+  A1:+1 | A2:+1 | A3:+0  →  avg=+0.67  label=Positive
+
+[Utt 03]  12.87s – 18.55s
+  "It leaks badly and has already ruined several surfaces in my home completely"
+  A1:-1 | A2:-3 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 04]  18.55s – 23.03s
+  "The color and finish are even more beautiful in person than online"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 05]  23.03s – 27.58s
+  "It is far too heavy and bulky to be of any practical use in daily life"
+  A1:-2 | A2:-3 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 06]  27.58s – 31.63s
+  "Everything about this product is well designed and incredibly thoughtful"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 07]  31.63s – 36.55s
+  "The packaging was lovely and it arrived quickly with absolutely no issues"
+  A1:+1 | A2:+2 | A3:+1  →  avg=+1.33  label=Positive
+
+[Utt 08]  36.55s – 42.75s
+  "A fair enough product that does what it should without any real added extras"
+  A1:+1 | A2:+0 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 09]  42.75s – 47.63s
+  "I have quite mixed feelings and cannot definitively say whether it is good"
+  A1:+0 | A2:-1 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 10]  47.63s – 55.08s
+  "I would say it is a reasonable enough option for the more budget conscious"
+  A1:+1 | A2:-1 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 11]  55.08s – 62.21s
+  "The convenience here is completely unmatched and saves so much time"
+  A1:+3 | A2:+3 | A3:+3  →  avg=+3.00  label=Positive
+
+[Utt 12]  62.21s – 67.57s
+  "I have been using this for weeks and love it more every single day"
+  A1:+1 | A2:+1 | A3:+1  →  avg=+1.00  label=Positive
+
+[Utt 13]  67.57s – 74.96s
+  "The charging process takes forever and then provides almost no battery life"
+  A1:-3 | A2:-1 | A3:-3  →  avg=-2.33  label=Negative

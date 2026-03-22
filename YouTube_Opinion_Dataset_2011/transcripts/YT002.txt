@@ -1,0 +1,57 @@
+Video ID  : YT002
+Speaker   : S02  |  Gender: Male  |  Age: 35
+Topic     : Camera Review  |  Keyword: camera review
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 5.04s
+  "It does take some getting used to but works adequately fine once you do"
+  A1:+0 | A2:+0 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 02]  5.04s – 11.97s
+  "It does take some getting used to but works adequately fine once you do"
+  A1:+1 | A2:-1 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 03]  11.97s – 17.90s
+  "I would highly recommend this to everyone I know without hesitation"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 04]  17.90s – 22.34s
+  "This brand has won a lifelong loyal customer with this amazing product"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 05]  22.34s – 27.95s
+  "Parts of it arrived badly damaged and the packaging offered zero protection"
+  A1:-3 | A2:-2 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 06]  27.95s – 33.09s
+  "It left terrible stains on my clothes that I simply cannot remove at all"
+  A1:-2 | A2:-2 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 07]  33.09s – 40.20s
+  "The smell is absolutely terrible and it gave me a splitting headache"
+  A1:-3 | A2:-3 | A3:-2  →  avg=-2.67  label=Negative
+
+[Utt 08]  40.20s – 44.58s
+  "I am absolutely delighted with how well this works for me daily"
+  A1:+2 | A2:+1 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 09]  44.58s – 51.48s
+  "The fit is entirely wrong and the sizing chart on their website is misleading"
+  A1:-3 | A2:-1 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 10]  51.48s – 56.11s
+  "I feel incredibly happy knowing I made the right choice buying this"
+  A1:+3 | A2:+3 | A3:+1  →  avg=+2.33  label=Positive
+
+[Utt 11]  56.11s – 61.64s
+  "Far beyond expectations and absolutely worth every single dollar spent"
+  A1:+1 | A2:+2 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 12]  61.64s – 65.88s
+  "Whether it is right for you will really depend on your own specific needs"
+  A1:+1 | A2:+0 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 13]  65.88s – 72.94s
+  "The performance here is quite consistent but not at all exciting in any way"
+  A1:-1 | A2:+1 | A3:+1  →  avg=+0.33  label=Positive

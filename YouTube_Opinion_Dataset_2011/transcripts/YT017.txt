@@ -1,0 +1,57 @@
+Video ID  : YT017
+Speaker   : S17  |  Gender: Female  |  Age: 26
+Topic     : Opinion  |  Keyword: opinion
+Video Sentiment: Positive
+=================================================================
+
+[Utt 01]  0.00s – 6.01s
+  "This brand has won a lifelong loyal customer with this amazing product"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 02]  6.01s – 11.35s
+  "The customer experience has been wonderfully smooth and very pleasant"
+  A1:+1 | A2:+2 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 03]  11.35s – 15.94s
+  "It does take some getting used to but works adequately fine once you do"
+  A1:+1 | A2:+0 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 04]  15.94s – 21.04s
+  "I am returning this immediately and demanding a full refund right away"
+  A1:-2 | A2:-2 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 05]  21.04s – 26.11s
+  "Far beyond expectations and absolutely worth every single dollar spent"
+  A1:+3 | A2:+2 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 06]  26.11s – 32.51s
+  "The results speak for themselves and I could not be more pleased"
+  A1:+2 | A2:+1 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 07]  32.51s – 38.90s
+  "The results have been incredible and I am genuinely very satisfied"
+  A1:+3 | A2:+1 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 08]  38.90s – 44.80s
+  "The customer experience has been wonderfully smooth and very pleasant"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 09]  44.80s – 51.23s
+  "I have been using this for weeks and love it more every single day"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 10]  51.23s – 58.68s
+  "It arrived on time and in reasonably good condition which is a solid start"
+  A1:+0 | A2:+0 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 11]  58.68s – 64.54s
+  "This has genuinely improved the overall quality of my life at home"
+  A1:+3 | A2:+2 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 12]  64.54s – 68.56s
+  "The quality is outstanding and the value for money is excellent"
+  A1:+3 | A2:+3 | A3:+3  →  avg=+3.00  label=Positive
+
+[Utt 13]  68.56s – 74.39s
+  "I am absolutely delighted with how well this works for me daily"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive

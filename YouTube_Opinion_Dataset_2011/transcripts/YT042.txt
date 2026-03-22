@@ -1,0 +1,57 @@
+Video ID  : YT042
+Speaker   : S42  |  Gender: Male  |  Age: 31
+Topic     : Opinion  |  Keyword: I hate
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 5.61s
+  "Parts of it arrived badly damaged and the packaging offered zero protection"
+  A1:-3 | A2:-3 | A3:-3  →  avg=-3.00  label=Negative
+
+[Utt 02]  5.61s – 11.25s
+  "I had such high hopes but this product has let me down completely"
+  A1:-3 | A2:-2 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 03]  11.25s – 15.40s
+  "The fit is entirely wrong and the sizing chart on their website is misleading"
+  A1:-2 | A2:-1 | A3:-3  →  avg=-2.00  label=Negative
+
+[Utt 04]  15.40s – 21.20s
+  "Both practical and stylish which is such a rare and wonderful combination"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 05]  21.20s – 26.83s
+  "I deeply regret buying this and wish I had read more reviews beforehand"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 06]  26.83s – 33.88s
+  "I might buy it again or I might try a different brand next time around"
+  A1:+1 | A2:+0 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 07]  33.88s – 39.62s
+  "I have genuinely never felt so completely cheated by any product ever before"
+  A1:-1 | A2:-1 | A3:-2  →  avg=-1.33  label=Negative
+
+[Utt 08]  39.62s – 44.48s
+  "It covers all the basics but lacks the extra features of competitors in range"
+  A1:+1 | A2:+1 | A3:+1  →  avg=+1.00  label=Positive
+
+[Utt 09]  44.48s – 49.56s
+  "It does the job adequately but I would certainly not call it impressive"
+  A1:-1 | A2:+0 | A3:+0  →  avg=-0.33  label=Negative
+
+[Utt 10]  49.56s – 55.90s
+  "I have absolutely no particularly strong feelings either way about this purchase"
+  A1:+1 | A2:+0 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 11]  55.90s – 61.95s
+  "One of those genuinely rare products that truly delivers on its promise"
+  A1:+2 | A2:+2 | A3:+2  →  avg=+2.00  label=Positive
+
+[Utt 12]  61.95s – 66.39s
+  "I cannot imagine ever going back to my old product after using this"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 13]  66.39s – 70.51s
+  "I gave it multiple fair chances but it consistently disappoints me deeply"
+  A1:-3 | A2:-3 | A3:-2  →  avg=-2.67  label=Negative

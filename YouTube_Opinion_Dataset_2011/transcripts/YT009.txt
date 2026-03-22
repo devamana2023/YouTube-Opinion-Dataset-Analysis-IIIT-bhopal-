@@ -1,0 +1,57 @@
+Video ID  : YT009
+Speaker   : S09  |  Gender: Female  |  Age: 33
+Topic     : Product Review  |  Keyword: best perfume
+Video Sentiment: Positive
+=================================================================
+
+[Utt 01]  0.00s – 6.16s
+  "The packaging was lovely and it arrived quickly with absolutely no issues"
+  A1:+2 | A2:+1 | A3:+1  →  avg=+1.33  label=Positive
+
+[Utt 02]  6.16s – 13.51s
+  "My skin has never looked so much better since I started using this"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 03]  13.51s – 20.20s
+  "The performance here is quite consistent but not at all exciting in any way"
+  A1:+0 | A2:-1 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 04]  20.20s – 26.59s
+  "The smell is divine and it uplifts my mood beautifully every morning"
+  A1:+1 | A2:+1 | A3:+2  →  avg=+1.33  label=Positive
+
+[Utt 05]  26.59s – 31.44s
+  "The warranty and after-service support have both been absolutely superb"
+  A1:+2 | A2:+1 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 06]  31.44s – 37.86s
+  "It works exactly as described and then exceeded all expectations too"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 07]  37.86s – 42.56s
+  "The app integration is wonderfully smooth and very intuitive to use"
+  A1:+2 | A2:+2 | A3:+1  →  avg=+1.67  label=Positive
+
+[Utt 08]  42.56s – 49.87s
+  "It leaks badly and has already ruined several surfaces in my home completely"
+  A1:-1 | A2:-3 | A3:-1  →  avg=-1.67  label=Negative
+
+[Utt 09]  49.87s – 55.14s
+  "The product works as described but I had honestly expected a fair bit more"
+  A1:-1 | A2:+0 | A3:+0  →  avg=-0.33  label=Negative
+
+[Utt 10]  55.14s – 60.96s
+  "It completely solved a problem I have struggled with for many years now"
+  A1:+1 | A2:+2 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 11]  60.96s – 67.29s
+  "I was skeptical at first but now I am a completely true believer"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 12]  67.29s – 73.08s
+  "I am deeply frustrated with how poorly this product actually performs"
+  A1:-2 | A2:-3 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 13]  73.08s – 80.43s
+  "It completely solved a problem I have struggled with for many years now"
+  A1:+3 | A2:+1 | A3:+2  →  avg=+2.00  label=Positive

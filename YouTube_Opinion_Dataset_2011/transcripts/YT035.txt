@@ -1,0 +1,57 @@
+Video ID  : YT035
+Speaker   : S35  |  Gender: Female  |  Age: 21
+Topic     : Opinion  |  Keyword: I hate
+Video Sentiment: Negative
+=================================================================
+
+[Utt 01]  0.00s – 6.45s
+  "The performance here is quite consistent but not at all exciting in any way"
+  A1:+0 | A2:+0 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 02]  6.45s – 11.88s
+  "My skin reacted very badly to this product and I had to stop immediately"
+  A1:-3 | A2:-1 | A3:-1  →  avg=-1.67  label=Negative
+
+[Utt 03]  11.88s – 17.71s
+  "I deeply regret buying this and wish I had read more reviews beforehand"
+  A1:-2 | A2:-3 | A3:-1  →  avg=-2.00  label=Negative
+
+[Utt 04]  17.71s – 22.83s
+  "This has genuinely improved the overall quality of my life at home"
+  A1:+3 | A2:+2 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 05]  22.83s – 29.76s
+  "The performance is perfectly steady but not remarkable in any real way at all"
+  A1:-1 | A2:+0 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 06]  29.76s – 36.93s
+  "I paid a premium price and received what is clearly a budget quality product"
+  A1:-3 | A2:-3 | A3:-1  →  avg=-2.33  label=Negative
+
+[Utt 07]  36.93s – 42.25s
+  "The customer experience has been wonderfully smooth and very pleasant"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 08]  42.25s – 46.81s
+  "It does not work as advertised at all and I feel completely deceived"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 09]  46.81s – 53.12s
+  "I would give this zero stars if only the rating system allowed me to do so"
+  A1:-3 | A2:-3 | A3:-3  →  avg=-3.00  label=Negative
+
+[Utt 10]  53.12s – 59.97s
+  "It leaks badly and has already ruined several surfaces in my home completely"
+  A1:-2 | A2:-2 | A3:-1  →  avg=-1.67  label=Negative
+
+[Utt 11]  59.97s – 65.28s
+  "The company took many weeks to respond and then offered absolutely no solution"
+  A1:-2 | A2:-1 | A3:-3  →  avg=-2.00  label=Negative
+
+[Utt 12]  65.28s – 70.76s
+  "The product looks absolutely nothing like any of the promotional photos"
+  A1:-3 | A2:-3 | A3:-1  →  avg=-2.33  label=Negative
+
+[Utt 13]  70.76s – 77.31s
+  "The product works as described but I had honestly expected a fair bit more"
+  A1:+0 | A2:+0 | A3:+1  →  avg=+0.33  label=Positive

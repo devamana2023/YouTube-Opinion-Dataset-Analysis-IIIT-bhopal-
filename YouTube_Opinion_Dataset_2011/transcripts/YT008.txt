@@ -1,0 +1,57 @@
+Video ID  : YT008
+Speaker   : S08  |  Gender: Male  |  Age: 26
+Topic     : Opinion  |  Keyword: war
+Video Sentiment: Negative
+=================================================================
+
+[Utt 01]  0.00s – 5.21s
+  "The motor made a horrible grinding noise and then stopped working entirely"
+  A1:-1 | A2:-2 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 02]  5.21s – 10.23s
+  "The warranty and after-service support have both been absolutely superb"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 03]  10.23s – 17.03s
+  "The performance is perfectly steady but not remarkable in any real way at all"
+  A1:-1 | A2:+0 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 04]  17.03s – 24.42s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:+0 | A2:+0 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 05]  24.42s – 29.05s
+  "This brand has won a lifelong loyal customer with this amazing product"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 06]  29.05s – 35.36s
+  "Assembly is practically impossible and the printed instructions are all wrong"
+  A1:-3 | A2:-3 | A3:-1  →  avg=-2.33  label=Negative
+
+[Utt 07]  35.36s – 41.77s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:+1 | A2:+0 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 08]  41.77s – 48.91s
+  "Assembly is practically impossible and the printed instructions are all wrong"
+  A1:-3 | A2:-1 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 09]  48.91s – 56.38s
+  "I might buy it again or I might try a different brand next time around"
+  A1:+1 | A2:-1 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 10]  56.38s – 63.31s
+  "I would likely carefully consider other available options before buying again"
+  A1:+0 | A2:+1 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 11]  63.31s – 67.54s
+  "The battery dies so incredibly fast that it is practically completely unusable"
+  A1:-3 | A2:-3 | A3:-3  →  avg=-3.00  label=Negative
+
+[Utt 12]  67.54s – 71.76s
+  "Absolutely every single part of this entire experience has been a frustration"
+  A1:-1 | A2:-1 | A3:-3  →  avg=-1.67  label=Negative
+
+[Utt 13]  71.76s – 75.88s
+  "The quality is absolutely terrible and it broke after just a few uses"
+  A1:-3 | A2:-3 | A3:-2  →  avg=-2.67  label=Negative

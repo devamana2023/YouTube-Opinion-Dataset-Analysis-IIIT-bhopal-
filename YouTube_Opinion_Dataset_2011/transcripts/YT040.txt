@@ -1,0 +1,57 @@
+Video ID  : YT040
+Speaker   : S40  |  Gender: Male  |  Age: 60
+Topic     : Opinion  |  Keyword: opinion
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 4.53s
+  "The texture is absolutely perfect and it applies so smoothly and evenly"
+  A1:+2 | A2:+2 | A3:+1  →  avg=+1.67  label=Positive
+
+[Utt 02]  4.53s – 11.33s
+  "Whether it is right for you will really depend on your own specific needs"
+  A1:+1 | A2:+1 | A3:+1  →  avg=+1.00  label=Positive
+
+[Utt 03]  11.33s – 18.41s
+  "The app is absolutely full of bugs and crashes every single time I open it"
+  A1:-2 | A2:-2 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 04]  18.41s – 22.65s
+  "I have absolutely no particularly strong feelings either way about this purchase"
+  A1:-1 | A2:-1 | A3:+0  →  avg=-0.67  label=Negative
+
+[Utt 05]  22.65s – 29.75s
+  "I can see why some people would like this but it is really not for everyone"
+  A1:+0 | A2:+0 | A3:+1  →  avg=+0.33  label=Positive
+
+[Utt 06]  29.75s – 35.59s
+  "I would say it is a reasonable enough option for the more budget conscious"
+  A1:-1 | A2:+1 | A3:+0  →  avg=+0.00  label=Neutral
+
+[Utt 07]  35.59s – 39.65s
+  "It does the job adequately but I would certainly not call it impressive"
+  A1:+0 | A2:-1 | A3:+0  →  avg=-0.33  label=Negative
+
+[Utt 08]  39.65s – 43.81s
+  "The battery life is very impressive and lasts much longer than advertised"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 09]  43.81s – 51.01s
+  "It is functional and reliable enough but it completely lacks that wow factor"
+  A1:+0 | A2:-1 | A3:+1  →  avg=+0.00  label=Neutral
+
+[Utt 10]  51.01s – 57.74s
+  "I would likely carefully consider other available options before buying again"
+  A1:-1 | A2:-1 | A3:+0  →  avg=-0.67  label=Negative
+
+[Utt 11]  57.74s – 63.41s
+  "It is a reasonably safe choice if you want something predictable and reliable"
+  A1:-1 | A2:+0 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 12]  63.41s – 68.53s
+  "The battery dies so incredibly fast that it is practically completely unusable"
+  A1:-3 | A2:-2 | A3:-2  →  avg=-2.33  label=Negative
+
+[Utt 13]  68.53s – 73.06s
+  "The warranty and after-service support have both been absolutely superb"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive

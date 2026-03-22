@@ -1,0 +1,57 @@
+Video ID  : YT016
+Speaker   : S16  |  Gender: Male  |  Age: 44
+Topic     : Product Review  |  Keyword: review
+Video Sentiment: Negative
+=================================================================
+
+[Utt 01]  0.00s – 5.23s
+  "It is far too heavy and bulky to be of any practical use in daily life"
+  A1:-3 | A2:-1 | A3:-2  →  avg=-2.00  label=Negative
+
+[Utt 02]  5.23s – 10.30s
+  "Absolutely every single part of this entire experience has been a frustration"
+  A1:-2 | A2:-1 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 03]  10.30s – 15.92s
+  "It leaks badly and has already ruined several surfaces in my home completely"
+  A1:-3 | A2:-3 | A3:-2  →  avg=-2.67  label=Negative
+
+[Utt 04]  15.92s – 20.56s
+  "My friends have all already asked me where they can also buy one"
+  A1:+3 | A2:+3 | A3:+2  →  avg=+2.67  label=Positive
+
+[Utt 05]  20.56s – 27.23s
+  "The motor made a horrible grinding noise and then stopped working entirely"
+  A1:-1 | A2:-1 | A3:-2  →  avg=-1.33  label=Negative
+
+[Utt 06]  27.23s – 33.44s
+  "Do not make the same mistake I made and waste your hard earned money on this"
+  A1:-2 | A2:-2 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 07]  33.44s – 38.42s
+  "Do not make the same mistake I made and waste your hard earned money on this"
+  A1:-1 | A2:-2 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 08]  38.42s – 43.45s
+  "I had such high hopes but this product has let me down completely"
+  A1:-1 | A2:-3 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 09]  43.45s – 48.91s
+  "I am genuinely impressed by the fine attention to detail throughout"
+  A1:+3 | A2:+3 | A3:+3  →  avg=+3.00  label=Positive
+
+[Utt 10]  48.91s – 55.77s
+  "I feel completely let down by what initially looked like such a good product"
+  A1:-3 | A2:-3 | A3:-2  →  avg=-2.67  label=Negative
+
+[Utt 11]  55.77s – 62.79s
+  "Customer service was shockingly rude dismissive and completely unhelpful"
+  A1:-1 | A2:-3 | A3:-3  →  avg=-2.33  label=Negative
+
+[Utt 12]  62.79s – 68.95s
+  "It started malfunctioning completely after only three uses which is terrible"
+  A1:-3 | A2:-3 | A3:-2  →  avg=-2.67  label=Negative
+
+[Utt 13]  68.95s – 73.45s
+  "The company took many weeks to respond and then offered absolutely no solution"
+  A1:-2 | A2:-3 | A3:-2  →  avg=-2.33  label=Negative

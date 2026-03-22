@@ -1,0 +1,57 @@
+Video ID  : YT046
+Speaker   : S46  |  Gender: Male  |  Age: 27
+Topic     : Opinion  |  Keyword: opinion
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 4.80s
+  "I use it occasionally when needed and it serves its basic purpose adequately"
+  A1:-1 | A2:-1 | A3:-1  →  avg=-1.00  label=Negative
+
+[Utt 02]  4.80s – 9.37s
+  "It left terrible stains on my clothes that I simply cannot remove at all"
+  A1:-2 | A2:-3 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 03]  9.37s – 14.42s
+  "I would likely carefully consider other available options before buying again"
+  A1:+1 | A2:+1 | A3:+0  →  avg=+0.67  label=Positive
+
+[Utt 04]  14.42s – 19.00s
+  "The design is adequately simple and functional without being remotely creative"
+  A1:+1 | A2:+0 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 05]  19.00s – 25.56s
+  "It is far too unnecessarily complicated for what it is supposed to do simply"
+  A1:-3 | A2:-2 | A3:-3  →  avg=-2.67  label=Negative
+
+[Utt 06]  25.56s – 32.94s
+  "The product works as described but I had honestly expected a fair bit more"
+  A1:+0 | A2:+1 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 07]  32.94s – 39.93s
+  "I might buy it again or I might try a different brand next time around"
+  A1:+1 | A2:+0 | A3:+0  →  avg=+0.33  label=Positive
+
+[Utt 08]  39.93s – 46.95s
+  "I give this a full five stars without any hesitation whatsoever"
+  A1:+3 | A2:+1 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 09]  46.95s – 51.35s
+  "This has genuinely improved the overall quality of my life at home"
+  A1:+2 | A2:+3 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 10]  51.35s – 57.94s
+  "I have used similar products many times before and this one is comparable"
+  A1:+1 | A2:+0 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 11]  57.94s – 65.16s
+  "I have absolutely no particularly strong feelings either way about this purchase"
+  A1:-1 | A2:+0 | A3:-1  →  avg=-0.67  label=Negative
+
+[Utt 12]  65.16s – 70.87s
+  "The product works as described but I had honestly expected a fair bit more"
+  A1:+0 | A2:+1 | A3:-1  →  avg=+0.00  label=Neutral
+
+[Utt 13]  70.87s – 76.86s
+  "The performance is impressive and perfectly consistent every single time"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive

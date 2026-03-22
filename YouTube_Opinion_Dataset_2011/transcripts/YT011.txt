@@ -1,0 +1,57 @@
+Video ID  : YT011
+Speaker   : S11  |  Gender: Female  |  Age: 37
+Topic     : Product Review  |  Keyword: baby product review
+Video Sentiment: Positive
+=================================================================
+
+[Utt 01]  0.00s – 6.37s
+  "The warranty and after-service support have both been absolutely superb"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 02]  6.37s – 10.42s
+  "The warranty and after-service support have both been absolutely superb"
+  A1:+3 | A2:+3 | A3:+3  →  avg=+3.00  label=Positive
+
+[Utt 03]  10.42s – 14.55s
+  "The smell is divine and it uplifts my mood beautifully every morning"
+  A1:+3 | A2:+3 | A3:+3  →  avg=+3.00  label=Positive
+
+[Utt 04]  14.55s – 19.61s
+  "It works exactly as described and then exceeded all expectations too"
+  A1:+3 | A2:+1 | A3:+1  →  avg=+1.67  label=Positive
+
+[Utt 05]  19.61s – 25.15s
+  "I cannot imagine ever going back to my old product after using this"
+  A1:+1 | A2:+2 | A3:+3  →  avg=+2.00  label=Positive
+
+[Utt 06]  25.15s – 31.60s
+  "It is comfortable functional and absolutely beautiful all at once"
+  A1:+2 | A2:+3 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 07]  31.60s – 37.93s
+  "One of those genuinely rare products that truly delivers on its promise"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive
+
+[Utt 08]  37.93s – 42.99s
+  "I am truly grateful for how much joy this simple product has brought"
+  A1:+1 | A2:+2 | A3:+2  →  avg=+1.67  label=Positive
+
+[Utt 09]  42.99s – 48.82s
+  "My overall experience with this product has been nothing short of a disaster"
+  A1:-3 | A2:-3 | A3:-1  →  avg=-2.33  label=Negative
+
+[Utt 10]  48.82s – 53.93s
+  "The battery life is very impressive and lasts much longer than advertised"
+  A1:+3 | A2:+1 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 11]  53.93s – 60.07s
+  "The support team was incredibly helpful responsive and professional"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 12]  60.07s – 65.05s
+  "One of those genuinely rare products that truly delivers on its promise"
+  A1:+3 | A2:+2 | A3:+1  →  avg=+2.00  label=Positive
+
+[Utt 13]  65.05s – 71.88s
+  "It is far too unnecessarily complicated for what it is supposed to do simply"
+  A1:-2 | A2:-3 | A3:-1  →  avg=-2.00  label=Negative

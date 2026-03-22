@@ -1,0 +1,57 @@
+Video ID  : YT034
+Speaker   : S34  |  Gender: Male  |  Age: 36
+Topic     : Product Review  |  Keyword: product review
+Video Sentiment: Neutral
+=================================================================
+
+[Utt 01]  0.00s – 4.82s
+  "Not the best product I have ever used but certainly not the worst either"
+  A1:+0 | A2:+1 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 02]  4.82s – 11.74s
+  "I am neither particularly satisfied nor dissatisfied with my purchase overall"
+  A1:-1 | A2:-1 | A3:+0  →  avg=-0.67  label=Negative
+
+[Utt 03]  11.74s – 16.21s
+  "I am beyond happy with this purchase and would buy it again immediately"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 04]  16.21s – 23.05s
+  "I feel completely let down by what initially looked like such a good product"
+  A1:-3 | A2:-1 | A3:-1  →  avg=-1.67  label=Negative
+
+[Utt 05]  23.05s – 29.33s
+  "The design is adequately simple and functional without being remotely creative"
+  A1:-1 | A2:+1 | A3:-1  →  avg=-0.33  label=Negative
+
+[Utt 06]  29.33s – 36.75s
+  "I paid a premium price and received what is clearly a budget quality product"
+  A1:-2 | A2:-1 | A3:-2  →  avg=-1.67  label=Negative
+
+[Utt 07]  36.75s – 43.32s
+  "I am genuinely impressed by the fine attention to detail throughout"
+  A1:+2 | A2:+3 | A3:+2  →  avg=+2.33  label=Positive
+
+[Utt 08]  43.32s – 48.25s
+  "The color and finish are even more beautiful in person than online"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 09]  48.25s – 52.76s
+  "It does take some getting used to but works adequately fine once you do"
+  A1:+0 | A2:+1 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 10]  52.76s – 58.12s
+  "I am beyond happy with this purchase and would buy it again immediately"
+  A1:+2 | A2:+2 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 11]  58.12s – 64.42s
+  "I might buy it again or I might try a different brand next time around"
+  A1:+1 | A2:+0 | A3:+1  →  avg=+0.67  label=Positive
+
+[Utt 12]  64.42s – 69.54s
+  "My experience has been nothing short of fantastic and I am thrilled"
+  A1:+3 | A2:+1 | A3:+3  →  avg=+2.33  label=Positive
+
+[Utt 13]  69.54s – 73.67s
+  "It completely solved a problem I have struggled with for many years now"
+  A1:+3 | A2:+2 | A3:+3  →  avg=+2.67  label=Positive

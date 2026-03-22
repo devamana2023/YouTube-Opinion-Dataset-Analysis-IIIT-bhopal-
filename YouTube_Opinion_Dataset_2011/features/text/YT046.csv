@@ -1,0 +1,14 @@
+utterance_id,start_time,end_time,sentiment_label,transcript,word_count,positive_lexicon_count,negative_lexicon_count,negation_count,avg_word_length,char_count
+1,0.0,4.8,Negative,I use it occasionally when needed and it serves its basic purpose adequately,13,0,0,0,4.92,76
+2,4.8,9.37,Negative,It left terrible stains on my clothes that I simply cannot remove at all,14,0,1,1,4.21,72
+3,9.37,14.42,Positive,I would likely carefully consider other available options before buying again,11,0,0,0,6.09,77
+4,14.42,19.0,Neutral,The design is adequately simple and functional without being remotely creative,11,0,0,0,6.18,78
+5,19.0,25.56,Negative,It is far too unnecessarily complicated for what it is supposed to do simply,14,0,0,0,4.5,76
+6,25.56,32.94,Positive,The product works as described but I had honestly expected a fair bit more,14,0,0,0,4.36,74
+7,32.94,39.93,Positive,I might buy it again or I might try a different brand next time around,15,0,0,0,3.73,70
+8,39.93,46.95,Positive,I give this a full five stars without any hesitation whatsoever,11,0,0,0,4.82,63
+9,46.95,51.35,Positive,This has genuinely improved the overall quality of my life at home,12,0,0,0,4.58,66
+10,51.35,57.94,Positive,I have used similar products many times before and this one is comparable,13,0,0,0,4.69,73
+11,57.94,65.16,Negative,I have absolutely no particularly strong feelings either way about this purchase,12,0,0,1,5.75,80
+12,65.16,70.87,Neutral,The product works as described but I had honestly expected a fair bit more,14,0,0,0,4.36,74
+13,70.87,76.86,Positive,The performance is impressive and perfectly consistent every single time,10,0,0,0,6.3,72
